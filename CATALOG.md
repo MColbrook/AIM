@@ -2,7 +2,7 @@
 
 [Repository overview](README.md) · [Solved and claimed solutions](RESOLVED.md)
 
-**844 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
+**843 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
 
 ## Browse by subject
 
@@ -19,7 +19,7 @@
 | [Waves, quantum systems and spectral geometry](#waves-quantum-systems-and-spectral-geometry) | [24](#spectral2-open) | [8](#spectral2-solved) |
 | [Imaging, control, geometry and dynamics](#imaging-control-geometry-and-dynamics) | [22](#inverse2-open) | [8](#inverse2-solved) |
 | [Fluids, kinetic theory and continuum mechanics](#fluids-kinetic-theory-and-continuum-mechanics) | [36](#continuum2-open) | [12](#continuum2-solved) |
-| [Stochastic growth, populations and statistical mechanics](#stochastic-growth-populations-and-statistical-mechanics) | [22](#stochastic2-open) | [9](#stochastic2-solved) |
+| [Stochastic growth, populations and statistical mechanics](#stochastic-growth-populations-and-statistical-mechanics) | [21](#stochastic2-open) | [9](#stochastic2-solved) |
 | [Many-body physics, quantum information and wave analysis](#many-body-physics-quantum-information-and-wave-analysis) | [24](#spectral3-open) | [15](#spectral3-solved) |
 | [Nonlinear waves, fluids and kinetic equations](#nonlinear-waves-fluids-and-kinetic-equations) | [51](#waves-fluids-kinetics-open) | [8](#waves-fluids-kinetics-solved) |
 | [Diffusion, materials and variational problems](#diffusion-materials-and-variational-problems) | [54](#diffusion-materials-open) | [16](#diffusion-materials-solved) |
@@ -901,7 +901,6 @@
 | 192 | [Polynomial mixing of planar Ising dynamics with plus boundary](problems/192-ising-plus-boundary-polynomial-mixing.md) | 🔵 OPEN | Statistical mechanics and stochastic relaxation |
 | 193 | [When is a random tree built by attaching prescribed branches compact?](problems/193-when-is-a-random-tree-built-by-attaching-prescribed-branches-compact.md) | 🟡 PARTIAL | Probability on real trees and random geometry |
 | 296 | [Positive-temperature order in the three-dimensional Edwards–Anderson spin glass](problems/296-ea-three-dimensional-order.md) | 🔵 OPEN | Stochastic growth, populations and statistical mechanics |
-| 314 | [Weak survival of the contact process on nonamenable Cayley graphs](problems/314-contact-process-nonamenable-weak-survival.md) | 🔵 OPEN | Spatial epidemics and nonequilibrium phase transitions |
 | 318 | [Bolthausen–Sznitman ancestry for a fixed-size selected population](problems/318-selected-brownian-population-genealogy.md) | 🔵 OPEN | Population genetics and stochastic selection |
 | 328 | [Is the Brownian queue transformation ergodic or Bernoulli?](problems/328-is-the-brownian-queue-transformation-ergodic-or-bernoulli.md) | 🔵 OPEN | Probability and ergodic theory |
 
@@ -920,6 +919,12 @@
 | 191 | [Strong disorder versus a shifted pinning threshold](problems/191-pinning-strong-disorder-critical-shift.md) | ✅ SOLVED | For the specified Gaussian pinning model, strong disorder implies a strictly positive quenched–annealed critical-point shift. | [Proof](research/solutions/191-pinning-strong-disorder-critical-shift/paper/manuscript.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/191-review.md) |
 | 348 | [Non-explosion of Brownian Fleming–Viot systems in arbitrary domains](problems/348-brownian-fleming-viot-nonexplosion.md) | ✅ SOLVED | Counterexample | [Proof](https://arxiv.org/pdf/2610.18802v1) | [Review](research/solution-status-audit-2026-11-03/lane-b/348.json) |
 | 489 | [Global attraction in D-stable Lotka–Volterra systems](problems/489-lotka-volterra-d-stable-global-attraction.md) | ✅ SOLVED | Counterexample | [Proof](research/solutions/490-lotka-volterra-counterexample/PROOF.md) | [Review](research/solution_reviews/2026-10-02-active-prs/489-review.md) |
+
+### Solution claimed
+
+| ID | Problem | Status | Outcome | Proof | Review |
+| --- | --- | --- | --- | --- | --- |
+| 314 | [Weak survival of the contact process on nonamenable Cayley graphs](problems/314-contact-process-nonamenable-weak-survival.md) | 🟠 SOLUTION CLAIMED | Analytic proof claim of a strict global–local threshold gap on every fixed nonamenable Cayley graph. | [Proof](research/solutions/314-kaiwen-jin-contact-process-weak-survival/paper/main.pdf) | [Review](research/solutions/314-kaiwen-jin-contact-process-weak-survival/VERIFICATION.md) |
 
 ## Many-body physics, quantum information and wave analysis
 
@@ -1523,7 +1528,7 @@ Adding a batch does not revalidate earlier entries. Counts below include only cu
 | Third collection | 77 | 2026-09-13–2026-11-03 |
 | September 2026 expansion — batch 1 | 8 | 2026-09-17 |
 | September 2026 expansion — batch 2 | 9 | 2026-09-17–2026-10-30 |
-| September 2026 expansion — batch 3 | 10 | 2026-09-17 |
+| September 2026 expansion — batch 3 | 9 | 2026-09-17 |
 | September 2026 expansion — batch 4 | 7 | 2026-09-18–2026-10-30 |
 | September 2026 expansion — batch 5 | 8 | 2026-09-18–2026-10-13 |
 | September 2026 expansion — batch 6 | 6 | 2026-09-19–2026-10-13 |
