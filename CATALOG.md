@@ -2,14 +2,14 @@
 
 [Repository overview](README.md) · [Solved and claimed solutions](RESOLVED.md)
 
-**844 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
+**843 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
 
 ## Browse by subject
 
 | Subject group | Open targets | Solved |
 | --- | ---: | ---: |
 | [Spectral theory and spectral geometry](#spectral-theory-and-spectral-geometry) | [39](#spectral-open) | [16](#spectral-solved) |
-| [Operators, matrices and computation](#operators-matrices-and-computation) | [60](#operators-open) | [27](#operators-solved) |
+| [Operators, matrices and computation](#operators-matrices-and-computation) | [59](#operators-open) | [27](#operators-solved) |
 | [Inverse problems, control and dynamics](#inverse-problems-control-and-dynamics) | [20](#inverse-open) | [9](#inverse-solved) |
 | [PDEs, fluids and materials](#pdes-fluids-and-materials) | [50](#pdes-materials-open) | [11](#pdes-materials-solved) |
 | [Probability, statistics and learning](#probability-statistics-and-learning) | [59](#probability-statistics-open) | [14](#probability-statistics-solved) |
@@ -135,7 +135,6 @@
 | 310 | [Deterministic identity testing for arithmetic circuits](problems/310-deterministic-polynomial-identity-testing.md) | 🔵 OPEN | Symbolic computation and derandomization |
 | 327 | [Aaronson–Ambainis influential-variable conjecture](problems/327-aaronson-ambainis-influence.md) | 🔵 OPEN | Boolean Fourier analysis and quantum query complexity |
 | 426 | [The sharp vector Riesz inequality for multidimensional potential fields](problems/426-vector-riesz-sharp-norm.md) | 🔵 OPEN | Harmonic analysis and elliptic potential fields |
-| 449 | [Hexagonal optimality for Gaussian time-frequency sampling](problems/449-gaussian-gabor-hexagonal-optimality.md) | 🟡 PARTIAL | Applied harmonic analysis and communication channels |
 | 490 | [Deterministic parallel perfect matching in general graphs](problems/490-general-graph-perfect-matching-nc.md) | 🟡 PARTIAL | Parallel algorithms and combinatorial optimization |
 | 889 | [Uniform and coarse embeddings of $`\ell_2(\ell_1)`$ into intermediate $`L_p`$](problems/889-uniform-and-coarse-embeddings-of-ell-2-ell-1-into-intermediate-l-p.md) | 🟡 PARTIAL | Nonlinear geometry of Banach spaces |
 | 890 | [Local reflexivity of the maximal operator space on bounded operators](problems/890-local-reflexivity-of-the-maximal-operator-space-on-bounded-operators.md) | 🟡 PARTIAL | Operator spaces and functional analysis |
@@ -210,6 +209,12 @@
 | 921 | [Generic backward uniqueness for linear retarded equations](problems/921-generic-backward-uniqueness-for-linear-retarded-equations.md) | ✅ SOLVED | Affirmative proof | [Proof](research/solutions/921-generic-retarded-backward-uniqueness/aim921.pdf) | [Review](research/solution_reviews/2026-11-03-operators-batch/921-review.md) |
 | 928 | [Does the closed completely positive cone generate the energy-constrained completion?](problems/928-does-the-closed-completely-positive-cone-generate-the-energy-constrained-completion.md) | ✅ SOLVED | Affirmative proof | [Proof](research/solutions/928-energy-constrained-positive-cone/aim928.pdf) | [Review](research/solution_reviews/2026-11-03-operators-batch/928-review.md) |
 | 935 | [The numerical index of real Lebesgue spaces](problems/935-the-numerical-index-of-real-lebesgue-spaces.md) | ✅ SOLVED | Counterexample | [Proof](research/solutions/935-real-lebesgue-numerical-index/aim935.pdf) | [Review](research/solution_reviews/2026-11-03-operators-batch/935-review.md) |
+
+### Solution claimed
+
+| ID | Problem | Status | Outcome | Proof | Review |
+| --- | --- | --- | --- | --- | --- |
+| 449 | [Hexagonal optimality for Gaussian time-frequency sampling](problems/449-gaussian-gabor-hexagonal-optimality.md) | 🟠 SOLUTION CLAIMED | Computer-assisted affirmative proof claim for all real densities above one | [Proof](research/solutions/449-gaussian-gabor-hexagonal-optimality/paper/main.pdf) | [Review](research/solutions/449-gaussian-gabor-hexagonal-optimality/README.md) |
 
 ## Inverse problems, control and dynamics
 
@@ -1527,7 +1532,7 @@ Adding a batch does not revalidate earlier entries. Counts below include only cu
 | September 2026 expansion — batch 4 | 7 | 2026-09-18–2026-10-30 |
 | September 2026 expansion — batch 5 | 8 | 2026-09-18–2026-10-13 |
 | September 2026 expansion — batch 6 | 6 | 2026-09-19–2026-10-13 |
-| September 22 expansion — PDE emphasis | 88 | 2026-09-22–2026-10-30 |
+| September 22 expansion — PDE emphasis | 87 | 2026-09-22–2026-10-30 |
 | September 2026 expansion — remaining accepted drafts | 6 | 2026-09-23–2026-10-13 |
 | Systematic expansion across numerical PDEs, statistics, uncertainty and topology | 114 | 2026-09-23–2026-11-04 |
 | Retained further problems, integrated 30 October 2026 | 373 | 2026-10-30–2026-11-07 |
