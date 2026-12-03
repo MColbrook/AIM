@@ -1,0 +1,339 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage[hmargin=1.15in,vmargin=0.98in]{geometry}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\allowdisplaybreaks[2]
+\hypersetup{pdftitle={Hoelder regularity for parabolic SPDEs with bounded transport noise},pdfauthor={Kaiwen Jin}}
+\title[Hölder regularity with bounded transport noise]{Hölder regularity for parabolic SPDEs with bounded transport noise}
+\author{Kaiwen Jin}
+\email{yui.ui.siki@gmail.com}
+\date{}
+\begin{document}
+
+\begin{abstract}
+We prove parabolic Hölder regularity for scalar Itô equations with bounded measurable diffusion and transport coefficients on the torus. The coefficients may be random and adapted and satisfy strict stochastic parabolicity. For smooth deterministic initial data, one modification is almost surely jointly Hölder continuous on every compact positive-time strip, with a deterministic exponent depending only on the dimension and coefficient bounds. A logarithmic energy estimate strengthens the local weak Harnack probability bound. We combine it with a Gaussian bound on the influence of distant data to contract a conditional moment of the oscillation and obtain a summable covering estimate in space and time.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+A diffusion equation with transport noise describes a scalar carried by a random velocity while diffusing. For a deterministic divergence-form parabolic equation, uniform ellipticity gives De Giorgi--Nash--Moser regularity even when the coefficients are only measurable. In the stochastic equation the gradient in the noise term makes transport and diffusion scale in the same way. Local boundedness and positivity estimates therefore do not immediately yield a joint sample-path modulus.
+
+Dareiotis and Gerencsér \cite{DG} proved local supremum estimates and a weak Harnack inequality under boundedness and stochastic parabolicity, and used them to obtain almost-sure continuity at each fixed interior point. For a nonnegative solution whose initial data are at least one on a fixed fraction of the initial ball, their weak Harnack estimate bounds the probability that the later essential infimum falls below \(\epsilon\) by a power of \(1/\log(1/\epsilon)\). Agresti, Sauerbrey and Veraar \cite[Theorem~1.1 and Remark~1.2]{ASV} obtained joint Hölder regularity by transforming the equation with a stochastic flow of diffeomorphisms. The flow argument uses spatial derivatives of the transport fields. They ask in \cite[Section~1.2]{ASV} whether joint regularity can be obtained under boundedness and stochastic parabolicity alone. For the scalar torus equation with smooth deterministic initial data, this is also the question in AIM Problem~454 \cite{AIM}.
+
+We answer that torus problem. The solution has a jointly Hölder representative on every positive-time strip on a single event of probability one. In this setting the Hölder exponent can be chosen as a deterministic function of the dimension and the two coefficient bounds.
+
+\begin{theorem}\label{thm:holder}
+Let \(d\ge2\). On a filtered probability space with independent Brownian motions \(W^k\), let \(u\) be the scalar variational solution on the flat torus to
+\[
+ du=\operatorname{div}(a\nabla u)\,dt+\sum_{k\ge1}(b_k\cdot\nabla u)\,dW_t^k,
+ \qquad u(0)=u_0 .
+\]
+Here \(u_0\in C^\infty(\mathbb T^d)\) is deterministic. The coefficients are progressively measurable in time and sample and measurable in space. For deterministic \(M<\infty\) and \(\nu>0\), assume
+\[
+ |a|+\left(\sum_k|b_k|^2\right)^{1/2}\le M,\qquad
+ \xi^\top\bar a\xi\ge\nu|\xi|^2\quad(\xi\in\mathbb R^d),
+ \qquad \bar a=a-\tfrac12\sum_k b_k\otimes b_k.
+\]
+Write \(L^2=L^2(\mathbb T^d)\) and \(H^1=H^1(\mathbb T^d)\). Use the solution in \(C([0,T];L^2)\cap L^2(0,T;H^1)\) on every finite interval, tested against smooth spatial functions with Itô stochastic integrals. There are a single jointly measurable representative \(\widetilde u\), a probability-one event \(E\), and a deterministic \(\gamma=\gamma(d,M,\nu)>0\) such that, for every \(\omega\in E\) and every \(0<\tau<T<\infty\),
+\[
+ \sup_{\substack{(t,x),(s,y)\in[\tau,T]\times\mathbb T^d\\(t,x)\ne(s,y)}}
+ \frac{|\widetilde u(t,x)-\widetilde u(s,y)|}
+ {|t-s|^{\gamma/2}+d_{\mathbb T^d}(x,y)^\gamma}<\infty .
+\]
+On \(E\), \(\widetilde u(t,\cdot)\) represents \(u(t)\) in \(L^2\) at every time \(t\ge0\). Here \(d_{\mathbb T^d}\) is the flat torus distance.
+\end{theorem}
+
+Two estimates drive the proof. The first is a local weak Harnack estimate. In the logarithmic energy inequality an additional dissipative term permits control of the martingale bracket by the energy at the preceding truncation level. This strengthens the bound on the failure probability at an exponentially small positivity threshold. The second estimate concerns the oscillation after restarting from a deterministic time. A spatial weight tracks the amplitude outside the ball, and Gaussian locality controls its contribution inside it. The resulting conditional moment estimate can be iterated along each cylinder. A countable parabolic cover then gives a common event and identifies the representative with every variational time trace.
+
+\section{Variational restarts and comparison}\label{sec:restart}
+
+We use the unit flat torus and usual augmentation of the filtration. Augmentation preserves the Brownian increment laws relative to the filtration: independence against an event in the right limit at \(s\) follows by first testing increments after \(s+1/n\), then taking \(n\to\infty\). Completion adds only null information. In the given variational formulation the coefficients are used as measurable random fields modulo \(dt\,d\mathbb P\,dx\). If the source result calls for predictable coefficients, take past time averages of their bounded, separable \(L^2_x\)-valued processes, with values in the matrix space and in \(\ell^2(\mathbb R^d)\) respectively. They converge in the product \(L^2\) on each finite time interval. Predictable representatives are obtained along a subsequence. Equality almost everywhere preserves the coefficient bounds, the weak integrals and the quadratic variation of their Itô integrals. A pointwise bounded parabolic representative can be filled in on the product-null failure set, using a deterministic scalar diffusion there and enlarging dimension-dependent norm bounds. The energy process is continuous and adapted with values in \(L^2\), hence predictable.
+
+At a deterministic start \(s\), apply Agresti, Sauerbrey and Veraar's Proposition 3.2 to \(L^2(\Omega,\mathcal F_s;L^2)\) data, with the shifted filtration and coefficients and with all lower order terms and sources zero. The coefficient assumption there follows from the two displayed bounds after dimension-dependent norm equivalence. The time shift preserves the weak formulation. For any \(\mathcal F_s\)-measurable datum of almost surely finite \(L^2\) norm, partition according to the integer part of the norm, solve for each datum restricted to one piece, and assemble the solutions on that partition. The equation and uniqueness hold on each piece by multiplication with its \(\mathcal F_s\)-indicator. Finite sums of restarted solutions add, and spatial constants can be added. Bounded \(\mathcal F_s\)-measurable scalar factors act by simple-function approximation, and arbitrary finite such factors by partitioning where their absolute values are bounded~\cite[Proposition~3.2]{ASV}.
+
+Let \(v\) satisfy \(v(s)\le B\). Apply the positive-part Itô identity of Dareiotis--Gerencsér~\cite[Lemma~3.5]{DG} with \(g(z)=z-B\), and sum over a smooth spatial partition whose squares add to one. On the torus the spatial cutoff cross terms cancel because \(\sum_i\phi_i\nabla\phi_i=0\). For \(w=(v-B)_+\), the energy identity thus has drift \(-2\int\nabla w^\top\bar a\nabla w\) and a continuous local martingale, with no cutoff drift. The bracket is bounded by \(4M^2\|w\|_2^2\|\nabla w\|_2^2\,dt\). Stopping to take expectations and using the initial zero energy shows \(w=0\) at every time, using continuity of \(L^2\) paths. Applying this to \(-v\) gives the other inequality. In particular \(|u(t)|\le K:=\|u_0\|_\infty\) for every time, almost everywhere in space, on an event obtained by countably intersecting the finite horizon events. When \(K=0\), the two comparisons give the zero solution.
+
+The parabolic reparametrization on a coordinate ball is \((t,y)\mapsto(s+r^2t,x+ry)\) with Brownian motions \(r^{-1}(W^k_{s+r^2t}-W^k_s)\). The \(y\)-gradient of the reparametrized solution is \(r\) times the original gradient. The divergence term picks up \(r^2\), matching \(d(s+r^2t)=r^2\,dt\). The noise term picks up \(r\), matching the factor in the Brownian rescaling. The spatial Jacobian cancels from the weak identity. Thus the rescaled coefficients have the same bounds. The local hypotheses and solution space in Dareiotis--Gerencsér apply. In their tested formula write \(a_{\rm DG}^{ij}=a^{ji}\) and \(\sigma_{\rm DG}^{ik}=b_k^i\), so the flux term agrees and the parabolicity constant is \(2\nu\). Transposing \(a\) does not alter its quadratic form. The test support lies in a Euclidean chart, with the usual Lebesgue volume there.
+
+Our probability estimates for a restart at \(s\) are conditional only on \(\mathcal F_s\). To apply an unconditional estimate under \(\mathbb P(\cdot\mid F)\) for \(F\in\mathcal F_s\) of positive probability, note that joint future Brownian increments are still independent with the same laws. For an earlier observation set \(B\) in the shifted filtration, use \(B\cap F\) in the original increment-independence identity and divide by \(\mathbb P(F)\). The weak equation and its bounds hold under the conditional measure. Uniformity over such \(F\) gives the stated conditional estimate by the defining property of conditional expectation. The weights, radii and time grid of test cylinders are deterministic whenever this argument is used.
+
+\section{Gaussian locality}\label{sec:locality}
+
+In what follows \(C,c>0\) may change between estimates and depend on \(d,M,\nu\), except where additional dependence is displayed. There are \(h_0,r_*>0\) such that for deterministic \(s,y,r\), \(0<r\le r_*\), \(0<h\le h_0r^2\), if the auxiliary datum \(v_s\) is zero on \(B_{4r}(y)\) and \(|v_s|\le B\) globally, then
+\begin{equation}
+ \mathbb P\!\left(\|v\|_{\infty,[s,s+h]\times B_r(y)}>\delta B
+                  \,\middle|\,\mathcal F_s\right)
+ \le C\delta^{-2} e^{-c r^2/h}\qquad(0<\delta\le1).                 \tag{1}\label{eq:locality}
+\end{equation}
+All supremum norms of solution fields here and below are essential. To prove \eqref{eq:locality}, take \(w(z)=e^{-\lambda d_{\mathbb T^d}(z,y)}\), \(Y_w=\int w^2 v^2\), and \(D_w=\int w^2|\nabla v|^2\). The weak gradient satisfies \(|\nabla w|\le\lambda w\). Smooth periodic convolution preserves this inequality. Applying Lemma 3.4 with \(g(z)=z^2\) and smooth weights, and adding a square partition of unity as above, gives the drift
+\[
+ -2\int w^2\nabla v^\top\bar a\nabla v
+ -4\int wv\,\nabla w\cdot a\nabla v
+ \le -\nu D_w+(4M^2/\nu)\lambda^2Y_w.
+\]
+For the limiting weight, the weights converge uniformly, their gradients converge almost everywhere along a subsequence, and the gradients are uniformly bounded for fixed \(\lambda\). The drift terms converge by domination by the variational energy. The stochastic term converges after localization, since its bracket difference is controlled by the uniform weight difference and \(\sup_t\|v\|_2^2\int\|\nabla v\|_2^2\). Discounting the energy by \(e^{-C_0\lambda^2(t-s)}\), stopping its local martingale, and then using conditional Fatou for the nonnegative discounted energy give
+\[
+ \mathbb E(Y_w(t)\mid\mathcal F_s)
+ \le e^{C_0\lambda^2(t-s)}Y_w(s).
+\]
+Here \(C_0\) depends on \(M,\nu\). For \(\lambda r\ge1\), the bound on the initial datum and integration over distance shells give \(Y_w(s)\le C_d B^2 r^d e^{-8\lambda r}\). For example, lift the torus to a fundamental cube centered at \(y\) and majorize the radial integral by the Euclidean exterior integral. On \(B_{2r}(y)\) the weight squared is at least \(e^{-4\lambda r}\). Set \(\lambda=2r/(C_0 h)\) with \(h_0\) small enough. Then
+\[
+ I_r=r^{-d-2}\int_s^{s+h}\!\int_{B_{2r}(y)} |v|^2,\qquad
+ \mathbb E(I_r\mid\mathcal F_s)\le C B^2(h/r^2)e^{-c_0 r^2/h},
+ \qquad c_0=4/C_0 .
+\]
+For \(B>0\) use \(\kappa=e^{c_0r^2/(2h)}\) and \(\alpha=\delta^2B^2/(\hat C\kappa)\). After scaling by \(r\), Dareiotis--Gerencsér~\cite[Theorem~2.1(iv)]{DG} bound
+\[
+ \mathbb P\big(\|v\|_{\infty,[s,s+h]\times B_r(y)}^2\ge\hat C\kappa\alpha,
+           \ I_r\le\alpha\mid\mathcal F_s\big)\le C\kappa^{-\delta_{\rm DG}} .
+\]
+Here \(\hat C,C,\delta_{\rm DG}>0\) are source constants independent of the rescaled interval length \(h/r^2\le4\). The initial datum vanishes on the rescaled input ball \(B_2\). The remaining probability \(\mathbb P(I_r>\alpha\mid\mathcal F_s)\) is at most \(C\delta^{-2}\kappa(h/r^2)e^{-c_0r^2/h}\) by Markov's inequality. Adding these bounds gives \eqref{eq:locality}. If \(B=0\), the two comparisons of Section~\ref{sec:restart} give \(v=0\).
+
+\section{The local weak Harnack estimate}\label{sec:harnack}
+
+On \([0,4]\times B_2\) in dimension \(d\ge2\), let \(u\) be the local scalar variational solution of the same Itô equation, bounds \(M,\nu\), and the local \(C_tL_x^2\cap L_t^2H_x^1\) class. Write \(G_r=[4-r^2,4]\times B_r\). Fix \(\eta\in(0,1)\). On the event \(A\) assume \(u\ge0\) almost everywhere in the cylinder and \(|\{u(0,\cdot)\ge1\}\cap B_2|\ge\eta |B_2|\). For constants \(c,C,N_0>0\) depending only on \(d,M,\nu,\eta\), the estimate is
+\begin{equation}
+ {\mathbb P}\left(A\cap\left\{\operatorname*{ess\,inf}_{G_1}u
+                   <\tfrac12e^{-3N}\right\}\right)\le C e^{-c\sqrt N},
+ \qquad N\ge N_0.\tag{H}\label{eq:harnack}
+\end{equation}
+The same bound holds conditionally on the beginning sigma field at a deterministic parabolic restart, for the rescaled cylinder. The normalization of the restarted solution is measurable at its starting time. The event \(A\) in the probability on the left may depend on future observations.
+
+\subsection{Adjacent levels}\label{adjacent-levels}
+
+Set \(h=e^{-N}\) and \(\epsilon=h e^{-3N}\). Let \(V=g(u)\), with \(g(z)=N^{-1}\log(h/(z+\epsilon))\) on \(z\ge0\). Use a smooth convex extension of \(g\) that is affine sufficiently far to the left. Such an extension is obtained by multiplying \(g''\) near the left endpoint by a smooth nonnegative cutoff below zero and integrating with the prescribed value and derivative at zero. For fixed \(N,\epsilon\), each shifted transform \(g-k\) has bounded first derivative and bounded \((g-k)g''\), including as \(z\to+\infty\). Thus Lemma 3.5 applies. On \(A\), \(V\le3\), and wherever \(w=(V-k)_+>0\) one has \(g''(u)\nabla u\otimes\nabla u=N\nabla w\otimes\nabla w\).
+
+Take a deterministic smooth separated cutoff \(\chi(t,x)=\psi(t)\phi(x)\) with \(0\le\chi\le1\) and \(\chi(0,\cdot)=0\). Define
+\[
+ \begin{split}
+ Y(t)&=\int\chi^2 w^2,\qquad
+ D(t)=\int_0^t\!\int \chi^2(1+Nw)|\nabla w|^2,\\
+ F&=C_{M,\nu}\int_0^4\!\int
+            \big(|\partial_t\chi^2|+|\nabla\chi|^2\big)w^2,\qquad
+ E=\sup_{0\le t\le4}Y(t)+D(4),\\
+ \mathcal M_t&=2\sum_j\int_0^t
+           \left(\int\chi^2 w\,b_j\cdot\nabla w\right)dW^j.
+ \end{split}
+\]
+Spatial integrals are over \(B_2\) unless a smaller domain is specified. The square-sum bound on \(b_j\) and the pathwise \(C_tL_x^2\cap L_t^2H_x^1\) bound make \(\mathcal M\) a continuous local martingale, including for the extended transform. On \(A\), the drift in Lemma 3.5 is the spatial integral of
+\[
+ (\partial_t\chi^2)w^2
+ -4\chi w\,\nabla\chi\cdot a\nabla w
+ -2\chi^2(1+Nw)\nabla w^\top\bar a\nabla w .
+\]
+The absolute value of the middle term is at most \(\nu\chi^2|\nabla w|^2+(4M^2/\nu)|\nabla\chi|^2w^2\). Thus Young's inequality leaves at least \(\nu\chi^2(1+Nw)|\nabla w|^2\) in the dissipation. We obtain
+\[
+ Y(t)+\nu D(t)\le F+\mathcal M_t,\qquad
+ d\langle\mathcal M\rangle_t\le 4M^2 H(t)\,dD(t),\qquad
+ H(t)=\int\frac{\chi^2w^2}{1+Nw}.
+\]
+For the bracket, apply spatial Cauchy--Schwarz to each noise component with reciprocal weights \(1+Nw\), then sum.
+
+For any \(\Delta>0\), take the upper truncation \(w=(V-k-\Delta)_+\) and the lower truncation \(z=(V-k)_+\). On \(w>0\) one has \(z=w+\Delta\), and thus
+\[
+ \frac{w^2}{1+Nw}
+ \le \frac{w}{N}
+ \le \frac{z^2}{4N\Delta}.
+\]
+The constant \(1/(4\Delta)\) in the second inequality is attained at \(w=\Delta\). This uses the available lower-level energy even for arbitrarily small upper-level amplitudes. For nested cutoffs let \(E_{\rm prev}\) be the energy at the lower level, with the lower cutoff equal to one throughout the support of the upper cutoff. On \(E_{\rm prev}\le S\) one gets \(H(t)\le S/(4N\Delta)\) for almost every \(t\). On the base level \(k=0\), \(H(t)\le 3|B_2|/N\) on \(A\).
+
+More generally, on any event where \(H(t)\le H_*\) for almost every \(t\), \(\langle\mathcal M\rangle_t\le 4M^2 H_*D(t)\) for every \(t\). Take \(\lambda=\nu/(8M^2H_*)\) when \(H_*>0\). If \(\mathcal M_t-\nu D(t)/2>m_*\) on that event, then \(\mathcal M_t-\lambda\langle\mathcal M\rangle_t>m_*\). The unconditional exponential martingale maximal inequality bounds the probability of the latter event by \(\exp(-2\lambda m_*)\). For \(H_*=0\) the bracket is zero on the event, and the same conclusion is obtained by letting the deterministic parameter tend to infinity. On the good event the energy bound is \(E\le (1+2/\nu)(F+m_*)\). In particular the nested update fails with probability at most \(\exp(-c N\Delta\,m_*/S)\) on the lower-energy and nonnegativity events. The events enter as intersections in an upper bound on the original probability space.
+
+\subsection{Iteration on the local cylinder}\label{iteration-on-the-local-cylinder}
+
+\textbf{Initial logarithmic energy.} Let \(H_\delta\) be convex and smooth, with derivative zero for \(s\le0\) and one for \(s\ge\delta\), and chosen so \(H_\delta=0\) on \((-\infty,0]\). It is obtained by integrating a smooth nondecreasing interpolation of the derivative on \([0,\delta]\), and \(s_+-\delta\le H_\delta(s)\le s_+\). Write \(\widehat V=H_{1/N}(g(u))\). The scalar transform \(\Phi=H_{1/N}\circ g\) is smooth with bounded second derivative for the fixed parameters. For \(z\ge0\),
+\[
+ \Phi''(z)=H_{1/N}''(g(z))(g'(z))^2+H_{1/N}'(g(z))g''(z)
+       \ge N(\Phi'(z))^2,
+\]
+since \(0\le H_{1/N}'\le1\) and \(g''=N(g')^2\) there.
+
+Use the linear Itô identity in Lemma 3.4 with a spatial cutoff \(\phi=1\) on \(B_\rho\), where \(\rho=2((1+\eta)^{-1}\vee 3/4)^{1/d}<2\) is from Lemma 4.1. Take \(0\le\phi\le1\) smooth with compact support in \(B_2\). Write \(Y_L(t)=\int\phi^2\widehat V(t)\), \(G_L(t)=\int\phi^2|\nabla\widehat V(t)|^2\) and \(L_t=\sum_j\int_0^t(\int\phi^2 b_j\cdot\nabla\widehat V)\,dW^j\). The cutoff term is bounded by \((\nu N/2)G_L+C N^{-1}\|\nabla\phi\|_2^2\). The \(\ell^2\) noise bound gives \(d\langle L\rangle_t\le C_b G_L(t)\,dt\) for deterministic \(C_b>0\). On \(A\) we obtain
+\[
+ Y_L(t)+\tfrac12\nu N\int_0^t G_L(l)\,dl
+ \le Y_L(0)+C_\eta/N+L_t .
+\]
+Apply Lemma 3.2 to \(L_t-(\nu N/(4C_b))\langle L\rangle_t\) at threshold one. Outside an exception of probability \(\exp(-cN)\), \(Y_L(t)+(\nu N/4)\int_0^tG_L\le Y_L(0)+C_\eta/N+1\) on \(A\). The nonnegativity in \(A\) also holds at the first time by \(L^2\) continuity. Hence \(Y_L(0)\le3|B_2|\), and \(Y_L\ge0\). This gives the integrated squared gradient bound \(C_\eta/N\) on \(B_\rho\).
+
+By Lemma 4.1 there is a second exception of probability \(C\exp(-cN)\) outside which, on \(A\), the set \(\{x\in B_\rho:u(t,x)\ge h\}\) has measure at least \(\eta^3|B_\rho|\) at every \(t\). On this set \(\widehat V=0\). For a ball \(B\) and \(f=0\) on a subset \(S\) of positive measure, \(|f_B|^2|S|\le\|f-f_B\|_{L^2(B)}^2\). The estimate \(\|f-f_B\|_2^2\le C_d\operatorname{rad}(B)^2\|\nabla f\|_2^2\) follows for smooth \(f\) by Jensen and integrating its gradient along the segment between each pair of points in \(B\). For the segment parameter \(t\ge1/2\) change variables in the first point, and for \(t\le1/2\) in the second point. Both Jacobian factors are bounded by \(2^d\). Smooth approximation extends the estimate to \(H^1(B)\). These two inequalities control \(\|\widehat V\|_{L^2(B_\rho)}^2\) by \(C_\eta G_L(t)\). Since \(\rho>3/2\) and \(V_+\le\widehat V+1/N\) on \(A\), the two input estimates give \(\int_{G_{3/2}}V_+^2\le C_\eta/N\) outside the combined exception on \(A\).
+
+Use a fixed cutoff from \(G_{3/2}\) to \(G_{23/16}\) at level zero. Then \(F_0\le C_\eta/N\) for the cutoff term \(F\) of the energy update. With \(m_*=\kappa N^{-1/2}\) for sufficiently small fixed \(\kappa>0\), the base bracket gives \(E_0\le N^{-1/2}\) except with probability \(Ce^{-c\sqrt N}\) on \(A\), including the initial exceptions~\cite[Lemmas~3.2, 3.4 and~4.1]{DG}.
+
+\textbf{Deterministic input for each subsequent step.} When the lower cutoff equals one on a cylinder \(Q=G_r\), the restriction \(z\) of its truncation there satisfies
+\[
+ \iint_Q z^{2+4/d}\le C E_{\rm prev}^{1+2/d}.
+\]
+Use the parabolic embedding stated in the proof of Dareiotis--Gerencsér's Lemma 3.3. To put \(z\) in its zero-boundary space, extend \(z(t,\cdot)\) from each \(B_r\) by radial reflection on \(r<|x|<9r/8\), mapping \(x\) to \((2r-|x|)x/|x|\), and multiply the reflected part by a smooth cutoff equal to one near \(r\) and zero near \(9r/8\). The reflection and its inverse have bounded derivatives and Jacobians on these annuli. The extension is bounded in \(L^2\) and \(H^1\) uniformly for \(5/4\le r\le3/2\) and vanishes near \(\partial B_2\). For smooth inputs the two traces at \(r\) agree, so the glued weak gradient is the piecewise one. The same extension for \(H^1\) data follows by inward dilation and mollification: \(f(\lambda\cdot)\) is defined on the larger ball \(B_{r/\lambda}\) for \(\lambda<1\), and these functions and their first derivatives converge on \(B_r\) in \(L^2\) by continuity of dilations of the respective zero extensions. Time extension by zero off the time interval preserves the two norms used by the embedding. The \(H^1\) bound on the extended function uses the \(L^2\) term, which is controlled by the supremum of the \(L^2\) norm and the bounded length of the interval. Raising the embedding to its \(2+4/d\) power gives the claimed energy exponent~\cite[proof of Lemma~3.3]{DG}. The cutoff for the upper truncation has its support in \(Q\). On the upper positive set \(z\ge\Delta\), so \(w^2\le \Delta^{-4/d} z^{2+4/d}\) everywhere. If \(L=\|\partial_t\chi^2\|_\infty+\|\nabla\chi\|_\infty^2\), the upper-level drift bound is \(F\le C L\Delta^{-4/d} E_{\rm prev}^{1+2/d}\).
+
+\textbf{First group of levels.} Fix \(a=1/(4d)\) and \(m=2d(d+2)\). Use \(m\) equally spaced steps from level zero to \(1/4\) and from the inner radius \(23/16\) down to \(11/8\), with each new cutoff supported in the preceding inner cylinder. The allowed energy after step \(i\) is \(S_i=N^{-1/2-ia}\). The ratio of the deterministic drift bound to \(S_i\) is at most
+\[
+ C_d N^{a-(2/d)(1/2+(i-1)a)},
+\]
+which tends to zero uniformly over these finitely many indices. Taking \(m_*=\kappa S_i\) in each update gives an exceptional probability at most \(\exp(-c_d N^{1-a})\) per step on the preceding good event. At the end the energy is at most \(N^{-(d+3)/2}\).
+
+\textbf{Second group of levels.} Let \(J=\lfloor\sqrt{N}\rfloor\ge1\). Use \(J\) equally spaced steps from level \(1/4\) to \(1/2\) and from inner radius \(11/8\) to \(5/4\). The radial gaps are \(1/(8J)\), and neighboring bottom times differ by the radial gap times the sum of the radii, bounded above and below by constants times \(1/J\). Smooth cutoffs therefore have \(L\le C J^2\) and the level gap is \(\Delta=1/(4J)\). Use \(S'_i=2^{-i}N^{-(d+3)/2}\) for their energy ceilings. At every step
+\[
+ F/S'_i\le C J^{2+4/d}N^{-(d+3)/d}\le C N^{-1/d}.
+\]
+The martingale probability cost with \(m_*=\kappa S'_i\) is at most \(\exp(-c N/J)\) per step. The sum of the exceptions of both groups and the initial cost is bounded by \(C e^{-c'\sqrt N}\) with adjusted constants. On the remaining subset of \(A\), with \(Z=(V-1/2)_+\), we have \(\int_{G_{5/4}} Z^2\le4 S'_J\).
+
+\textbf{Final essential supremum.} At this step use the smooth convex \(H\) with \(H=0\) on \((-\infty,0]\), \(0\le H(s)\le s_+\), and \(H(s)\ge s_+-1/4\). It is the above construction with \(\delta=1/4\). Then \(f=H\circ(g-1/2)\) is nonnegative and convex. Its first derivative and \(ff''\) are bounded for each fixed \(N\), including at both ends of the real line, because the left extension of \(g\) is affine and \(f=0\) sufficiently far to the right. Therefore \(f\) satisfies the hypotheses of \cite[Theorem~2.1(i)]{DG}. For a center \(y\) and top time \(t\), write \(Q_b=[t-b^2,t]\times B_b(y)\). Cover \(G_1\) by finitely many such \(Q_a\) with \(a=1/16\) and \(Q_{2a}\subset G_{5/4}\). On the preceding good event, the scaled input \(I_f=a^{-d-2}\|f(u)\|_{L^2(Q_{3a/2})}^2\) is at most \(\alpha=C_d S'_J\) on each cylinder. The cited theorem bounds the probability of
+\[
+ \big\{\|f(u)\|_{\infty,Q_a}^2\ge\hat C\kappa_{\rm DG}\alpha,\ I_f\le\alpha\big\}
+\]
+by \(C\kappa_{\rm DG}^{-\delta_{\rm DG}}\). Choose \(\kappa_{\rm DG}=(4\hat C\alpha)^{-1}\ge1\) and sum over the cover. On the preceding good event the additional exception for \(f(u)>1/2\) costs at most \(C\alpha^{\delta_{\rm DG}}\le Ce^{-c\sqrt N}\). Consequently \(V\le 2\) essentially on \(G_1\) outside the combined exception on \(A\), and \(u\ge h e^{-2N}-\epsilon\ge \tfrac12 e^{-3N}\) there for large \(N\).
+
+For the conditional version at a deterministic restart, apply the same proof under \(\mathbb P(\,\cdot\,|F)\) for each \(F\) of positive probability in the starting sigma field. The forward shifted Brownian motions retain their independent Brownian increments under this conditional measure, and the source constants are unchanged by the rescaling. This yields the stated conditional probability bound on the intersection with \(A\).
+
+\section{Weighted oscillation estimates}\label{sec:weighted}
+
+Fix a deterministic center \(x\), old radius \(0<\rho\le\rho_*\), and a shrink factor \(R\) to be chosen. Take \(\rho_*>0\) small enough for the coordinate balls in \eqref{eq:locality}. Write \(r=\rho/R\), \(h=4r^2\). For \(1\le D_0\le2\) and \(0<\beta\le1\) define the deterministic spatial weight
+\[
+ W_\rho(z)=
+ \begin{cases}
+ 1,& d_{\mathbb T^d}(z,x)\le\rho,\\
+ D_0(d_{\mathbb T^d}(z,x)/\rho)^\beta,& d_{\mathbb T^d}(z,x)>\rho .
+ \end{cases}
+\]
+Write \(d(z,x)=d_{\mathbb T^d}(z,x)\) and use \(W_r\) for the weight at the new radius. Let \(V\) solve the equation from an \(\mathcal F_s\)-measurable datum with \(|V_s|\le W_\rho\). Let \(V^0\) be the solution after clipping the initial datum to \([-1,1]\). Set \(Z_0=\operatorname*{ess\,sup}_{[s,s+h]\times\mathbb T^d}|V|/W_r\). For \(\varepsilon_{\rm loc}\in(0,1]\), the following bounds hold uniformly in \(s,x,\rho\) and \(L\ge1\) for sufficiently large \(R\).
+\begin{align}
+ &\mathbb P\left(\|V-V^0\|_{\infty,[s,s+h]\times B_{\rho/4}(x)}>\varepsilon_{\rm loc}\,\middle|\,\mathcal F_s\right)
+ \le C\varepsilon_{\rm loc}^{-2}e^{-cR^2}, \tag{3}\label{eq:center}\\
+ &\mathbb P\!\left(\operatorname*{ess\,sup}_{[s,s+h]\times\{d(z,x)\ge\rho/4\}}
+       |V|/W_r>(1+\varepsilon_{\rm loc})(4/R)^\beta L^\beta\,\middle|\,\mathcal F_s\right)
+       \notag\\[-0.4ex]
+ &\hspace{20mm}\le C\varepsilon_{\rm loc}^{-2}e^{-cL^2R^2}, \tag{4}\label{eq:rings}\\
+ &\mathbb P\!\left(Z_0>(1+\varepsilon_{\rm loc})D_0 L^\beta\,\middle|\,\mathcal F_s\right)
+ \le C\varepsilon_{\rm loc}^{-2}e^{-cL^2R^2}.\tag{5}\label{eq:tail}
+\end{align}
+For the annular estimates, consider clipping at a deterministic height \(B\) such that the residual vanishes in \(B_S(y)\). Write the residual as the sum of its restrictions to \(\{2^j S\le d(z,y)<2^{j+1}S\}\), \(j\ge0\). There are finitely many nonempty annuli on the torus. If \(S\) is at least the torus diameter the residual vanishes almost everywhere. For the \(j\)-th residual use the locality radius \(\ell_j=\min(2^jS/4,r_*/2)\) and deterministic datum bound \(B_j\). The datum vanishes on \(B_{4\ell_j}(y)\). For each nonempty annulus \(\ell_j\ge c\,2^jS\) because \(2^jS\) is at most the torus diameter. Suppose the observation ball lies within all these locality balls, \(S\ge c\rho\), and \(B_j\le C B\,2^{(j+1)\beta}\). Then
+\[
+ h/\ell_j^2\le C R^{-2}4^{-j}(\rho/S)^2\le h_0
+\]
+for large fixed \(R\), as required in \eqref{eq:locality}. Allocate error \(\varepsilon_{\rm loc} B\,2^{-j-1}\) to the \(j\)-th solution. If the allocation exceeds the datum bound, comparison gives the required inequality for that term. Otherwise apply \eqref{eq:locality} with their ratio. Since \(\beta\le1\), the sum of failures is at most
+\[
+ C\varepsilon_{\rm loc}^{-2}
+   \sum_{j\ge0} 2^{2j(1+\beta)}\,\exp(-c\,4^j S^2/h)
+ \le C'\varepsilon_{\rm loc}^{-2}\exp(-c'S^2/h).
+\]
+The last bound follows, for \(S^2/h\) above a fixed positive constant, by absorbing the powers of \(2^j\) into half the Gaussian exponent and summing. The comparison principle bounds the solution with clipped datum by \(B\). All the auxiliary solutions have the same coefficients and increments, so the reconstruction uses linearity without any independence between annuli.
+
+For \eqref{eq:center}, \(y=x\), \(S=\rho\), \(B=1\), and \(|V_s-\operatorname{clip}(V_s)|\le W_\rho\), so \(B_j\le2\cdot2^{(j+1)\beta}\). The observation ball is \(B_{\rho/4}(x)\), contained in every locality ball after decreasing \(\rho_*\) if needed. The same calculation with \(y=x\), \(S=L\rho\), \(B=D_0 L^\beta\) gives \(\|V\|_{\infty,[s,s+h]\times B_{\rho/4}}\le(1+\varepsilon_{\rm loc})D_0L^\beta\) outside a failure of the bound in \eqref{eq:tail}.
+
+For \eqref{eq:rings}, split the outer region into rings \(a_i\le d(z,x)<2a_i\) with \(a_i=2^i\rho/4\). Cover each nonempty ring by at most \(C_d\) balls \(B_{c_d a_i}(y)\) with centers in the ring, taking the fixed small ball ratio \(c_d\) so the balls lie within every locality ball used below. Such a cover follows by packing balls of radius \(c_d a_i/3\) inside \(B_{3a_i}(x)\), using the torus volume bounds for radii up to its diameter. For each center use \(S=L a_i\) and \(B=D_0(4La_i/\rho)^\beta\). On \(B_S(y)\) one has \(d(z,x)\le (2+L)a_i\le4L a_i\) and \(4La_i/\rho\ge1\), so the residual vanishes there. On the \(j\)-th residual annulus the triangle inequality gives \(d(z,x)\le2a_i+2^{j+1}La_i\le4\cdot 2^j La_i\), so \(B_j\le B 2^{j\beta}\). The observation balls are covered by the locality radii from \eqref{eq:locality} since \(2^j S\ge a_i\) and \(a_i\) is at most the diameter. Thus the output on this observation ball is at most \((1+\varepsilon_{\rm loc})B\) except on the indicated failure. For the points of the ring, \(W_r\ge D_0(Ra_i/\rho)^\beta\) because \(R>4\). For ring \(i\), the inner clipping radius \(S_i=La_i\) has \(S_i^2/h=L^2R^2 4^i/64\). Dividing by \(W_r\) and summing the errors over rings gives \eqref{eq:rings}. Combining the central bound and \eqref{eq:rings}, since \(W_r\ge1\) and \((4/R)^\beta\le1\), gives \eqref{eq:tail}.
+
+\subsection{Conditional contraction}\label{sec:contract}
+
+Fix \(\mu=d+4\) and \(P_0=4(\mu+2)\). Take \(N\) sufficiently large as specified below and set
+\[
+ \begin{gathered}
+ q=\tfrac12 e^{-3N},\qquad R=\lceil N\rceil,\qquad \varepsilon_{\rm loc}=q/16,\\
+ D_0=1+4q,\qquad \beta=\frac{8q}{\log(R/4)},\qquad p=\frac{P_0\log R}{q}.
+ \end{gathered}
+\]
+Require \(q\le1/16\), \(R\ge16\), \(0<\beta\le1\) and \(p>1\). In particular \(p\beta\le16P_0\) and \((1+\varepsilon_{\rm loc})(4/R)^\beta\le 1-3q\). The last inequality follows from \(e^{-8q}\le 1-8q+32q^2\).
+
+For a solution with the weighted initial bound above, let \(G\) be the event that \(\|V-V^0\|_{\infty,[s,s+h]\times B_{\rho/4}}\le\varepsilon_{\rm loc}\) and \(|V|\le(1-3q)W_r\) essentially on the outer part of the full step. By \eqref{eq:center} and \eqref{eq:rings},
+\[
+ \mathbb P(G^c\mid\mathcal F_s)\le C q^{-2}\exp(-cR^2).
+\]
+At time \(s\) choose \(\sigma=1\) if \(\{V^0(s,\cdot)\ge0\}\) occupies at least half of \(B_{2r}(x)\), and take \(\sigma=-1\) otherwise. Thus \(\{\sigma V^0(s,\cdot)\ge0\}\) always occupies at least half of the ball. The solution \(1+\sigma V^0\) is nonnegative by comparison. Let \(H\) be the event that \(1+\sigma V^0\ge q\) essentially on
+\[
+ Q_{\rm late}=[s+3r^2,s+4r^2]\times B_r(x).
+\]
+The initial data for \(1+\sigma V^0\) are at least one on that half-ball, so \(\mathbb P(H^c\mid\mathcal F_s)\le C\exp(-c\sqrt N)\) by the local estimate \eqref{eq:harnack}.
+
+At time \(s+h\) select \(m=\sigma q/2\) on \(H\cap G\) and \(m=0\) otherwise. Define
+\[
+ Z=\operatorname*{ess\,sup}_{[s+3r^2,s+4r^2]\times\mathbb T^d}|V-m|/W_r .
+\]
+Both events and \(Z\) are \(\mathcal F_{s+h}\)-measurable, since their norms are measurable functionals of the trajectory up to \(s+h\). All of these quantities are finite by comparison with the deterministic maximum of \(W_\rho\) for each fixed \(\rho\).
+
+On \(G\cap H\), the clipped core interval for \(\sigma V^0\) is \([-1+q,1]\), whose midpoint is \(q/2\). In \(B_r(x)\) the error for \(V\) is at most \(\varepsilon_{\rm loc}\). Thus \(|V-m|\le1-q/2+\varepsilon_{\rm loc}\le1-q/4\) there on the late interval. In \(B_{\rho/4}(x)\setminus B_r(x)\), comparison and \eqref{eq:center} give \(|V-m|\le1+\varepsilon_{\rm loc}+q/2\le(1-q/4)D_0\le(1-q/4)W_r\). In the outer region, \eqref{eq:rings} gives \(|V-m|\le(1-3q)W_r+q/2\le(1-q/4)W_r\). Hence \(Z\le1-q/4\) on \(G\cap H\). On \(G\cap H^c\) the center is zero and \(Z\le1+\varepsilon_{\rm loc}\). On \(G^c\) the center is also zero, hence \(Z\le Z_0\).
+
+For the last event, put \(B_0=(1+\varepsilon_{\rm loc})D_0\). The estimate \eqref{eq:tail} and the conditional tail integral formula give
+\[
+ \begin{split}
+ \mathbb E(Z_0^p\mathbf{1}_{G^c}\mid\mathcal F_s)
+ &\le B_0^p\mathbb P(G^c\mid\mathcal F_s)
+      + B_0^p p\beta\int_1^\infty L^{p\beta-1}
+                        \mathbb P(Z_0>B_0 L^\beta\mid\mathcal F_s)\,dL\\
+ &\le C_{d,P_0} B_0^p q^{-2}\exp(-c'R^2).
+ \end{split}
+\]
+The first inequality uses the tail above \(B_0\) without restricting the integrand to \(G^c\). The substitution in the tail integral is a change of a deterministic variable. The estimate for its integral uses \(p\beta\le16P_0\). Equivalently, conditional integration can be justified by multiplying by \(\mathbf{1}_F\) for any \(F\in\mathcal F_s\) and using ordinary Tonelli.
+
+Combining the three events,
+\begin{equation}
+ \begin{split}
+ \mathbb E(Z^p\mid\mathcal F_s)
+ &\le (1-q/4)^p+(1+\varepsilon_{\rm loc})^p C e^{-c\sqrt N}
+          +C_{d,P_0}B_0^p q^{-2} e^{-c'R^2}\\
+ &\le R^{-\mu}
+ \end{split}                                                           \tag{6}\label{eq:moment}
+\end{equation}
+for all sufficiently large \(N\). The first term is at most \(R^{-P_0/4}=R^{-\mu-2}\). The second term is at most \(C R^{P_0/16}e^{-c\sqrt N}\). For the third term \(B_0^p\le R^{(4+1/16)P_0}\) and \(q^{-2}=4e^{6N}\). Since \(R=\lceil N\rceil\), both additional terms are \(o(R^{-\mu})\). Fix one such \(N\), including the earlier constraints of \eqref{eq:locality} and \eqref{eq:center}--\eqref{eq:tail}. In particular the exponents, cutoffs and conditional estimates are uniform in the old physical radius \(\rho\).
+
+For a solution with a past-measurable bound \(|u(s)-c_s|\le A_s W_\rho\), \(A_s\ge0\), apply the normalized construction when \(A_s>0\). One may solve first for the bounded normalized datum \((u(s)-c_s)/A_s\). By linearity and uniqueness the original solution is \(c_s+A_s V\) thereafter. On \(A_s=0\), use the constant solution. Taking \(A_{s+h}=A_s Z\) and \(c_{s+h}=c_s+A_s m\) gives the output weighted bound on the whole late time interval and the conditional inequality
+\begin{equation}
+ \mathbb E(A_{s+h}^p\mid\mathcal F_s)\le R^{-\mu} A_s^p.                \tag{7}\label{eq:iteration}
+\end{equation}
+The bound at the end time holds in \(L^2\) as well. For each sample, the convex set of \(L^2\) functions bounded by the announced profile is closed. The bound holds for almost every time in the late interval, so \(L^2\) continuity reaches the endpoint. The new center and amplitude are measurable at that endpoint. Starting from deterministic bounded amplitude and center, their absolute values also have finite deterministic bounds at every fixed finite chain length by comparison of \(V\) with \(\|W_\rho\|_\infty\). The events controlling the late slab may involve all observations in that slab, and the next restart uses them only after its end.
+
+\section{The joint Hölder representative}\label{sec:representative}
+
+Fix a strip \([\tau,T]\) with \(0<\tau<T<\infty\) for now. Take \(0<r_0\le \rho_*\) small enough that \(4r_0^2/(R^2-1)<\tau/2\) and \(r_0<1\). Set \(r_j=r_0R^{-j}\). For a deterministic top time \(t\ge\tau\), center \(x\), and integer \(n\ge1\), define starting times
+\[
+ s_j=t-4\sum_{\ell=j}^{n} r_\ell^2,\quad j=1,\ldots,n,
+ \qquad s_{n+1}=t.
+\]
+They are increasing, \(s_{j+1}-s_j=4r_j^2\), and \(s_1>0\). At \(s_1\) start with center \(0\), amplitude \(K\), and radius \(r_0\) using the global comparison. Apply \eqref{eq:iteration} successively at \((s_j,r_{j-1},r_j)\). The last endpoint amplitude \(A_n=A_{s_{n+1}}\) satisfies \(\mathbb E A_n^p\le K^pR^{-\mu n}\). The last late interval is \([s_n+3r_n^2,s_n+4r_n^2]=[t-r_n^2,t]\), and \(W_{r_n}=1\) on \(B_{r_n}(x)\). The weighted bound about the last center therefore gives
+\[
+ \operatorname*{ess\,osc}_{[t-r_n^2,t]\times B_{r_n}(x)}u\le2 A_n .
+\]
+The proof uses the increasing times separately for each deterministic top time, center and \(n\). These constructions may share randomness and the following estimate requires only their marginal probabilities.
+
+At level \(n\) choose a finite \(r_n/8\)-net of spatial centers and top times spaced by \(r_n^2/4\), covering \([\tau,T+r_n^2]\). The centers number at most \(C_d r_n^{-d}\) and the times number at most \(C_{\tau,T}r_n^{-2}\). The corresponding late cylinders can be chosen with top time at least \(\tau\). Two points of the strip at parabolic distance
+\[
+ d_{\rm p}((t,x),(s,y))=\max\{|t-s|^{1/2},d_{\mathbb T^d}(x,y)\}
+\]
+at most \(r_n/8\) lie in the interior of one such cylinder. Indeed pick a closest net center to the first point and choose a top time between \(r_n^2/4\) and \(r_n^2/2\) after the later time. The finitely many tops beyond \(T\) use the solution up to \(T+1\).
+
+With \(\gamma=1/p>0\), Markov's inequality and the finite union bound give probability at most
+\[
+ C_{\tau,T,d} r_0^{-(d+2)} R^{(d+2-\mu+\gamma p)n}
+ = C_{\tau,T,d} r_0^{-(d+2)} R^{-n}
+\]
+that some level-\(n\) cylinder has essential oscillation exceeding \(2K R^{-\gamma n}\). This includes every center and top at that level. Borel--Cantelli gives a single event on which all of these oscillation bounds hold for all sufficiently large \(n\). Comparison absorbs finitely many earlier scales into a finite sample-dependent constant.
+
+For each sample in this event, take a full measure subset of the strip on which all the countably many cylinder oscillation bounds hold pointwise for pairs in each cylinder. In each cylinder remove the space--time null set where the value lies outside the interval from the essential infimum to the essential supremum. Removing the countable union of these sets gives the required subset. At parabolic distance \(\delta>0\) sufficiently small, choose \(n\) with \(r_{n+1}/8<\delta\le r_n/8\). The two points are covered by a level-\(n\) cylinder, and \(R^{-\gamma n}\le (8R\delta/r_0)^\gamma\). This proves the joint parabolic Hölder estimate on the full measure subset. That subset is dense, so the path extends uniquely and continuously to the closed strip. Its spatial \(L^2\) evaluation agrees with the variational path for almost every time by the space-time agreement. The continuity of both maps into \(L^2\) makes them agree at every time of the strip, including its two ends.
+
+Apply this construction on the countable strips \([1/j,j]\), \(j\ge2\). Their probability-one events intersect and their continuous representatives agree on every overlap by the \(L^2\) equality and spatial continuity. A single jointly measurable version is obtained by taking limits of normalized spatial ball averages of the given \(L^2\)-valued variational solution at each \((t,x)\) as the radii decrease along a fixed sequence, setting the value to zero if a finite limit fails to exist and setting \(\widetilde u(0,\cdot)=u_0\). The averages are jointly measurable by the \(L^2\) path measurability and continuity of spatial ball translations in \(L^2\). On the common event the limit equals the continuous representatives at every positive time and location. These representatives have the same \(L^2\) time traces as the original solution.
+
+\section*{Use of AI tools}
+OpenAI Codex was used in developing the proof, checking mathematical steps, and preparing the manuscript.
+
+\begin{thebibliography}{9}
+\bibitem{ASV} A. Agresti, M. Sauerbrey, and M. Veraar,
+\emph{A stochastic flow approach to De Giorgi--Nash--Moser estimates for SPDEs with smooth transport noise},
+arXiv:2511.12692v1 (2025), \url{https://arxiv.org/abs/2511.12692v1}.
+
+\bibitem{AIM} S. Brunton, M. J. Colbrook, M. V. de Hoop, G. Stepaniants,
+A. Townsend, and R. Ward, \emph{AIM---Open Applied Problems}, Problem 454 (2026).
+\href{https://github.com/MColbrook/AIM/blob/b2ec0fac559f532fc0ed04fce81deea0ce07c68b/problems/454-rough-transport-spde-holder.md}{Problem at revision \texttt{b2ec0fac559f}}.
+
+\bibitem{DG} K. Dareiotis and M. Gerencsér,
+\emph{Local \(L_\infty\)-estimates, weak Harnack inequality, and stochastic continuity of solutions of SPDEs},
+J. Differential Equations \textbf{262} (2017), no.~1, 615--632.
+\href{https://doi.org/10.1016/j.jde.2016.09.038}{doi:10.1016/j.jde.2016.09.038}.
+\url{https://arxiv.org/abs/1503.04472v2}.
+\end{thebibliography}
+
+\end{document}
