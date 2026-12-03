@@ -2,9 +2,9 @@
 
 **Area:** Spatial epidemics and nonequilibrium phase transitions
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-17
+**Last checked:** 2026-12-03
 
 ## Problem statement
 
@@ -49,7 +49,9 @@ The contact process is a basic susceptible–infected–susceptible epidemic mod
 
 ## Status review
 
-**Literature check:** Open in cited literature; no later resolution located.
+**Submitted claim (2026-12-03).** Kaiwen Jin's Theorem 1 proposes a strict threshold gap for the full stated class, on each given Cayley graph. Two Codex sessions supplied a reader report and a mathematical referee report on the same draft, followed by an author revision. Independent mathematical review is requested. [Proof](../research/solutions/314-kaiwen-jin-contact-process-weak-survival/paper/main.pdf) · [Target comparison](../research/solutions/314-kaiwen-jin-contact-process-weak-survival/TARGET_COMPARISON.md) · [Review scope and build checks](../research/solutions/314-kaiwen-jin-contact-process-weak-survival/VERIFICATION.md)
+
+**Literature check (2026-09-17).** The sources reviewed at the original check left the full target open.
 
 The literature check on 2026-09-17 covered weak/intermediate survival, distinct local and global critical values, Cayley/transitive nonamenable graphs, proof and counterexample searches, and author corrections. The [evidence record](../research/expansion-2026-09/candidates/contact-process-nonamenable-weak-survival.json) gives exact queries, hypotheses and access limits.
 
