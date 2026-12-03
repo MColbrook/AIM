@@ -2,9 +2,9 @@
 
 **Area:** Geometric dynamics / optimal circumscribed paths
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-03
 
 ## Problem statement
 
@@ -24,6 +24,6 @@ This dynamical system encodes stationary perimeter problems for polygons circums
 
 ## Status review
 
-**Literature check:** Open in cited literature; no later resolution located.
+**Proposed resolution:** Kaiwen Jin's [manuscript](../research/solutions/265-outer-length-billiard-integrability/manuscript.pdf) proves the stated implication for the circle-based outer-length map throughout the exterior of any smooth positively curved compact convex body. See the [target comparison](../research/solutions/265-outer-length-billiard-integrability/TARGET_COMPARISON.md) and [review status](../research/solution_reviews/265-review-status.md). Independent mathematical review is pending.
 
-The March 2026 constructions produce a prescribed periodic invariant curve, not a foliation of the whole exterior. Rigidity theorems for outer-area and symplectic billiards concern different maps. Searches included “outer length billiards totally integrable ellipse 2026”, “fourth billiard rigidity”, and the Bialy–Tabachnikov title. No full rigidity theorem or nonelliptic example was located.
+**Literature check (2026-12-03):** The March 2026 constructions yield a prescribed periodic invariant curve. Rigidity results for ordinary outer, outer-area and symplectic billiards concern other maps. Searches combining “outer-length billiard” or “fourth billiard” with “total integrability” and “ellipse rigidity” found no earlier proof of the stated implication in the sources checked.

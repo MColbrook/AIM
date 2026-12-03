@@ -2,7 +2,7 @@
 
 [Repository overview](README.md) · [Solved and claimed solutions](RESOLVED.md)
 
-**844 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
+**843 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
 
 ## Browse by subject
 
@@ -23,7 +23,7 @@
 | [Many-body physics, quantum information and wave analysis](#many-body-physics-quantum-information-and-wave-analysis) | [24](#spectral3-open) | [15](#spectral3-solved) |
 | [Nonlinear waves, fluids and kinetic equations](#nonlinear-waves-fluids-and-kinetic-equations) | [51](#waves-fluids-kinetics-open) | [8](#waves-fluids-kinetics-solved) |
 | [Diffusion, materials and variational problems](#diffusion-materials-and-variational-problems) | [54](#diffusion-materials-open) | [16](#diffusion-materials-solved) |
-| [Applied geometry, control and information](#applied-geometry-control-and-information) | [38](#inverse3-open) | [11](#inverse3-solved) |
+| [Applied geometry, control and information](#applied-geometry-control-and-information) | [37](#inverse3-open) | [11](#inverse3-solved) |
 | [Stochastic dynamics, reaction networks and applied optimization](#stochastic-dynamics-reaction-networks-and-applied-optimization) | [37](#stochastic3-open) | [9](#stochastic3-solved) |
 | [Bayesian inverse problems and uncertainty quantification](#bayesian-inverse-problems-and-uncertainty-quantification) | [3](#bayesian-inverse-uncertainty-quantification-open) | [0](#bayesian-inverse-uncertainty-quantification-solved) |
 | [Complex analysis and potential theory](#complex-analysis-and-potential-theory) | [50](#complex-analysis-potential-theory-open) | [10](#complex-analysis-potential-theory-solved) |
@@ -1165,7 +1165,6 @@
 | 262 | [The minimum-area universal cover of planar diameter-one sets](problems/262-lebesgue-universal-cover.md) | 🔵 OPEN | Geometric optimization / universal containment |
 | 263 | [Decidability of exact hyperplane reachability for a linear ODE](problems/263-continuous-skolem-decidability.md) | 🔵 OPEN | Continuous dynamics / formal verification |
 | 264 | [A perfectly conducting obstacle from one electromagnetic plane wave](problems/264-a-perfectly-conducting-obstacle-from-one-electromagnetic-plane-wave.md) | 🟡 PARTIAL | Inverse electromagnetic scattering |
-| 265 | [Are all totally integrable outer-length billiards ellipses?](problems/265-outer-length-billiard-integrability.md) | 🔵 OPEN | Geometric dynamics / optimal circumscribed paths |
 | 292 | [Polynomial-time detection below the planted-clique square-root threshold](problems/292-planted-clique.md) | 🔵 OPEN | Statistical inference and average-case computational complexity |
 | 299 | [Capacity of the two-receiver Gaussian broadcast channel with feedback](problems/299-gaussian-broadcast-feedback.md) | 🔵 OPEN | Applied geometry, control and information |
 | 316 | [Decidability of zeros in integer linear recurrences](problems/316-discrete-skolem-decidability.md) | 🔵 OPEN | Discrete dynamics and formal verification |
@@ -1201,6 +1200,12 @@
 | 412 | [Sharp vanishing-viscosity control time for downstream transport](problems/412-positive-transport-sharp-uniform-control-time.md) | ✅ SOLVED | Counterexample | [Proof](https://arxiv.org/pdf/2609.35355v1) | [Review](research/solution-status-audit-2026-11-03/lane-b/412.json) |
 | 415 | [Uniform control of Neumann advection–diffusion for non-gradient flows](problems/415-nongradient-neumann-uniform-control.md) | ✅ SOLVED | Affirmative proof | [Proof](research/solutions/415-nongradient-neumann-uniform-control/paper/main.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/415-review.md) |
 | 417 | [Polynomial growth of reachable neighborhoods for analytic control systems](problems/417-analytic-reachable-set-polynomial-growth.md) | ✅ SOLVED | Counterexample | [Proof](research/solutions/417-polynomial-reachable-growth-counterexample/paper/main.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/417-review.md) |
+
+### Solution claimed
+
+| ID | Problem | Status | Outcome | Proof | Review |
+| --- | --- | --- | --- | --- | --- |
+| 265 | [Are all totally integrable outer-length billiards ellipses?](problems/265-outer-length-billiard-integrability.md) | 🟠 SOLUTION CLAIMED | The manuscript proves that full-exterior integrability of the circle-based outer-length billiard forces the boundary to be an ellipse. | [Proof](research/solutions/265-outer-length-billiard-integrability/manuscript.pdf) | [Review](research/solution_reviews/265-review-status.md) |
 
 ## Stochastic dynamics, reaction networks and applied optimization
 
@@ -1520,7 +1525,7 @@ Adding a batch does not revalidate earlier entries. Counts below include only cu
 | --- | ---: | --- |
 | Original collection | 62 | 2026-09-08–2026-11-03 |
 | Second collection | 76 | 2026-09-08–2026-11-03 |
-| Third collection | 77 | 2026-09-13–2026-11-03 |
+| Third collection | 76 | 2026-09-13–2026-11-03 |
 | September 2026 expansion — batch 1 | 8 | 2026-09-17 |
 | September 2026 expansion — batch 2 | 9 | 2026-09-17–2026-10-30 |
 | September 2026 expansion — batch 3 | 10 | 2026-09-17 |
