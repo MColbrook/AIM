@@ -2,9 +2,9 @@
 
 **Area:** Applied harmonic analysis and communication channels
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-03
 ## Problem statement
 
 Put $`g(t)=2^{1/4}e^{-\pi t^2}`$. For each $`\delta>1`$ and full-rank lattice $`\Lambda\subset\mathbb R^2`$ of covolume $`1/\delta`$, let $`A_\Lambda,B_\Lambda`$ be the largest lower and smallest upper constants in
@@ -31,12 +31,10 @@ The ratio measures how unevenly Gaussian time-frequency measurements respond to 
 2. M. Faulhuber, [The Strohmer and Beaver Conjecture for Gaussian Gabor Systems — A Deep Mathematical Problem(?)](https://arxiv.org/abs/1905.05051), *SampTA* (2019), §III, Conjectures III.1–III.2; [published article](https://doi.org/10.1109/SampTA45681.2019.9030963).
 3. M. Faulhuber, A. Gumber and I. Shafkulovska, [The AGM of Gauss, Ramanujan’s corresponding theory, and spectral bounds of self-adjoint operators](https://doi.org/10.1007/s00605-024-02051-0), *Monatshefte für Mathematik* (2025), §§6–7.
 
+4. L. Bétermin, M. Faulhuber and S. Steinerberger, [A variational principle for Gaussian lattice sums](https://doi.org/10.1017/fmp.2026.10040), *Forum of Mathematics, Pi* **14** (2026), e22, Theorem 1.1 and Appendix A.1.
+
 ## Status review
 
-**Known cases:** The hexagonal-lattice bound is established in special sampling-density regimes, including even integer densities.
+**Known cases:** At even integer densities, the exact scalar spectral formulas combined with the theta-sum theorems in [Montgomery's work](https://doi.org/10.1017/S0017089500007047) and [Bétermin–Faulhuber–Steinerberger](https://doi.org/10.1017/fmp.2026.10040) give the asserted condition-number inequality.
 
-**Remaining target:** Optimality among all lattices at every real sampling density greater than one.
-
-**Literature check:** Open in cited literature; no later resolution located.
-
-The third reference still treats the general Strohmer–Beaver assertion as conjectural. Theta-function methods settle special density regimes, including even integer densities, without settling all real densities above one. Searches through the review date for arbitrary-density Gaussian Gabor optimality located no general proof or counterexample. The determinant in the displayed lattice is exactly 1/δ.
+**Solution claim:** Kaiwen Jin proposes a computer-assisted proof for every real density greater than one. The paper compares the exact spectral endpoints over all phases and treats all full-rank lattice shapes. It gives equality precisely for orthogonal images of the specified hexagonal lattice. [Paper](../research/solutions/449-gaussian-gabor-hexagonal-optimality/paper/main.pdf), [target comparison](../research/solutions/449-gaussian-gabor-hexagonal-optimality/TARGET_COMPARISON.md), [reproduction and review](../research/solutions/449-gaussian-gabor-hexagonal-optimality/README.md).
