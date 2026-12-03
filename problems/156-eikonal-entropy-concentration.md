@@ -2,9 +2,9 @@
 
 **Area:** Variational interfaces and nonlinear PDE
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-03
 
 ## Problem statement
 
@@ -28,6 +28,8 @@ Entropy measures encode the limiting interfacial energy in the Aviles–Giga mod
 
 ## Status review
 
-**Literature check:** Open in cited literature; no later resolution located.
+**Proposed solution:** The [paper](../research/solutions/156-eikonal-entropy-concentration/paper/main.pdf) claims the complete concentration statement for finite entropy productions. See the [target comparison](../research/solutions/156-eikonal-entropy-concentration/TARGET_COMPARISON.md) and [review status](../research/solutions/156-eikonal-entropy-concentration/README.md). Independent mathematical review is requested.
+
+**Literature check:** The cited theorem assumes supercritical Besov regularity. The submitted manuscript addresses the critical finite-entropy class.
 
 The 2026 article leaves the critical case open. Its Theorem 1.1 proves concentration with additional Besov regularity $`B^{1/p}_{p,\infty}`$, $`p<3`$, for odd entropies plus constants (class $`\widetilde{\mathrm{ENT}}`$ in equation (1.4)). Searches for “eikonal entropy production rectifiability conjecture 2026” and the exact Lamy–Marconi title located no unconditional result. This entry concerns concentration, not identification of the entire Aviles–Giga $`\Gamma`$-limit.
