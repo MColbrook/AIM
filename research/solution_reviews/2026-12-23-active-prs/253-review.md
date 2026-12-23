@@ -1,0 +1,13 @@
+# AIM 045 and pull request 253
+
+Reviewed 2026-12-23 by OpenAI Codex (AI) at [submitted commit](https://github.com/MColbrook/AIM/pull/253/commits/3655a682aa54cb45d03a50fbf7869e0eb98bd418) against the [canonical target](../../../problems/045-is-there-a-uniform-polynomial-bound-for-three-commuting-contractions.md) at base **b2ec0fac559f532fc0ed04fce81deea0ce07c68b**. The [submitted proof](../../045-three-commuting-contractions/main.pdf) is preserved with the original attribution. The mathematical audit was performed by AI. It provides no human peer review or local Lean verification.
+
+**Decision** — Solved. Counterexample with three commuting nilpotent contractions.
+
+Theorem 1.1 gives scalar polynomials of tridisc supremum at most one and arbitrarily large evaluated norm on finite-dimensional commuting contraction triples. These triples suffice to refute the universal quantifier in AIM 045.
+
+The three orders reverse exactly one comparison at the first differing bit. Counting prefixes where two orders agree gives the two subsequence bounds. In the scalar construction the one-order positive cone is closed under addition, so the Taylor cutoff preserves the required support and its constant term. Disjoint child variables give the L2 estimate and identify the selected coefficients. The base-B substitution is applied after the support is fixed, and domination of lower powers gives injectivity and positive exponents.
+
+In the Gram argument, the truncated coordinate shifts commute on the down-set. The shifted discrepancy reindexes by displacement and has either clique or star form. A star adds one center because the disjoint intervals identify the crossing index. The chosen diagonal charges dominate the star quadratic form by Cauchy–Schwarz. The path bound counts unit, center and leaf charges separately, using the two ordered ranks on the localized intervals and the group bound for unit charges. Each contribution is at most six times q to the nineteenth power. Nilpotent iteration gives positivity of the Gram form and the quotient shifts are contractions. Maximal endpoints represent the same unit vector, and the combined lower bound grows like two to the s divided by the square root of s.
+
+Hartz's homogeneous and degree-band bounds and Hartz–Wang's cyclic matrix method are credited in the submission. A subsequent quantitative preprint explicitly cites this exact PR revision and strengthens the qualitative result with degree and dimension bounds. Its reported Lean proof is external evidence and was not replayed for AIM. [Quantitative follow-up and attribution](https://hexagonmath.org/pdf/2612.05427v1).

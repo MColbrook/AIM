@@ -2,7 +2,7 @@
 
 **Area:** Spectral theory and spectral geometry
 **Status:** 🟡 PARTIAL
-**Last checked:** 2026-11-03
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -28,6 +28,10 @@ The constant $`\alpha`$ gives the sharp logarithmic Sobolev inequality and the c
 4. M. J. Colbrook, [*A flat torus with logarithmic Sobolev constant below half its spectral gap*](../research/solutions/1019-flat-torus-log-sobolev/aim1019.pdf), 3 November 2026. [TeX source](../research/solutions/1019-flat-torus-log-sobolev/aim1019.tex), [package and reproduction](../research/solutions/1019-flat-torus-log-sobolev/README.md), and [independent AI review](../research/solution_reviews/2026-11-03-spectral-batch/1019-review.md).
 
 ## Status review
+
+**Additional reviewed progress (2026-12-23)** — [Sharper explicit triangular-torus bound](../research/solution_reviews/2026-12-23-active-prs/223-review.md) · [Unique planar minimizing shape](../research/solution_reviews/2026-12-23-active-prs/226-review.md) · [Dimension-dependent comparison](../research/solution_reviews/2026-12-23-active-prs/230-review.md) · [Half-gap transition curve](../research/solution_reviews/2026-12-23-active-prs/232-review.md) · [Reduction to perfect frequency forms](../research/solution_reviews/2026-12-23-active-prs/233-review.md) · [Dimension descent and minimizing-shape dichotomy](../research/solution_reviews/2026-12-23-active-prs/234-review.md).
+
+**Reviewed progress (2026-12-23)** — Exact circle-fiber equality on a family of skew tori. [Proof](../research/solutions/1019-flat-torus-log-sobolev/circle-fiber-skew/proof.md) · [Independent AI audit](../research/solution_reviews/2026-12-23-active-prs/261-review.md).
 
 **Known cases:** The universal equality fails: a flat torus has $`\lambda(T)=1`$ and $`\alpha(T)\le1296/2669<1/2`$. The witness extends to an open family of metrics and every dimension at least two. Rectangular-product equality remains a separate known case.
 

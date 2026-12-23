@@ -2,9 +2,9 @@
 
 **Area:** Kinetic geometry and hard-particle systems
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -29,6 +29,10 @@ This asks whether a statistically homogeneous and isotropic hard-disk system can
 2. Yaar Solomon and Barak Weiss, *Dense forests and Danzer sets*, Annales Scientifiques de l’École Normale Supérieure 49 (2016), 1049–1070. [Paper](https://arxiv.org/abs/1406.3807). Geometric background on uniformly discrete configurations, cited by Benjamini–Shamov; it is not a solution of the moving-disk question.
 
 ## Status review
+
+**Resolution (2026-12-23)** — Affirmative construction. Kaiwen Jin's manuscript in [PR #217](https://github.com/MColbrook/AIM/pull/217) covers the full problem statement. [Proof](../research/solutions/165-stationary-noncolliding-billiards/paper.pdf) · [Independent AI audit](../research/solution_reviews/2026-12-23-active-prs/217-review.md).
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

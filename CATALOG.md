@@ -2,29 +2,29 @@
 
 [Repository overview](README.md) · [Solved and claimed solutions](RESOLVED.md)
 
-**844 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
+**837 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
 
 ## Browse by subject
 
 | Subject group | Open targets | Solved |
 | --- | ---: | ---: |
 | [Spectral theory and spectral geometry](#spectral-theory-and-spectral-geometry) | [39](#spectral-open) | [16](#spectral-solved) |
-| [Operators, matrices and computation](#operators-matrices-and-computation) | [60](#operators-open) | [27](#operators-solved) |
+| [Operators, matrices and computation](#operators-matrices-and-computation) | [58](#operators-open) | [29](#operators-solved) |
 | [Inverse problems, control and dynamics](#inverse-problems-control-and-dynamics) | [20](#inverse-open) | [9](#inverse-solved) |
 | [PDEs, fluids and materials](#pdes-fluids-and-materials) | [50](#pdes-materials-open) | [11](#pdes-materials-solved) |
-| [Probability, statistics and learning](#probability-statistics-and-learning) | [59](#probability-statistics-open) | [14](#probability-statistics-solved) |
+| [Probability, statistics and learning](#probability-statistics-and-learning) | [58](#probability-statistics-open) | [15](#probability-statistics-solved) |
 | [Numerical analysis and scientific computing](#numerical-analysis-and-scientific-computing) | [17](#numerical-analysis-open) | [12](#numerical-analysis-solved) |
 | [Geometry and topology](#geometry-and-topology) | [167](#geometry-topology-open) | [24](#geometry-topology-solved) |
-| [Combinatorics, optimization and information theory](#combinatorics-optimization-and-information-theory) | [22](#optimization-information-open) | [4](#optimization-information-solved) |
-| [Waves, quantum systems and spectral geometry](#waves-quantum-systems-and-spectral-geometry) | [24](#spectral2-open) | [8](#spectral2-solved) |
+| [Combinatorics, optimization and information theory](#combinatorics-optimization-and-information-theory) | [21](#optimization-information-open) | [5](#optimization-information-solved) |
+| [Waves, quantum systems and spectral geometry](#waves-quantum-systems-and-spectral-geometry) | [23](#spectral2-open) | [9](#spectral2-solved) |
 | [Imaging, control, geometry and dynamics](#imaging-control-geometry-and-dynamics) | [22](#inverse2-open) | [8](#inverse2-solved) |
-| [Fluids, kinetic theory and continuum mechanics](#fluids-kinetic-theory-and-continuum-mechanics) | [36](#continuum2-open) | [12](#continuum2-solved) |
+| [Fluids, kinetic theory and continuum mechanics](#fluids-kinetic-theory-and-continuum-mechanics) | [35](#continuum2-open) | [13](#continuum2-solved) |
 | [Stochastic growth, populations and statistical mechanics](#stochastic-growth-populations-and-statistical-mechanics) | [22](#stochastic2-open) | [9](#stochastic2-solved) |
 | [Many-body physics, quantum information and wave analysis](#many-body-physics-quantum-information-and-wave-analysis) | [24](#spectral3-open) | [15](#spectral3-solved) |
 | [Nonlinear waves, fluids and kinetic equations](#nonlinear-waves-fluids-and-kinetic-equations) | [51](#waves-fluids-kinetics-open) | [8](#waves-fluids-kinetics-solved) |
 | [Diffusion, materials and variational problems](#diffusion-materials-and-variational-problems) | [54](#diffusion-materials-open) | [16](#diffusion-materials-solved) |
 | [Applied geometry, control and information](#applied-geometry-control-and-information) | [38](#inverse3-open) | [11](#inverse3-solved) |
-| [Stochastic dynamics, reaction networks and applied optimization](#stochastic-dynamics-reaction-networks-and-applied-optimization) | [37](#stochastic3-open) | [9](#stochastic3-solved) |
+| [Stochastic dynamics, reaction networks and applied optimization](#stochastic-dynamics-reaction-networks-and-applied-optimization) | [36](#stochastic3-open) | [10](#stochastic3-solved) |
 | [Bayesian inverse problems and uncertainty quantification](#bayesian-inverse-problems-and-uncertainty-quantification) | [3](#bayesian-inverse-uncertainty-quantification-open) | [0](#bayesian-inverse-uncertainty-quantification-solved) |
 | [Complex analysis and potential theory](#complex-analysis-and-potential-theory) | [50](#complex-analysis-potential-theory-open) | [10](#complex-analysis-potential-theory-solved) |
 | [Continuous optimization and variational analysis](#continuous-optimization-and-variational-analysis) | [4](#continuous-optimization-open) | [0](#continuous-optimization-solved) |
@@ -128,8 +128,6 @@
 | 036 | [Arveson–Douglas essential normality for homogeneous ideals](problems/036-arveson-douglas.md) | 🔵 OPEN | Multivariable operator theory |
 | 039 | [Deterministic sensing matrices with optimal RIP measurement count](problems/039-deterministic-rip.md) | 🔵 OPEN | Compressed sensing and matrix construction |
 | 040 | [Uniformly effective algebraic multigrid for diagonally dominant systems](problems/040-universal-algebraic-multigrid.md) | 🟡 PARTIAL | Numerical PDE solvers and preconditioning |
-| 041 | [Deterministic pseudospectral shattering in nearly cubic time](problems/041-deterministic-pseudospectral-shattering.md) | 🔵 OPEN | Eigenvalue computation and nonnormal operators |
-| 045 | [Is there a uniform polynomial bound for three commuting contractions?](problems/045-is-there-a-uniform-polynomial-bound-for-three-commuting-contractions.md) | 🔵 OPEN | Operator theory and multivariable functional calculus |
 | 290 | [The log-rank conjecture for deterministic communication](problems/290-log-rank.md) | 🔵 OPEN | Communication complexity and distributed computation |
 | 305 | [Dynamic optimality of splay trees](problems/305-splay-dynamic-optimality.md) | 🔵 OPEN | Adaptive data structures and online computation |
 | 310 | [Deterministic identity testing for arithmetic circuits](problems/310-deterministic-polynomial-identity-testing.md) | 🔵 OPEN | Symbolic computation and derandomization |
@@ -189,9 +187,11 @@
 | 034 | [Uniform spatial stability of von Neumann algebras](problems/034-kadison-kastler.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Universal-strong-Kadison-Kastler-stability-September-23-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 037 | [Kadison’s similarity problem](problems/037-kadison-similarity.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Kadisons-similarity-theorem-through-uniform-derivation-estimates-September-23-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 038 | [Dixmier’s unitarizability problem for countable groups](problems/038-dixmier-unitarizability.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
+| 041 | [Deterministic pseudospectral shattering in nearly cubic time](problems/041-deterministic-pseudospectral-shattering.md) | ✅ SOLVED | Affirmative deterministic construction | [Proof](https://arxiv.org/abs/2611.28614v2) | [Review](research/solution_reviews/2026-12-23-active-prs/041-publication-review.md) |
 | 042 | [Accurate selected bidiagonal singular vectors in O(kn) work](problems/042-accurate-bidiagonal-svd.md) | ✅ SOLVED | Selected bidiagonal triplets with fixed-format O(nk) work and gap-independent accuracy. | [Proof](research/solutions/042-selected-bidiagonal-directions/paper/main.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/042-review.md) |
-| 043 | [A nearly cubic Schur algorithm using only linear precision](problems/043-linear-precision-schur.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/e375a6fc0a12df52c4f5a38b53df78b837e1c390/eigenvalues-and-inverse-problems/IE-08/solution.md) | [Review](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/e375a6fc0a12df52c4f5a38b53df78b837e1c390/references/colbrook-additional-2026-09-11/verification/reviews/IE-08-review.md) |
+| 043 | [A nearly cubic Schur algorithm using only linear precision](problems/043-linear-precision-schur.md) | ✅ SOLVED | Affirmative proof | [Proof](https://arxiv.org/abs/2611.29923v1) | [Review](research/solution_reviews/2026-12-23-active-prs/043-publication-review.md) |
 | 044 | [Quadratic-scale bit complexity for well-conditioned sparse systems](problems/044-sparse-linear-solve-bit-complexity.md) | ✅ SOLVED | Affirmative proof | [Proof](https://arxiv.org/pdf/2609.38101v1) | [Review](research/solution-status-audit-2026-11-03/lane-a/044.json) |
+| 045 | [Is there a uniform polynomial bound for three commuting contractions?](problems/045-is-there-a-uniform-polynomial-bound-for-three-commuting-contractions.md) | ✅ SOLVED | Counterexample with three commuting nilpotent contractions | [Proof](research/045-three-commuting-contractions/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/253-review.md) |
 | 325 | [A constant bound for fixed-order prefix discrepancy](problems/325-strong-komlos-prefix-discrepancy.md) | ✅ SOLVED | Negative | [Proof](https://eccc.weizmann.ac.il/report/2026/242/download) | [Review](research/solution_reviews/2026-10-15-active-prs/170-source-scope-review_90_114.md) |
 | 340 | [The modern integer 3SUM conjecture](problems/340-integer-three-sum-hardness.md) | ✅ SOLVED | Counterexample | [Proof](https://arxiv.org/pdf/2610.06783v1) | [Review](research/solution-status-audit-2026-11-03/lane-b/340.json) |
 | 431 | [Analytic boundary diffusion on continuous functions for Lipschitz domains](problems/431-dtn-analyticity-continuous-boundary.md) | ✅ SOLVED | Affirmative proof | [Proof](research/solutions/431-dtn-analyticity-continuous-boundary/paper/dtn_analyticity.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/431-review.md) |
@@ -354,7 +354,6 @@
 | 495 | [Cardy's crossing formula for the real planar Bargmann–Fock field](problems/495-cardy-s-crossing-formula-for-the-real-planar-bargmannfock-field.md) | 🔵 OPEN | Probability, smooth Gaussian fields and continuum percolation |
 | 516 | [Is the Brownian Lévy transformation ergodic?](problems/516-is-the-brownian-levy-transformation-ergodic.md) | 🔵 OPEN | Stochastic analysis and ergodic theory |
 | 528 | [Minimax estimation of topic distributions with weak sparsity](problems/528-weak-sparse-topic-minimax.md) | 🔵 OPEN | Statistical inference and topic models |
-| 530 | [Classifying Gaussian models with rational maximum-likelihood estimators](problems/530-rational-gaussian-mle-classification.md) | 🟡 PARTIAL | Statistical inference and algebraic statistics |
 | 535 | [The thermal near-critical Ising spin-interface limit](problems/535-the-thermal-near-critical-ising-spin-interface-limit.md) | 🟡 PARTIAL | Continuum limits in probability and statistical mechanics |
 | 548 | [Separation of measures by Cartan–Hadamard sliced distances](problems/548-cartan-hadamard-sliced-separation.md) | 🟡 PARTIAL | Statistical inference and optimal transport on manifolds |
 | 549 | [Ordinary posterior contraction for heavy-tailed neural-network priors](problems/549-heavy-tailed-network-ordinary-posterior.md) | 🔵 OPEN | Bayesian nonparametrics and neural networks |
@@ -413,6 +412,7 @@
 | 506 | [Minimax rates for private density estimation with mixed anisotropy](problems/506-private-density-mixed-anisotropy.md) | ✅ SOLVED | Matching mixed-anisotropy full-history private density minimax rates, including the critical unsquared logarithmic rate. | [Proof](research/solutions/yuiyuiui-506-private-density-mixed-anisotropy/paper/mixed_private_density.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/506-review.md) |
 | 507 | [Sharp interactive privacy rates for spectral density estimation](problems/507-interactive-private-spectral-density.md) | ✅ SOLVED | Matching sequentially private Gaussian spectral-density minimax rate and consistency boundary. | [Proof](research/solutions/507-sequential-private-spectral-density/paper/main.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/507-review.md) |
 | 515 | [Consistency of the Greedy Sparsest Poset algorithm](problems/515-greedy-sparsest-poset-consistency.md) | ✅ SOLVED | Counterexample: the original GSPO search can be trapped in a three-graph component above the global edge minimum. | [Proof](research/solutions/515-gspo-counterexample/paper/counterexample.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/515-review.md) |
+| 530 | [Classifying Gaussian models with rational maximum-likelihood estimators](problems/530-rational-gaussian-mle-classification.md) | ✅ SOLVED | Complete constructive parametrization | [Proof](research/530/paper/paper.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/219-review.md) |
 | 562 | [Sharp least-singular-value bounds for independent random tensor columns](problems/562-tensor-singular-value.md) | ✅ SOLVED | Sharp ambient-scale smallest singular-value lower bound with a K-only constant throughout the stated growing-order regime. | [Proof](research/solutions/kaiwen-jin-562-tensor-singular-values/paper/main.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/562-review.md) |
 | 574 | [Draws in the undirected trapping game on percolation clusters](problems/574-trap-draws-percolation.md) | ✅ SOLVED | No planar Trap draws for any interior deletion probability, and positive draws at some positive deletion probability in every higher dimension. | [Proof](research/solutions/574-trap-draws-percolation/paper/main.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/574-review.md) |
 | 576 | [Uniform covariance bounds for constrained Ising replicas](problems/576-ising-replica-covariance.md) | ✅ SOLVED | Uniform constrained-Ising replica covariance bound at arbitrary fixed interaction strengths. | [Proof](research/solutions/576-ising-replica-covariance/paper/ising_replica_covariance.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/576-review.md) |
@@ -699,7 +699,6 @@
 | 612 | [Decomposing complete graphs into squares of Hamilton cycles](problems/612-hamilton-square-decomposition.md) | 🔵 OPEN | Graph theory and combinatorial designs |
 | 616 | [Weak convergence under subcritical vanishing damping](problems/616-weak-convergence-under-subcritical-vanishing-damping.md) | 🔵 OPEN | Continuous optimization |
 | 620 | [A multimarginal Minty converse](problems/620-a-multimarginal-minty-converse.md) | 🔵 OPEN | Continuous optimization and monotone operator theory |
-| 621 | [Does the standard Nelder–Mead method always converge on x²+y²?](problems/621-does-the-standard-neldermead-method-always-converge-on-x2-y2.md) | 🔵 OPEN | Continuous optimization |
 | 622 | [What is the one-dimensional convex-bandit minimax cumulative regret?](problems/622-what-is-the-one-dimensional-convex-bandit-minimax-cumulative-regret.md) | 🟡 PARTIAL | Optimization and information |
 | 623 | [Costas arrays at every order](problems/623-costas-all-orders.md) | 🟡 PARTIAL | Combinatorial signal design |
 | 627 | [Generic one-to-one boundary parametrization of the SDP-exact distance region](problems/627-generic-one-to-one-boundary-parametrization-of-the-sdp-exact-distance-region.md) | 🔵 OPEN | Algebraic geometry of continuous optimization |
@@ -715,6 +714,7 @@
 | 540 | [Sharp barrier-parameter growth for hyperbolic balls](problems/540-hyperbolic-ball-barrier-parameter.md) | ✅ SOLVED | The infimum of full-tensor barrier parameters has quadratic growth in the hyperbolic radius, without any symmetry assumption. | [Proof](research/solutions/540-hyperbolic-ball-barrier-parameter/paper/hyperbolic_ball_barriers.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/540-review.md) |
 | 567 | [Perfect Lee codes beyond dimension two](problems/567-golomb-welch.md) | ✅ SOLVED | Affirmative proof | [Proof](https://arxiv.org/pdf/2610.34291v1) | [Review](research/solution-status-audit-2026-11-03/lane-b/567.json) |
 | 585 | [Sidorenko's lower bound for bipartite homomorphism counts](problems/585-sidorenko.md) | ✅ SOLVED | Counterexample | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/A-counterexample-to-Sidorenkos-conjecture-September-23-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
+| 621 | [Does the standard Nelder–Mead method always converge on x²+y²?](problems/621-does-the-standard-neldermead-method-always-converge-on-x2-y2.md) | ✅ SOLVED | Affirmative convergence proof | [Proof](https://zenodo.org/records/23680640) | [Review](research/solution_reviews/2026-12-23-active-prs/249-review.md) |
 
 ## Waves, quantum systems and spectral geometry
 
@@ -731,7 +731,6 @@
 | 101 | [Concentration of nuclear charge minimizes the Dirac gap level](problems/101-dirac-charge-concentration.md) | 🟡 PARTIAL | Relativistic quantum chemistry |
 | 102 | [Faber–Krahn inequality for graphene quantum dots](problems/102-quantum-dot-dirac-faber-krahn.md) | 🔵 OPEN | Dirac spectral geometry |
 | 103 | [The disk maximizes the first magnetic Neumann eigenvalue](problems/103-magnetic-neumann-disk.md) | 🟡 PARTIAL | Magnetic spectral optimization |
-| 104 | [Does an indicator Gabor basis force tiling and spectrality?](problems/104-does-an-indicator-gabor-basis-force-tiling-and-spectrality.md) | 🟡 PARTIAL | Spectral theory and mathematical physics |
 | 105 | [Baur’s high-field disk conjecture for all higher eigenvalues](problems/105-baur-high-field-disk.md) | 🔵 OPEN | Magnetic confinement and shape design |
 | 106 | [Payne's Dirichlet–buckling comparison in Euclidean domains](problems/106-payne-dirichlet-buckling-comparison.md) | 🟡 PARTIAL | Spectral geometry and elastic stability |
 | 107 | [A sharp universal inequality for clamped-plate eigenvalues](problems/107-clamped-plate-universal-bound.md) | 🔵 OPEN | Elastic vibration |
@@ -758,6 +757,7 @@
 | 097 | [Simon’s multidimensional weighted square-integrability conjecture](problems/097-simon-weighted-l2.md) | ✅ SOLVED | Counterexample | [Proof](https://arxiv.org/pdf/2610.31637v1) | [Review](research/solution-status-audit-2026-11-03/lane-a/097.json) |
 | 098 | [A universal bound on excess molecular charge](problems/098-maximal-molecular-ionization.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Uniform-excess-charge-for-Coulomb-molecules-and-the-outer-radius-of-neutral-atoms-September-24-2026/paper.pdf) | [Review](research/solution-status-audit-2026-11-03/lane-a/098.json) |
 | 099 | [Uniform boundedness of the first atomic ionization energy](problems/099-uniform-first-ionization.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Uniform-excess-charge-for-Coulomb-molecules-and-the-outer-radius-of-neutral-atoms-September-24-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
+| 104 | [Does an indicator Gabor basis force tiling and spectrality?](problems/104-does-an-indicator-gabor-basis-force-tiling-and-spectrality.md) | ✅ SOLVED | Counterexample to the translation-tiling implication | [Proof](research/solutions/104-indicator-gabor/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/246-review.md) |
 | 108 | [Uniqueness of the critical catenoid](problems/108-critical-catenoid-uniqueness.md) | ✅ SOLVED | Affirmative proof | [Proof](https://arxiv.org/pdf/2609.13054v1) | [Review](research/solution-status-audit-2026-11-03/lane-a/108.json) |
 | 110 | [Linear growth of interior Steklov nodal volume](problems/110-steklov-bulk-nodal-volume.md) | ✅ SOLVED | Counterexample | [Proof](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Power-law-violations-of-Yaus-nodal-upper-bound-September-23-2026/paper.pdf) | [Review](research/solution-status-audit-2026-11-03/lane-a/110.json) |
 | 111 | [Unbounded first Steklov multiplicity with fixed boundary count](problems/111-steklov-fixed-boundary-multiplicity.md) | ✅ SOLVED | Affirmative proof | [Proof](https://zenodo.org/api/records/22949635/files/Prescribed_Steklov_Spectra_nifa.pdf/content) | [Review](research/solution-status-audit-2026-11-03/lane-a/111.json) |
@@ -836,7 +836,6 @@
 | 161 | [The maximal heat-transfer exponent at finite Prandtl number](problems/161-finite-prandtl-heat-scaling.md) | 🔵 OPEN | Buoyant convection and heat transfer |
 | 162 | [Does fixed noise select a unique inviscid fluid law?](problems/162-does-fixed-noise-select-a-unique-inviscid-fluid-law.md) | 🟡 PARTIAL | Nonlinear waves, fluids and kinetic equations |
 | 163 | [Uniqueness of the Brownian coagulation similarity profile](problems/163-brownian-coagulation-profile.md) | 🔵 OPEN | Aerosol kinetics and aggregation |
-| 165 | [A stationary isotropic gas of freely moving non-colliding disks](problems/165-stationary-noncolliding-billiards.md) | 🔵 OPEN | Kinetic geometry and hard-particle systems |
 | 166 | [Anomalous viscous dissipation with fixed large-scale forcing](problems/166-large-scale-forced-dissipation.md) | 🔵 OPEN | Turbulence and energy transfer |
 | 167 | [The Euler vortex-filament limit for a general moving curve](problems/167-vortex-filament-binormal.md) | 🔵 OPEN | Vortex dynamics and fluid mechanics |
 | 168 | [Sustained double-exponential gradient growth on the Euler torus](problems/168-euler-sustained-double-exponential-growth.md) | 🔵 OPEN | Fluid mixing and creation of small scales |
@@ -864,6 +863,7 @@
 | 153 | [Smooth approximation of three-dimensional Sobolev homeomorphisms](problems/153-ball-evans-three-dimensions.md) | ✅ SOLVED | Affirmative proofs (two exponent ranges) | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Strong-diffeomorphic-approximation-in-three-dimensions-for-1-le-p-le-2-September-24-2026/main.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 157 | [The first dimension with a singular one-phase minimizing cone](problems/157-one-phase-critical-dimension.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 164 | [A uniform limit-cycle bound for quadratic planar dynamics](problems/164-quadratic-hilbert-sixteen.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
+| 165 | [A stationary isotropic gas of freely moving non-colliding disks](problems/165-stationary-noncolliding-billiards.md) | ✅ SOLVED | Affirmative construction | [Proof](research/solutions/165-stationary-noncolliding-billiards/paper.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/217-review.md) |
 | 390 | [Sharp weak integrability of planar Monge–Ampère Hessians](problems/390-planar-monge-ampere-sharp-hessian-integrability.md) | ✅ SOLVED | Local strong Hessian integrability at the requested exponent for the full planar Alexandrov class, implying the weak endpoint estimate. | [Proof](research/solutions/390-planar-monge-ampere-sharp-hessian-integrability/paper/main.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/390-review.md) |
 | 391 | [Affine Bernstein rigidity in dimensions three through nine](problems/391-affine-bernstein-entire-low-dimensions.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/The-affine-Bernstein-theorem-in-dimensions-three-through-nine-September-24-2026/main.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 392 | [Regularity of transport interfaces for nonconvex polyhedral targets](problems/392-polyhedral-transport-singular-interface.md) | ✅ SOLVED | Affirmative proof | [Proof](https://arxiv.org/pdf/2610.18756v1) | [Review](research/solution-status-audit-2026-11-03/lane-b/392.json) |
@@ -1215,7 +1215,6 @@
 | 268 | [Abrupt equilibration on every family of transitive expanders](problems/268-transitive-expander-cutoff.md) | 🔵 OPEN | Transport and sampling on homogeneous networks |
 | 269 | [Rapid sampling of proper colorings at the ergodicity threshold](problems/269-coloring-glauber-threshold.md) | 🔵 OPEN | Antiferromagnetic spin systems and constrained sampling |
 | 270 | [Does exclusion equilibrate as fast as independent particles?](problems/270-exclusion-independent-mixing.md) | 🔵 OPEN | Interacting particle transport |
-| 271 | [A diameter bound for diffusion to uniform equilibrium](problems/271-transitive-mixing-diameter.md) | 🔵 OPEN | Diffusion on symmetric networks |
 | 272 | [Positive recurrence of every weakly reversible stochastic reaction network](problems/272-reaction-network-positive-recurrence.md) | 🔵 OPEN | Stochastic chemical kinetics |
 | 274 | [Gaussian fluctuations of the optimal Euclidean traveling-salesman tour](problems/274-euclidean-tsp-clt.md) | 🔵 OPEN | Spatial logistics and random optimization |
 | 275 | [The four-thirds integrality gap for metric routing](problems/275-metric-tsp-four-thirds.md) | 🔵 OPEN | Operations research and routing |
@@ -1254,6 +1253,7 @@
 
 | ID | Problem | Status | Outcome | Proof | Review |
 | --- | --- | --- | --- | --- | --- |
+| 271 | [A diameter bound for diffusion to uniform equilibrium](problems/271-transitive-mixing-diameter.md) | ✅ SOLVED | Counterexample to the diameter mixing-time bound | [Proof](research/solutions/271-transitive-mixing-diameter/paper/slow-mixing.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/206-review.md) |
 | 273 | [No asymptotic extinction in bounded weakly reversible mass-action kinetics](problems/273-reaction-network-persistence.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Uniform-Permanence-in-Weakly-Reversible-Mass-Action-Systems-October-5-2026/permanence.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 301 | [Exact complexity of unit-job precedence scheduling on three processors](problems/301-three-processor-unit-scheduling.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/A-polynomial-time-algorithm-for-three-machine-unit-job-scheduling-September-24-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 323 | [Strong thin-tree conjecture](problems/323-strong-thin-tree.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/The-strong-thin-tree-conjecture-September-23-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
@@ -1518,9 +1518,9 @@ Adding a batch does not revalidate earlier entries. Counts below include only cu
 
 | Publication batch | Open targets | Entry review dates |
 | --- | ---: | --- |
-| Original collection | 62 | 2026-09-08–2026-11-03 |
-| Second collection | 76 | 2026-09-08–2026-11-03 |
-| Third collection | 77 | 2026-09-13–2026-11-03 |
+| Original collection | 60 | 2026-09-08–2026-11-03 |
+| Second collection | 74 | 2026-09-08–2026-11-03 |
+| Third collection | 76 | 2026-09-13–2026-11-03 |
 | September 2026 expansion — batch 1 | 8 | 2026-09-17 |
 | September 2026 expansion — batch 2 | 9 | 2026-09-17–2026-10-30 |
 | September 2026 expansion — batch 3 | 10 | 2026-09-17 |
@@ -1529,8 +1529,8 @@ Adding a batch does not revalidate earlier entries. Counts below include only cu
 | September 2026 expansion — batch 6 | 6 | 2026-09-19–2026-10-13 |
 | September 22 expansion — PDE emphasis | 88 | 2026-09-22–2026-10-30 |
 | September 2026 expansion — remaining accepted drafts | 6 | 2026-09-23–2026-10-13 |
-| Systematic expansion across numerical PDEs, statistics, uncertainty and topology | 114 | 2026-09-23–2026-11-04 |
-| Retained further problems, integrated 30 October 2026 | 373 | 2026-10-30–2026-11-07 |
+| Systematic expansion across numerical PDEs, statistics, uncertainty and topology | 112 | 2026-09-23–2026-11-04 |
+| Retained further problems, integrated 30 October 2026 | 373 | 2026-10-30–2026-12-23 |
 
 ## Maintaining the collection
 

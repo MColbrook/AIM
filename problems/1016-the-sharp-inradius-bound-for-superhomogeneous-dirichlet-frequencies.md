@@ -2,7 +2,7 @@
 
 **Area:** Spectral theory and spectral geometry
 **Status:** 🟡 PARTIAL
-**Last checked:** 2026-11-03
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -48,6 +48,10 @@ The constant gives the best domain-independent control of a nonlinear Dirichlet 
 1. M. J. Colbrook, [*Critical inradius asymptotics and a supremum-norm bound for convex domains*](../research/solutions/1016-inradius-critical-asymptotics/aim1016.pdf), 3 November 2026. [TeX source](../research/solutions/1016-inradius-critical-asymptotics/aim1016.tex), [package and reproduction](../research/solutions/1016-inradius-critical-asymptotics/README.md), and [independent AI review](../research/solution_reviews/2026-11-03-spectral-batch/1016-review.md).
 
 ## Status review
+
+**Additional reviewed progress (2026-12-23)** — [Supercritical endpoint asymptotic](../research/solution_reviews/2026-12-23-active-prs/224-review.md) · [Conformal-radius expansion in the plane](../research/solution_reviews/2026-12-23-active-prs/225-review.md) · [Universal sharp large-p prefactor](../research/solution_reviews/2026-12-23-active-prs/235-review.md) · [Fixed-polytope contact weights and peak displacement](../research/solution_reviews/2026-12-23-active-prs/237-review.md) · [Joint polygon-size and large-p bounds](../research/solution_reviews/2026-12-23-active-prs/238-review.md).
+
+**Reviewed progress (2026-12-23)** — Planar triangle reduction, strip limit and finite shape cover. [Proof](../research/solutions/1016-inradius-critical-asymptotics/fixed-exponents-triangle-strip/proof.md) · [Independent AI audit](../research/solution_reviews/2026-12-23-active-prs/265-review.md).
 
 **Known cases:** For $`p=N`$, the critical large-$`q`$ asymptotic is $`q^{N-1}C_{\mathrm{opt}}(N,N,q)\to |S^{N-1}|(eN^2/(N-1))^{N-1}`$. A separate explicit lower bound is proved for $`q=\infty,\ p\ge N+1`$; it is not asserted sharp.
 

@@ -1,8 +1,8 @@
 # 045. Is there a uniform polynomial bound for three commuting contractions?
 
 **Area:** Operator theory and multivariable functional calculus
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -33,6 +33,10 @@ A positive answer would give a bounded polynomial functional calculus, uniformly
 3. M. Hartz and Y. Wang, [*On the Schur–Agler Norm*](https://arxiv.org/pdf/2602.14047v1), arXiv:2602.14047v1 (17 February 2026), introduction, pp. 1–2.
 
 ## Status review
+
+**Resolution (2026-12-23)** — Counterexample with three commuting nilpotent contractions. Kaiwen Jin's manuscript in [PR #253](https://github.com/MColbrook/AIM/pull/253) settles the stated target. [Proof](../research/045-three-commuting-contractions/main.pdf) · [Independent AI audit](../research/solution_reviews/2026-12-23-active-prs/253-review.md).
+
+### Earlier status review
 
 Hartz proves a degree-independent bound for **homogeneous** polynomials in three variables and explicitly says this does not settle the bound for arbitrary polynomials. Hartz and Wang still describe finiteness of the general three-variable constant as unknown in February 2026. A [2026 matrix-tuple result](https://arxiv.org/abs/2610.20355) has a constant depending on matrix size, so it does not provide Paulsen's dimension-independent bound. Paulsen's following matrix-polynomial question concerns a stronger norm and is kept separate here. Focused searches for a later complete proof, counterexample or announced resolution through 2026-10-22 found none; the search is bounded. No equivalent target was found in local AIM problems or admitted FURTHER entries. The [original-body receipt](../FURTHER_problems/_tracking/paulsen-polydisc-constant-original-2026-10-22.json) and [status audit](../FURTHER_problems/_tracking/paulsen-polydisc-constant-status-2026-10-22.json) record the source version and scope checks.
 

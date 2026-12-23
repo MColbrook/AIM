@@ -2,7 +2,7 @@
 
 **Area:** Spectral shape optimization
 **Status:** 🟡 PARTIAL
-**Last checked:** 2026-11-03
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -36,6 +36,8 @@ The functional compares a domain's lowest vibration frequency with its torsional
 5. M. J. Colbrook, [*The sharp upper constant for the eigenvalue-torsion product on convex domains*](../research/solutions/1028-eigenvalue-torsion-upper-constant/aim1028.pdf), 3 November 2026. [TeX source](../research/solutions/1028-eigenvalue-torsion-upper-constant/aim1028.tex), [package and reproduction](../research/solutions/1028-eigenvalue-torsion-upper-constant/README.md), and [independent AI review](../research/solution_reviews/2026-11-03-spectral-batch/1028-review.md).
 
 ## Status review
+
+**Reviewed progress (2026-12-23)** — Sharp rectangular-box comparison and large-dimension asymptotics. [Proof](../research/solutions/1028-eigenvalue-torsion-upper-constant/rectangular-box-dimension/proof.md) · [Independent AI audit](../research/solution_reviews/2026-12-23-active-prs/267-review.md).
 
 **Known cases:** The sharp upper constant $`\sup F=\pi^2/12`$ holds in every dimension $`d\ge3`$ required here. Each bounded convex domain has strict inequality; elongated boxes approach the supremum. The proof preserves attribution to Deng for the one-dimensional upper-bound mechanism.
 

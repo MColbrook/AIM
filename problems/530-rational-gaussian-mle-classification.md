@@ -2,9 +2,9 @@
 
 **Area:** Statistical inference and algebraic statistics
 
-**Status:** 🟡 PARTIAL
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-24
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -37,6 +37,10 @@ For a centered Gaussian model with concentration matrix $`K`$ and sample covaria
 2. S. Cox, P. Misra and P. Semnani, [Homaloidal polynomials and Gaussian models of maximum likelihood degree one](https://doi.org/10.2140/astat.2024.15.167), Algebraic Statistics **15**(2), 167–198 (2024). [arXiv:2402.06090v3](https://arxiv.org/abs/2402.06090v3).
 
 ## Status review
+
+**Resolution (2026-12-23)** — Complete constructive parametrization. Kaiwen Jin's manuscript in [PR #219](https://github.com/MColbrook/AIM/pull/219) covers the full problem statement. [Proof](../research/530/paper/paper.pdf) · [Independent AI audit](../research/solution_reviews/2026-12-23-active-prs/219-review.md).
+
+### Earlier status review
 
 **Known cases:** Theorem 3.5 and Corollary 5.3 of [1] give a bijection between these solutions and projective varieties of Gaussian maximum-likelihood degree one:
 

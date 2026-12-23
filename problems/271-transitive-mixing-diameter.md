@@ -2,9 +2,9 @@
 
 **Area:** Diffusion on symmetric networks
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -20,6 +20,10 @@ The bound would estimate homogenization time from network size in space and loca
 - [Sam Olesker-Taylor and Luca Zanetti, *Geometric bounds on the fastest mixing Markov chain* (2024)](https://link.springer.com/article/10.1007/s00440-023-01257-x), Introduction and diameter bounds for optimized chains.
 
 ## Status review
+
+**Resolution (2026-12-23)** — Counterexample to the diameter mixing-time bound. Kaiwen Jin's manuscript in [PR #206](https://github.com/MColbrook/AIM/pull/206) settles the stated target. [Proof](../research/solutions/271-transitive-mixing-diameter/paper/slow-mixing.pdf) · [Independent AI audit](../research/solution_reviews/2026-12-23-active-prs/206-review.md).
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 
