@@ -2,9 +2,9 @@
 
 **Area:** Quasilinear elliptic PDEs / crystalline surface energy
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -27,6 +27,12 @@ Anisotropic surface energies describe orientation-dependent interface tension in
 3. C. Mooney and Y. Yang, *The anisotropic Bernstein problem*, Inventiones mathematicae 235 (2024), 211–232, construction of nonpolynomial four-dimensional examples. [Publisher manuscript](https://par.nsf.gov/servlets/purl/10511787).
 
 ## Status review
+
+Every polynomial solution is affine in both stipulated dimensions for the full uniformly elliptic $`C^{2,1}`$ class.
+
+[Manuscript by Kaiwen Jin](../research/solutions/408-polynomial-anisotropic-minimal-graphs/paper.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/199-review.md) · [Pull request #199](https://github.com/MColbrook/AIM/pull/199)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

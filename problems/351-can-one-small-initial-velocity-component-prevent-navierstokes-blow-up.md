@@ -1,8 +1,8 @@
 # 351. Can one small initial velocity component prevent Navier–Stokes blow-up?
 
 **Area:** Fluid mechanics and nonlinear partial differential equations
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** 🟡 PARTIAL
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -45,6 +45,14 @@ A 2026 preprint by Yu studies conditional local regularity from a small space-ti
 3. R. Yu, [*Strict 2.5D Shadows for One-Component Navier–Stokes Regularity*](https://arxiv.org/abs/2606.11720), preprint (2026), §1 and Theorem F.2.
 
 ## Status review
+
+**Known cases:** Velocities arising from compactly supported smooth solenoidal data with zero initial third component are dense in the stated solenoidal homogeneous H¹ space at arbitrarily short times.
+
+**Remaining target:** A negative answer to AIM 351 follows if the specified nonzero backward discretely self-similar profile exists. The profile existence remains unresolved in this audit.
+
+[Manuscript by Kaiwen Jin](../research/solutions/351-vanishing-initial-component/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/260-review.md) · [Pull request #260](https://github.com/MColbrook/AIM/pull/260)
+
+### Earlier status review
 
 The source's native formula, working class, latest arXiv versions and later-result scopes were checked. Bounded theorem, counterexample and announcement searches found no resolution of this initial-data question; AIM and admitted FURTHER semantic searches found no matching entry. The [audit](../FURTHER_problems/_tracking/ns-small-initial-component-review-2026-10-23.json) records the published-text access limits and exact source-page evidence. No complete-paper or independent later-proof certification is claimed.
 

@@ -2,9 +2,9 @@
 
 **Area:** Nonlocal PDEs; diffusion on curved spaces
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -41,6 +41,12 @@ The same initial concentration should determine one evolution when nonlinear non
 2. G. Grillo, *The Fractional Porous Medium Equation on noncompact Riemannian manifolds*, Oberwolfach Reports 14/2025, contribution on weak dual solutions and unresolved uniqueness/fundamental solutions. [Workshop report](https://ems.press/content/serial-article-files/51358?nt=1).
 
 ## Status review
+
+Every nonnegative weak dual solution in the stated class is unique for a given admissible datum, for all stated manifold, exponent and fractional-order parameters.
+
+[Manuscript by Kaiwen Jin](../research/solutions/472-manifold-fractional-pme-weak-dual-uniqueness/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/220-review.md) · [Pull request #220](https://github.com/MColbrook/AIM/pull/220)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

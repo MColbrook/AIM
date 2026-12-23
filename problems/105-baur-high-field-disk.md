@@ -2,9 +2,9 @@
 
 **Area:** Magnetic confinement and shape design
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -28,6 +28,12 @@ This predicts an explicit magnetic-flux threshold beyond which the disk minimize
 2. V. Lotoreichik and L. Morin, [On Shape Optimization with Large Magnetic Fields in Two Dimensions](https://doi.org/10.1007/s12220-026-02363-7), Journal of Geometric Analysis (2026), Conjecture 1 and Theorem 1: restatement and asymptotic partial theorem.
 
 ## Status review
+
+The equal-area disk minimizes the kth magnetic Dirichlet eigenvalue for every bounded simply connected planar domain, k ≥ 2, and B|Ω| ≥ 2πk.
+
+[Manuscript by Kaiwen Jin](../research/solutions/105-baur-high-field-disk/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/245-review.md) · [Pull request #245](https://github.com/MColbrook/AIM/pull/245)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

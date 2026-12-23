@@ -2,9 +2,9 @@
 
 **Area:** Numerical PDEs and optimal control
 
-**Status:** 🟡 PARTIAL
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-11-04
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -46,6 +46,12 @@ These equations discretize convection–diffusion–reaction states in PDE-const
 2. E. Casas, M. Mateos and A. Rösch, [Analysis of control problems of nonmontone semilinear elliptic equations](https://arxiv.org/abs/1905.13493), ESAIM: Control, Optimisation and Calculus of Variations **26** (2020); continuous state equation.
 
 ## Status review
+
+The submission proves the full three-dimensional case, completing the catalogue target together with the existing two-dimensional result.
+
+[Manuscript by Kaiwen Jin](../research/solutions/496-galerkin-uniqueness-3d/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/240-review.md) · [Pull request #240](https://github.com/MColbrook/AIM/pull/240)
+
+### Earlier status review
 
 **Known cases:** The new [manuscript](../research/solutions/496-galerkin-uniqueness-partial/main.pdf) proves eventual global uniqueness under all stated assumptions in dimension two, with no angle condition or growth bound. In both dimensions additional branches must escape every bounded H1 set. In dimension three it proves global uniqueness for positive separable reactions, with the coefficient strictly positive almost everywhere, and under a stated energy domination condition.
 

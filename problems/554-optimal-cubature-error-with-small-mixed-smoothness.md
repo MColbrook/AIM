@@ -1,8 +1,8 @@
 # 554. Optimal cubature error with small mixed smoothness
 
 **Area:** Numerical integration and approximation theory
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -56,6 +56,12 @@ This asks how many function evaluations are needed to integrate a multivariate f
 3. B. Käßemodel and T. Ullrich, [Quantum integration in Besov spaces with mixed smoothness](https://arxiv.org/html/2610.17204v1), arXiv:2610.17204v1,12October2026, introduction. It explicitly retains an unresolved part of the classical small-smoothness optimality question; its quantum Besov-space estimates use a different model.
 
 ## Status review
+
+The stated deterministic cubature lower bound holds throughout the strict mixed-smoothness range, and matches the known upper bound.
+
+[Manuscript by Kaiwen Jin](../research/solutions/554-optimal-cubature-error-with-small-mixed-smoothness/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/239-review.md) · [Pull request #239](https://github.com/MColbrook/AIM/pull/239)
+
+### Earlier status review
 
 Reviewed18October2026. The latest listed arXiv revision of [1] is v2,6April2016; the currently served PDF is internally dated1March2022. Its exact definitions and conjecture were read, and no historical PDF-body parity is asserted. The final25-page journal body has not been compared with this23-page preprint; the official publisher abstract also states that small-smoothness optimality is open. The12October2026 primary comparison [3] retains that distinction.
 

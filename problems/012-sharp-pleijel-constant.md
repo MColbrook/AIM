@@ -2,9 +2,9 @@
 
 **Area:** Nodal domains and spectral complexity
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -27,6 +27,12 @@ This would give the optimal asymptotic bound on how many sign-coherent vibration
 3. X. Han, [Notes on nodal sets (Section 4.1)](https://www.csun.edu/~xiaolong/Han_Pblm.pdf), author notes, §4.1, p. 59 (online text consulted September 2026).
 
 ## Status review
+
+The nodal-domain-to-index limit superior is at most 2/π for every stated domain and real Dirichlet eigenbasis, and this constant is sharp.
+
+[Manuscript by Kaiwen Jin](../research/012-sharp-pleijel-constant/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/259-review.md) · [Pull request #259](https://github.com/MColbrook/AIM/pull/259)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

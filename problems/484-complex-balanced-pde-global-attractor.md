@@ -2,9 +2,9 @@
 
 **Area:** Reaction–diffusion PDEs; chemical equilibration
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -41,6 +41,12 @@ This asks whether bounded spatially varying chemical concentrations always relax
 3. T. L. Nguyen and B. Q. Tang, *Stability analysis of irreversible chemical reaction-diffusion systems with boundary equilibria*, Z. Angew. Math. Phys. **77**, 199 (2026), Introduction. [Article](https://doi.org/10.1007/s00033-026-02847-0).
 
 ## Status review
+
+The bounded classical solution converges in L¹ to the positive equilibrium in its stoichiometric class, including classes containing boundary equilibria and for arbitrary positive diffusivities.
+
+[Manuscript by Kaiwen Jin](../research/solutions/484-complex-balanced-pde-global-attractor/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/208-review.md) · [Pull request #208](https://github.com/MColbrook/AIM/pull/208)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

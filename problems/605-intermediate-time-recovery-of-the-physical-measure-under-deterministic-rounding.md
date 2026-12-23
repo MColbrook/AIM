@@ -1,8 +1,8 @@
 # 605. Intermediate-time recovery of the physical measure under deterministic rounding
 
 **Area:** Numerical dynamics and ergodic theory
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -41,6 +41,12 @@ Finite precision turns a chaotic map into a finite-state deterministic system. T
 3. Guihéneuf and Monge, [*Cramér distance and discretizations of circle expanding maps II: simulations*](https://arxiv.org/html/2206.08000v4), **Dynamical Systems 39** (2024), 108–140, §4. This later work is a status comparator.
 
 ## Status review
+
+For every stated degree, a residual family in a nonempty open set fails the proposed recovery at the admissible time ⌈(log N)²⌉ on infinitely many meshes. The same discrepancy persists at every later time on those meshes.
+
+[Manuscript by Kaiwen Jin](../research/solutions/605-intermediate-time-rounding/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/244-review.md) · [Pull request #244](https://github.com/MColbrook/AIM/pull/244)
+
+### Earlier status review
 
 The original conjecture specifies generic ordinary $`C^2`$ expanding maps and the window $`\log N\ll m\ll\sqrt N`$. Its partial theorem covers a different, shorter regime. The Lipschitz-derivative notation introduced for that theorem does not replace the conjecture's $`C^2`$ topology.
 

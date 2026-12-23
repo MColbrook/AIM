@@ -2,9 +2,9 @@
 
 **Area:** Finite-field signal design
 
-**Status:** 🟡 PARTIAL
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-24
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -33,6 +33,12 @@ Costas polynomials generate circular correlation patterns over finite fields and
 3. A. Muratović-Ribić and A. Balašev-Samarski, [Note on the Equivalence of Costas Polynomials and Orthomorphisms](https://arxiv.org/abs/2606.07097), 2026, Sections 1–3.
 
 ## Status review
+
+The stated permutation-difference property is equivalent to a permutation monomial followed by an invertible prime-field-linear map, for every stated prime and extension degree.
+
+[Manuscript by Kaiwen Jin](../research/solutions/aim-632-costas-classification/paper/costas-classification.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/191-review.md) · [Pull request #191](https://github.com/MColbrook/AIM/pull/191)
+
+### Earlier status review
 
 **Known cases:** The analogous prime-field classification is proved. The 2026 source reports exhaustive computational verification for field orders at most 30. The proposed classification also holds under the stronger shifting condition that, for each $`d\ne1`$, there is $`a\ne0`$ with $`f(dx)-f(x)=f(ax)`$ for all $`x`$.
 

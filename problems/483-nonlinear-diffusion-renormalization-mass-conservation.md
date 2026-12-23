@@ -2,9 +2,9 @@
 
 **Area:** Nonlinear diffusion PDEs; chemical mass conservation
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -51,6 +51,12 @@ The question asks whether the weakest available continuum formulation itself pre
 2. J. Fischer, *Weak-strong uniqueness of solutions to entropy-dissipating reaction-diffusion equations*, Nonlinear Analysis **159** (2017), 181–207, linear-diffusion renormalization arguments. [Preprint](https://arxiv.org/abs/1703.00730).
 
 ## Status review
+
+A five-component interval example satisfies the full truncated identity, the stated initial data and diffusion-energy bounds, yet violates conservation of a linear reaction invariant on a positive time interval.
+
+[Manuscript by Kaiwen Jin](../research/solutions/483-nonlinear-diffusion-mass-conservation/paper.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/198-review.md) · [Pull request #198](https://github.com/MColbrook/AIM/pull/198)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 
