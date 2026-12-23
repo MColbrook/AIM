@@ -2,9 +2,9 @@
 
 **Area:** Robin spectra and surface interactions
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -26,6 +26,12 @@ A negative Robin parameter models an attractive boundary interaction. The conjec
 2. D. Krejčiřík, V. Lotoreichik and T. Vu, [Reverse Isoperimetric Inequality for the Lowest Robin Eigenvalue of a Triangle](https://doi.org/10.1007/s00245-023-10033-1), Applied Mathematics & Optimization 88, 63 (2023), introduction.
 
 ## Status review
+
+The disk gives the required upper bound at every negative Robin parameter in the stated smooth simply connected class.
+
+[Manuscript by Kaiwen Jin](../research/020/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/256-review.md) · [Pull request #256](https://github.com/MColbrook/AIM/pull/256)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

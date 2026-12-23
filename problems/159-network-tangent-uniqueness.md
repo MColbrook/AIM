@@ -2,9 +2,9 @@
 
 **Area:** Grain-boundary evolution
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -27,6 +27,12 @@ A unique limiting shape would make the local geometry of a grain-rearrangement e
 2. Alessandra Pluda and Marco Pozzetta, *Łojasiewicz–Simon inequalities for minimal networks: stability and convergence*, Mathematische Annalen (2023). [Article](https://doi.org/10.1007/s00208-023-02714-7). Conditional convergence results illustrate the role of a nondegenerate limiting network.
 
 ## Status review
+
+Every locally convergent rescaling sequence has the same arclength varifold, with the same integer multiplicities in the fixed coordinate frame.
+
+[Manuscript by Kaiwen Jin](../research/solutions/159-network-tangent-uniqueness/paper/article.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/203-review.md) · [Pull request #203](https://github.com/MColbrook/AIM/pull/203)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

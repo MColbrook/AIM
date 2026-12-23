@@ -2,9 +2,9 @@
 
 **Area:** Elliptic boundary spectra and shape optimization
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 ## Problem statement
 
 Let $`n\ge3`$ and let $`\Omega`$ be a smooth geodesically convex domain whose closure is contained in an open hemisphere of the unit sphere $`S^n`$. Define its first nonzero Steklov eigenvalue by
@@ -26,6 +26,12 @@ Steklov modes describe harmonic bulk fields coupled to boundary dynamics. This i
 3. C. Gao, Y. Wei and R. Zhou, [Weinstock inequalities for outward-minimizing domains](https://arxiv.org/abs/2608.11841), preprint (2026), Theorems 1.1–1.2.
 
 ## Status review
+
+The geodesic ball is the unique maximizer up to isometry, at fixed boundary area for every dimension $`n\ge3`$ and every domain in the stipulated hemispherical class.
+
+[Manuscript by Kaiwen Jin](../research/solutions/443-spherical-convex-weinstock-inequality/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/258-review.md) · [Pull request #258](https://github.com/MColbrook/AIM/pull/258)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

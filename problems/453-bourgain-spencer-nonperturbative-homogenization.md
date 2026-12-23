@@ -2,9 +2,9 @@
 
 **Area:** Stochastic homogenization; diffusion in heterogeneous media
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -44,6 +44,12 @@ A high-order deterministic equation for ensemble averages would improve predicti
 2. M. Duerinckx, M. Lemm and F. Pagano, *On Bourgain's approach to stochastic homogenization*, Arch. Ration. Mech. Anal. **249**, 81 (2025), §2.3 and Remark 2.3. [Author manuscript](https://arxiv.org/abs/2406.09909).
 
 ## Status review
+
+The manuscript gives one law-dependent collection of tensors for all smooth compactly supported forcings and all tolerances in the frozen finite-contrast target.
+
+[Manuscript by Kaiwen Jin](../research/solutions/453-bourgain-spencer-nonperturbative-homogenization/paper.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/204-review.md) · [Pull request #204](https://github.com/MColbrook/AIM/pull/204)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

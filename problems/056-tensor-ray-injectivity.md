@@ -2,9 +2,9 @@
 
 **Area:** Tensor tomography / linearized travel-time imaging
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -31,6 +31,12 @@ The transform is the linearization of anisotropic travel-time measurements. Its 
 3. P. Stefanov, G. Uhlmann and A. Vasy, *Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge* (2021). [Paper](https://doi.org/10.4007/annals.2021.194.1.1).
 
 ## Status review
+
+The full two-tensor kernel is the symmetrized derivative of smooth one-forms vanishing at the boundary. The manuscript treats every tensor order at least two.
+
+[Manuscript by Kaiwen Jin](../research/solutions/056-tensor-ray-injectivity/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/257-review.md) · [Pull request #257](https://github.com/MColbrook/AIM/pull/257)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located
 

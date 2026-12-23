@@ -2,9 +2,9 @@
 
 **Area:** Nonparametric statistics and information estimation
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-23
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -53,6 +53,12 @@ Differential-entropy estimation supports independence testing and independent co
 3. T. B. Berrett and R. J. Samworth, *Efficient functional estimation and the super-oracle phenomenon*, [author manuscript](https://arxiv.org/abs/1904.09347); [2023 accepted manuscript](https://api.repository.cam.ac.uk/server/api/core/bitstreams/22e87d27-4f33-4443-b3a6-68bea54919a9/content), §2, pp. 5–7. The efficiency theorem imposes additional integrability conditions involving local smoothness divided by the density.
 
 ## Status review
+
+The minimax root-mean-square rate is $`(n\log n)^{-s/(s+d)}+n^{-1/2}`$ for the full stipulated class.
+
+[Manuscript by Kaiwen Jin](../research/solutions/493-high-smoothness-entropy-estimation/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/200-review.md) · [Pull request #200](https://github.com/MColbrook/AIM/pull/200)
+
+### Earlier status review
 
 **Open in cited literature; no later resolution located.** The originating discussion identifies the high-smoothness obstruction. Bounds proved for $`0<s\le2`$, or for different classes controlling behaviour near zeros, do not settle the displayed general target. The lower bound alone does not justify a Partial label.
 
