@@ -2,9 +2,9 @@
 
 **Area:** Hamiltonian billiards / chaotic ray transport
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -30,6 +30,12 @@ Elliptical optical cavities are integrable. The question asks whether arbitraril
 2. P. Berger and D. Turaev, *On Herman's positive entropy conjecture* (2019), [Advances in Mathematics 349, 1234–1288](https://doi.org/10.1016/j.aim.2019.04.002), main theorem. Gives positive-entropy perturbations among general area-preserving surface diffeomorphisms.
 
 ## Status review
+
+The manuscript constructs the requested sequence of physical billiard tables near the ellipse with semiaxes $`2`$ and $`\sqrt{3}`$.
+
+[Manuscript by Kaiwen Jin](../research/solutions/143-positive-entropy-billiards-near-ellipse/paper.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/201-review.md) · [Pull request #201](https://github.com/MColbrook/AIM/pull/201)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

@@ -4,7 +4,7 @@
 
 **Status:** 🟡 PARTIAL
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 ## Problem statement
 
 Put $`g(t)=2^{1/4}e^{-\pi t^2}`$. For each $`\delta>1`$ and full-rank lattice $`\Lambda\subset\mathbb R^2`$ of covolume $`1/\delta`$, let $`A_\Lambda,B_\Lambda`$ be the largest lower and smallest upper constants in
@@ -32,6 +32,12 @@ The ratio measures how unevenly Gaussian time-frequency measurements respond to 
 3. M. Faulhuber, A. Gumber and I. Shafkulovska, [The AGM of Gauss, Ramanujan’s corresponding theory, and spectral bounds of self-adjoint operators](https://doi.org/10.1007/s00605-024-02051-0), *Monatshefte für Mathematik* (2025), §§6–7.
 
 ## Status review
+
+The audit verifies hexagonal optimality for every shape on $`1<\delta\le201/200`$ and $`\delta\ge29\sqrt3/(8\pi)`$. The intermediate real-density certificate remains under verification.
+
+[Manuscript by Kaiwen Jin](../research/solutions/449-gaussian-gabor-hexagonal-optimality/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/214-review.md) · [Pull request #214](https://github.com/MColbrook/AIM/pull/214)
+
+### Earlier status review
 
 **Known cases:** The hexagonal-lattice bound is established in special sampling-density regimes, including even integer densities.
 

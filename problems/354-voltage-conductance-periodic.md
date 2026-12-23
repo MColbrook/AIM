@@ -2,9 +2,9 @@
 
 **Area:** Mathematical neuroscience; kinetic equations
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -39,6 +39,12 @@ The voltage and the fluctuating synaptic conductance are both retained in this p
 3. M. J. Cáceres, J. A. Carrillo and L. Tao, [*A numerical solver for a nonlinear Fokker–Planck equation representation of neuronal network dynamics*](https://doi.org/10.1016/j.jcp.2010.10.027), Journal of Computational Physics 230 (2011), 1084–1099, numerical oscillatory regimes.
 
 ## Status review
+
+The submission constructs a nonnegative periodic solution of the full frozen model, with positive physical parameters and a nonzero first harmonic of the firing rate.
+
+[Manuscript by Kaiwen Jin](../research/solutions/354-voltage-conductance-periodic/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/190-review.md) · [Pull request #190](https://github.com/MColbrook/AIM/pull/190)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

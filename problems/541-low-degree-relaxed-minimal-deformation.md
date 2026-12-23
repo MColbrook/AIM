@@ -2,9 +2,9 @@
 
 **Area:** Numerical analysis of evolving surfaces
 
-**Status:** 🟡 PARTIAL
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-11-03
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -56,6 +56,12 @@ Tangential mesh motion can preserve element quality during simulations of moving
 2. T. Huang, B. Li and R. Tang, [A convergent finite element method with minimal deformation rate for mean curvature flow](https://arxiv.org/abs/2602.14405v1), preprint (2026); equations (1.6)–(1.8) and Theorem 2.1 concern a different MDR scheme.
 
 ## Status review
+
+The degree-two counterexample forces loss of the claimed unique nondegenerate evolution on an admissible family while the exact surface stays stationary. The existing degree-one and degree-three results complete the frozen target.
+
+[Manuscript by Kaiwen Jin](../research/solutions/541-quadratic-relaxed-minimal-deformation/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/254-review.md) · [Pull request #254](https://github.com/MColbrook/AIM/pull/254)
+
+### Earlier status review
 
 **Partial progress reviewed 2026-10-21:** Kaiwen Jin's [manuscript](../research/solutions/541-linear-failure-cubic-convergence/paper/manuscript.pdf), [PR 172](https://github.com/MColbrook/AIM/pull/172) at `71ed609ac0d213f399348e2bf6669767b8444ca0`, establishes distinct results for degrees one and three. The degree-two question remains open.
 
