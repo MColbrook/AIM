@@ -40,6 +40,8 @@ The paper claims hexagonal optimality of the Gaussian Gabor frame condition numb
 
 [Claimed proof](https://arxiv.org/abs/2612.20081v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/449-review.md)
 
+Kaiwen Jin’s Theorem 1 in PR #214 also claims the full range of real densities. The low- and high-density regimes were independently checked. The intermediate certificates and their spectral transfer remain under audit. [Submission review](../research/solution_reviews/2026-12-24-remaining-submissions/README.md)
+
 ### Earlier status review (2026-12-23)
 
 **Known cases:** The audit verifies hexagonal optimality for every shape on $`1<\delta\le201/200`$ and $`\delta\ge29\sqrt3/(8\pi)`$. The earlier results also cover even integer densities.

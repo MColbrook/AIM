@@ -15,15 +15,15 @@ Contributions made with or without AI are welcome.
 
 If a problem here is resolved, we encourage you to improve the proof, explain its ideas, explore its applications, and publish your work. Cite the actual proof and its authors, and cite AIM where you use its curation or research. You are welcome to share your preprint and corrections with the repository so that others can find and build on your contribution.
 
-**688 open targets** (273 open, 415 partial) · **288 solved entries** · **2 Lean verified** · **89 solution claims**. Counts reflect the statuses recorded in this collection.
+**686 open targets** (273 open, 413 partial) · **288 solved entries** · **2 Lean verified** · **91 solution claims**. Counts reflect the statuses recorded in this collection.
 
-**[Browse all 688 open targets →](CATALOG.md)** · **[Solved and claimed solutions →](RESOLVED.md)**
+**[Browse all 686 open targets →](CATALOG.md)** · **[Solved and claimed solutions →](RESOLVED.md)**
 
 ## Browse by subject
 
 | Subject group | Open targets | Solved |
 | --- | ---: | ---: |
-| [Spectral theory and spectral geometry](CATALOG.md#spectral-theory-and-spectral-geometry) | [28](CATALOG.md#spectral-open) | [21](CATALOG.md#spectral-solved) |
+| [Spectral theory and spectral geometry](CATALOG.md#spectral-theory-and-spectral-geometry) | [27](CATALOG.md#spectral-open) | [21](CATALOG.md#spectral-solved) |
 | [Operators, matrices and computation](CATALOG.md#operators-matrices-and-computation) | [44](CATALOG.md#operators-open) | [31](CATALOG.md#operators-solved) |
 | [Inverse problems, control and dynamics](CATALOG.md#inverse-problems-control-and-dynamics) | [17](CATALOG.md#inverse-open) | [11](CATALOG.md#inverse-solved) |
 | [PDEs, fluids and materials](CATALOG.md#pdes-fluids-and-materials) | [38](CATALOG.md#pdes-materials-open) | [16](CATALOG.md#pdes-materials-solved) |
@@ -32,7 +32,7 @@ If a problem here is resolved, we encourage you to improve the proof, explain it
 | [Geometry and topology](CATALOG.md#geometry-and-topology) | [153](CATALOG.md#geometry-topology-open) | [29](CATALOG.md#geometry-topology-solved) |
 | [Combinatorics, optimization and information theory](CATALOG.md#combinatorics-optimization-and-information-theory) | [15](CATALOG.md#optimization-information-open) | [10](CATALOG.md#optimization-information-solved) |
 | [Waves, quantum systems and spectral geometry](CATALOG.md#waves-quantum-systems-and-spectral-geometry) | [19](CATALOG.md#spectral2-open) | [12](CATALOG.md#spectral2-solved) |
-| [Imaging, control, geometry and dynamics](CATALOG.md#imaging-control-geometry-and-dynamics) | [19](CATALOG.md#inverse2-open) | [9](CATALOG.md#inverse2-solved) |
+| [Imaging, control, geometry and dynamics](CATALOG.md#imaging-control-geometry-and-dynamics) | [18](CATALOG.md#inverse2-open) | [9](CATALOG.md#inverse2-solved) |
 | [Fluids, kinetic theory and continuum mechanics](CATALOG.md#fluids-kinetic-theory-and-continuum-mechanics) | [28](CATALOG.md#continuum2-open) | [18](CATALOG.md#continuum2-solved) |
 | [Stochastic growth, populations and statistical mechanics](CATALOG.md#stochastic-growth-populations-and-statistical-mechanics) | [16](CATALOG.md#stochastic2-open) | [12](CATALOG.md#stochastic2-solved) |
 | [Many-body physics, quantum information and wave analysis](CATALOG.md#many-body-physics-quantum-information-and-wave-analysis) | [19](CATALOG.md#spectral3-open) | [15](CATALOG.md#spectral3-solved) |
@@ -56,9 +56,7 @@ Partial results with linked proofs and reviews are listed below. These problems 
 
 | Problem | Partial result | Review |
 | --- | --- | --- |
-| [019. The polygonal Payne–Pólya–Weinberger ratio conjecture](problems/019-polygonal-ppw.md) | [Proof](https://github.com/yuiyuiui/AIM/blob/fa39be406ece74d47cf38c72da3c4b5d8ac93c19/research/solutions/019-polygonal-ppw/paper/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/263-review.md) |
 | [040. Uniformly effective algebraic multigrid for diagonally dominant systems](problems/040-universal-algebraic-multigrid.md) | [Proof](https://arxiv.org/pdf/1506.08204v2) | [Review](research/solution_reviews/2026-10-15-active-prs/170-source-scope-root.md) |
-| [140. Global null control of a heat equation with cubic growth](problems/140-global-cubic-heat-null-control.md) | [Proof](https://www.numdam.org/item/10.5802/ambp.430.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/262-review.md) |
 | [351. Can one small initial velocity component prevent Navier–Stokes blow-up?](problems/351-can-one-small-initial-velocity-component-prevent-navierstokes-blow-up.md) | [Proof](research/solutions/351-vanishing-initial-component/paper/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/260-review.md) |
 | [452. Bounded-Hessian Liouville rigidity in dimensions three and four](problems/452-fully-nonlinear-bounded-hessian-liouville.md) | [Proof](https://zenodo.org/records/25378692) | [Review](research/solution_reviews/2026-12-24-open-issues/236-review.md) |
 | [639. Sharp complexity of noisy continuous sensing of a Sobolev ellipsoid](problems/639-sharp-complexity-of-noisy-continuous-sensing-of-a-sobolev-ellipsoid.md) | [Proof](research/solutions/639-noisy-continuous-sensing-partial/main.pdf) | [Review](research/solution_reviews/2026-11-04-numerical-analysis/639-review.md) |

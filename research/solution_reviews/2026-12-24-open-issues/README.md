@@ -15,4 +15,4 @@ These reviews compare the public reports with the AIM statements on revision [9a
 | [#231](https://github.com/MColbrook/AIM/issues/231) | [589](../../../problems/589-does-cyclic-monotonicity-imply-optimality-for-finite-borel-multi-marginal-costs.md) | Solved | [Review](231-review.md) |
 | [#236](https://github.com/MColbrook/AIM/issues/236) | [452](../../../problems/452-fully-nonlinear-bounded-hessian-liouville.md) | Partially resolved | [Review](236-review.md) |
 | [#264](https://github.com/MColbrook/AIM/issues/264) | [160](../../../problems/160-two-dimensional-wall-transport.md) | Solved, additional proof | [Review](264-review.md) |
-| [#266](https://github.com/MColbrook/AIM/issues/266) | [197](../../../problems/197-wu-bose-energy.md) | Partially resolved | [Review](266-review.md) |
+| [#266](https://github.com/MColbrook/AIM/issues/266) | [197](../../../problems/197-wu-bose-energy.md) | Solution claimed, with the upper bound established | [Upper-bound review](266-review.md) · [Full claim review](../2026-12-24-literature-sweep/197-review.md) |

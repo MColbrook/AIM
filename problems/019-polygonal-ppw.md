@@ -2,9 +2,9 @@
 
 **Area:** Spectral shape optimization
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-12-23
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -26,6 +26,12 @@ This asks which polygonal membrane maximally separates its first two resonant fr
 2. R. S. Laugesen and B. A. Siudeja, Triangles and other special domains, in A. Henrot (ed.), [Shape Optimization and Spectral Theory](https://doi.org/10.1515/9783110550887), 2017, Conjecture 6.31 (locator recorded in the 2022 paper).
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+PR #263 claims the full eigenvalue-ratio bound for simple polygons with four or more sides. The quadrilateral case is established. The remaining analytic proof for five or more sides still needs a complete audit. [Submission review](../research/solution_reviews/2026-12-24-remaining-submissions/README.md)
+
+### Established partial results
 
 **Known cases:** Among simple quadrilaterals, the square maximizes the ratio of the first two Dirichlet eigenvalues. The independent AI audit checked the quadrilateral argument, including all 11,975 exterior spectral boxes.
 

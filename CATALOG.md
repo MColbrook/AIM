@@ -2,13 +2,13 @@
 
 [Repository overview](README.md) · [Solved and claimed solutions](RESOLVED.md)
 
-**688 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
+**686 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
 
 ## Browse by subject
 
 | Subject group | Open targets | Solved |
 | --- | ---: | ---: |
-| [Spectral theory and spectral geometry](#spectral-theory-and-spectral-geometry) | [28](#spectral-open) | [21](#spectral-solved) |
+| [Spectral theory and spectral geometry](#spectral-theory-and-spectral-geometry) | [27](#spectral-open) | [21](#spectral-solved) |
 | [Operators, matrices and computation](#operators-matrices-and-computation) | [44](#operators-open) | [31](#operators-solved) |
 | [Inverse problems, control and dynamics](#inverse-problems-control-and-dynamics) | [17](#inverse-open) | [11](#inverse-solved) |
 | [PDEs, fluids and materials](#pdes-fluids-and-materials) | [38](#pdes-materials-open) | [16](#pdes-materials-solved) |
@@ -17,7 +17,7 @@
 | [Geometry and topology](#geometry-and-topology) | [153](#geometry-topology-open) | [29](#geometry-topology-solved) |
 | [Combinatorics, optimization and information theory](#combinatorics-optimization-and-information-theory) | [15](#optimization-information-open) | [10](#optimization-information-solved) |
 | [Waves, quantum systems and spectral geometry](#waves-quantum-systems-and-spectral-geometry) | [19](#spectral2-open) | [12](#spectral2-solved) |
-| [Imaging, control, geometry and dynamics](#imaging-control-geometry-and-dynamics) | [19](#inverse2-open) | [9](#inverse2-solved) |
+| [Imaging, control, geometry and dynamics](#imaging-control-geometry-and-dynamics) | [18](#inverse2-open) | [9](#inverse2-solved) |
 | [Fluids, kinetic theory and continuum mechanics](#fluids-kinetic-theory-and-continuum-mechanics) | [28](#continuum2-open) | [18](#continuum2-solved) |
 | [Stochastic growth, populations and statistical mechanics](#stochastic-growth-populations-and-statistical-mechanics) | [16](#stochastic2-open) | [12](#stochastic2-solved) |
 | [Many-body physics, quantum information and wave analysis](#many-body-physics-quantum-information-and-wave-analysis) | [19](#spectral3-open) | [15](#spectral3-solved) |
@@ -53,7 +53,6 @@
 | 016 | [Localization at every disorder strength in two dimensions](problems/016-anderson-planar-localization.md) | 🟡 PARTIAL | Disordered quantum transport |
 | 017 | [A fractal Weyl lower bound for obstacle resonances](problems/017-fractal-weyl-resonances.md) | 🔵 OPEN | Scattering and open wave systems |
 | 018 | [The three-dimensional Lieb–Thirring constant](problems/018-lieb-thirring-three-dimensional.md) | 🔵 OPEN | Quantum mechanics and spectral inequalities |
-| 019 | [The polygonal Payne–Pólya–Weinberger ratio conjecture](problems/019-polygonal-ppw.md) | 🟡 PARTIAL | Spectral shape optimization |
 | 295 | [Dirichlet spectral determination of smooth strictly convex planar domains](problems/295-convex-dirichlet-spectrum.md) | 🔵 OPEN | Spectral theory and spectral geometry |
 | 1006 | [Fourier leakage after symmetric rearrangement](problems/1006-fourier-leakage-after-symmetric-rearrangement.md) | 🟡 PARTIAL | Harmonic analysis and quantitative uncertainty principles |
 | 1008 | [The Wang-Xia lower bound for a Neumann biharmonic Steklov eigenvalue](problems/1008-the-wang-xia-lower-bound-for-a-neumann-biharmonic-steklov-eigenvalue.md) | 🟡 PARTIAL | Spectral geometry |
@@ -110,6 +109,7 @@
 | 006 | [Rayleigh's clamped-plate conjecture in higher dimensions](problems/006-rayleigh-clamped-plate.md) | 🟠 SOLUTION CLAIMED | Affirmative proof claimed | [Proof](https://arxiv.org/abs/2612.19965v1) | [Review](research/solution_reviews/2026-12-24-literature-sweep/006-review.md) |
 | 008 | [The sharp ratio of the first two buckling eigenvalues](problems/008-buckling-eigenvalue-ratio.md) | 🟠 SOLUTION CLAIMED | Counterexample claimed | [Proof](https://arxiv.org/abs/2611.13018v1) | [Review](research/solution_reviews/2026-12-24-literature-sweep/008-review.md) |
 | 009 | [The spectral honeycomb conjecture](problems/009-spectral-honeycomb.md) | 🟠 SOLUTION CLAIMED | Affirmative proof claimed | [Proof](https://arxiv.org/pdf/2612.25114v1) | [Review](research/solution_reviews/2026-12-24-literature-sweep/009-review.md) |
+| 019 | [The polygonal Payne–Pólya–Weinberger ratio conjecture](problems/019-polygonal-ppw.md) | 🟠 SOLUTION CLAIMED | Full polygonal ratio bound claimed. Quadrilaterals verified. | [Proof](https://github.com/yuiyuiui/AIM/blob/fa39be406ece74d47cf38c72da3c4b5d8ac93c19/research/solutions/019-polygonal-ppw/paper/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/263-review.md) |
 | 022 | [The regular-polygon Steklov conjecture](problems/022-steklov-polygon-optimizer.md) | 🟠 SOLUTION CLAIMED | Affirmative proof claimed | [Proof](https://arxiv.org/abs/2611.32028v2) | [Review](research/solution_reviews/2026-12-24-literature-sweep/022-review.md) |
 | 1034 | [The sharp curvature Schrödinger inequality for closed loops](problems/1034-the-sharp-curvature-schrodinger-inequality-for-closed-loops.md) | 🟠 SOLUTION CLAIMED | Affirmative proof claimed | [Proof](https://arxiv.org/abs/2611.31665v1) | [Review](research/solution_reviews/2026-12-24-literature-sweep/1034-review.md) |
 
@@ -831,7 +831,6 @@
 | 135 | [Symmetric capacity of the binary multiplying two-way channel](problems/135-binary-multiplying-two-way-capacity.md) | 🔵 OPEN | Interactive communication / information theory |
 | 136 | [Capacity of the Gaussian relay channel with independent receiver noises](problems/136-gaussian-relay-capacity.md) | 🔵 OPEN | Network information theory / cooperative communication |
 | 138 | [Recovering a rough planar conductivity from one boundary patch](problems/138-recovering-a-rough-planar-conductivity-from-one-boundary-patch.md) | 🟡 PARTIAL | Inverse problems and imaging |
-| 140 | [Global null control of a heat equation with cubic growth](problems/140-global-cubic-heat-null-control.md) | 🟡 PARTIAL | Nonlinear PDE control / reaction-diffusion |
 | 291 | [The Černý synchronizing-automaton conjecture](problems/291-cerny.md) | 🔵 OPEN | Finite-state control and synchronization |
 | 319 | [Generic stabilization by static output feedback](problems/319-generic-static-output-feedback-stabilization.md) | 🔵 OPEN | Feedback control and real algebraic geometry |
 | 332 | [Decidability of stability under arbitrary switching](problems/332-switched-linear-stability-decidability.md) | 🔵 OPEN | Switched systems, robust control and formal verification |
@@ -859,6 +858,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 124 | [Continuous velocity of every sub-Riemannian length minimizer](problems/124-c1-subriemannian-minimizers.md) | 🟠 SOLUTION CLAIMED | Counterexample claimed | [Proof](https://hexagonmath.org/2611.00907v1) | [Review](research/solution_reviews/2026-12-24-literature-sweep/124-review.md) |
 | 137 | [Exact capacity of the binary deletion channel](problems/137-binary-deletion-channel-capacity.md) | 🟠 SOLUTION CLAIMED | Affirmative proof claimed | [Proof](https://hexagonmath.org/2612.02064v1) | [Review](research/solution_reviews/2026-12-24-literature-sweep/137-review.md) |
+| 140 | [Global null control of a heat equation with cubic growth](problems/140-global-cubic-heat-null-control.md) | 🟠 SOLUTION CLAIMED | Global null controllability claimed. Small-data theorem and conditional reduction checked. | [Proof](https://github.com/yuiyuiui/AIM/blob/ec166ae791d22ebe5defefc970c293f324e09ac0/research/solutions/140-global-cubic-heat-null-control/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/262-review.md) |
 
 ## Fluids, kinetic theory and continuum mechanics
 
@@ -1634,8 +1634,8 @@ Adding a batch does not revalidate earlier entries. Counts below include only cu
 
 | Publication batch | Open targets | Entry review dates |
 | --- | ---: | --- |
-| Original collection | 40 | 2026-09-08–2026-12-23 |
-| Second collection | 60 | 2026-09-08–2026-12-23 |
+| Original collection | 39 | 2026-09-08–2026-10-30 |
+| Second collection | 59 | 2026-09-08–2026-11-03 |
 | Third collection | 60 | 2026-09-13–2026-11-03 |
 | September 2026 expansion — batch 1 | 8 | 2026-09-17 |
 | September 2026 expansion — batch 2 | 8 | 2026-09-17–2026-10-30 |
@@ -1646,7 +1646,7 @@ Adding a batch does not revalidate earlier entries. Counts below include only cu
 | September 22 expansion — PDE emphasis | 70 | 2026-09-22–2026-12-24 |
 | September 2026 expansion — remaining accepted drafts | 6 | 2026-09-23–2026-10-13 |
 | Systematic expansion across numerical PDEs, statistics, uncertainty and topology | 88 | 2026-09-23–2026-11-04 |
-| Retained further problems, integrated 30 October 2026 | 324 | 2026-10-30–2026-12-23 |
+| Retained further problems, integrated 30 October 2026 | 324 | 2026-10-30–2026-12-24 |
 
 ## Maintaining the collection
 

@@ -2,9 +2,9 @@
 
 **Area:** Nonlinear PDE control / reaction-diffusion
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-12-23
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -29,6 +29,12 @@ This is a minimal model of localized intervention in a self-amplifying thermal o
 2. K. Le Balc'h and T. Takahashi, *Null-controllability of cascade reaction-diffusion systems with odd coupling terms* (2024 volume; published 2025), [Annales mathématiques Blaise Pascal 31, 239–271](https://doi.org/10.5802/ambp.430), §1.1, remarks following Theorem 1.1. Explicitly states that global null controllability of the scalar odd-power equation remains unresolved and points to Coron's problems.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+Theorem 1 of PR #262 claims exact null controllability for arbitrary bounded initial data under the AIM hypotheses. The global reduction was checked conditional on the local addition proposition. Its uniform corrections still need a complete audit. [Submission review](../research/solution_reviews/2026-12-24-remaining-submissions/README.md)
+
+### Established partial results
 
 **Known cases:** Local null controllability is established for sufficiently small initial data.
 

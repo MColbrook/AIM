@@ -10,6 +10,8 @@ Snapshot taken on 2026-12-23 against AIM main at **b2ec0fac559f532fc0ed04fce81de
 
 ## Pull-request snapshot
 
+The [24 December follow-up](../2026-12-24-remaining-submissions/README.md) records the later decisions for the pending submissions.
+
 The 46 solutions and 15 accepted partial results cover 50 distinct problems. Three additional submissions have outstanding proof checks. Their problem pages record the established cases and the remaining targets. PR #210 was skipped.
 
 ### Solved

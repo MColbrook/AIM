@@ -2,7 +2,7 @@
 
 **Area:** Spectral theory and spectral geometry
 **Status:** 🟡 PARTIAL
-**Last checked:** 2026-12-23
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -57,6 +57,7 @@ The constant gives the best domain-independent control of a nonlinear Dirichlet 
 | Fixed-polytope contact weights and peak displacement | [Proof](../research/solutions/1016-inradius-critical-asymptotics/fixed-polytope-wall-weights/proof.md) | [#237](../research/solution_reviews/2026-12-23-active-prs/237-review.md) |
 | Joint polygon-size and large-p bounds | [Proof](../research/solutions/1016-inradius-critical-asymptotics/regular-polygon-joint-scale/proof.md) | [#238](../research/solution_reviews/2026-12-23-active-prs/238-review.md) |
 | Planar triangle reduction, strip limit and finite shape cover | [Proof](../research/solutions/1016-inradius-critical-asymptotics/fixed-exponents-triangle-strip/proof.md) | [#265](../research/solution_reviews/2026-12-23-active-prs/265-review.md) |
+| Exclusion of triangles with minimum angle at least 42 degrees at p=4 and q=∞ | [Proof](../research/solutions/1016-inradius-critical-asymptotics/triangle-angular-exclusion/proof.md) | [#268](../research/solution_reviews/2026-12-24-remaining-submissions/268-review.md) |
 
 **Known cases:** For $`p=N`$, the critical large-$`q`$ asymptotic is $`q^{N-1}C_{\mathrm{opt}}(N,N,q)\to |S^{N-1}|(eN^2/(N-1))^{N-1}`$. A separate explicit lower bound is proved for $`q=\infty,\ p\ge N+1`$; it is not asserted sharp.
 
