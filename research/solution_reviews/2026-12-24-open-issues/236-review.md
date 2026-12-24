@@ -1,0 +1,11 @@
+# AIM 452 · Four-dimensional Liouville counterexample
+
+The AI review checked Enrico Caneti's [versioned manuscript](https://zenodo.org/records/25378692), submitted in [issue #236](https://github.com/MColbrook/AIM/issues/236). The reviewed PDF has SHA-256 `d6ae7a953cae792fe437b513dcb829afd3b9118ac4991d092be0dc9b08e18ba9`. Theorem 1.1 gives the counterexample in the four-dimensional part of [AIM 452](../../../problems/452-fully-nonlinear-bounded-hessian-liouville.md).
+
+The starting point is the $`W=0`$ case of [Kim's construction](https://arxiv.org/html/2612.22467v1#S6.SS2), Proposition 6.1 and Section 6.2. The operator uses the trace-free projection and is rational without real poles, smooth, and uniformly elliptic on the entire symmetric-matrix space. Two radial logarithmic phases show why the seed cannot be twice differentiable at the origin. Its smooth boundary trace on the ball gives, by viscosity comparison, Dirichlet data for which a classical solution cannot exist.
+
+The manuscript continues classical solutions from zero data along multiples of that boundary trace. The Schauder inverse and implicit function theorem give openness. Comparison provides a uniform limit at the first exit. The [Silvestre–Sirakov boundary estimate](https://arxiv.org/abs/1306.6672), Theorem 1.3, yields a uniform regular collar; loss of a uniform third-derivative bound occurs in the interior. The interior Hessian estimate uses bounded trace on the equation's zero level and the decay $`D^2F=O(|M|^{-3})`$ at large matrices. Appendix A implements the Bernstein estimate for the smooth approximants.
+
+Rescaling about distance-weighted third-derivative maxima produces growing domains, uniform Hessian control on compact sets and a third derivative normalized to one at the center. Interior Schauder estimates give the compactness needed for the normalization to survive. The limit is a smooth entire nonquadratic solution with bounded Hessian, with analyticity supplied by analytic elliptic regularity. This resolves dimension four. The [separate three-dimensional result with spatially varying linear coefficients](https://arxiv.org/abs/2612.20067) uses another operator class. The autonomous three-dimensional case in AIM remains open.
+
+Reviewed 2026-12-24.

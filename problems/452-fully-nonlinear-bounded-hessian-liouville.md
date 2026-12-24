@@ -2,9 +2,9 @@
 
 **Area:** Fully nonlinear elliptic PDEs; blow-up analysis
 
-**Status:** 🔵 OPEN
+**Status:** 🟡 PARTIAL
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -33,6 +33,14 @@ Entire solutions describe possible limiting profiles in rescaling arguments for 
 3. L. Liang, *Liouville theorem for fully nonlinear elliptic equations with the small oscillation and the periodicity in $`x`$ and the periodic right hand term* (2026 preprint), Theorem B and the subsequent hypotheses. [Preprint](https://arxiv.org/abs/2603.10797).
 
 ## Status review
+
+**Known cases:** Enrico Caneti constructs a smooth uniformly elliptic operator and a nonquadratic real-analytic entire solution with bounded Hessian in dimension four.
+
+**Remaining target:** Determine whether every smooth bounded-Hessian entire solution for a smooth autonomous uniformly elliptic Hessian operator is quadratic in dimension three.
+
+[Four-dimensional proof](https://zenodo.org/records/25378692) · [Review](../research/solution_reviews/2026-12-24-open-issues/236-review.md) · [Issue #236](https://github.com/MColbrook/AIM/issues/236)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

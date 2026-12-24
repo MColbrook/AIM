@@ -4,7 +4,7 @@
 
 **Status:** ✅ SOLVED
 
-**Last checked:** 2026-12-23
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -31,6 +31,10 @@ This gives the largest heat flux obtainable from planar stirring with a fixed vi
 The optimal steady planar Nusselt number has order Pe^(2/3)/(log Pe)^(4/3) for the fixed period in AIM 160. In particular, the proposed lower bound of order Pe^(2/3) fails.
 
 [Manuscript by Kaiwen Jin](../research/solutions/160-two-dimensional-wall-transport/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/243-review.md) · [Pull request #243](https://github.com/MColbrook/AIM/pull/243)
+
+Xiuzhi Yang's separate proof gives the same fixed-period upper bound via a corrected solenoidal flux and cutoffs in streamfunction space.
+
+[Alternative proof](https://github.com/HandsomeSteven666/two-dimensional-wall-transport-log-correction/blob/3ebfd3e4ee98a0cd55a943b34dc3353be09a3ceb/manuscript/wall_transport_global_log_proof.tex) · [Review](../research/solution_reviews/2026-12-24-open-issues/264-review.md) · [Issue #264](https://github.com/MColbrook/AIM/issues/264)
 
 ### Earlier status review
 

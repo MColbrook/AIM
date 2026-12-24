@@ -2,9 +2,9 @@
 
 **Area:** Transport and mixing
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -35,6 +35,12 @@ The inequality would give a universal strain budget for mixing two fluids to a p
 - [Elia Brué, Maria Colombo and Carl Johan Peter Johansson, *Lyapunov exponents, entropy and mixing for DiPerna-Lions flows* (2025), §1.5](https://arxiv.org/abs/2510.02921).
 
 ## Status review
+
+Bou-Rabee and Cooperman obtain smooth incompressible rearrangements of the half-torus with strain cost $`O(M)`$ at mixing scale $`\varepsilon_M=\exp(-M\log M)`$. The mixing proportions tend uniformly to $`1/2`$, and the cost divided by $`\log(1/\varepsilon_M)`$ tends to zero for any fixed $`\kappa<1/2`$.
+
+[Proof](https://arxiv.org/html/2612.03858v1) · [Review](../research/solution_reviews/2026-12-24-open-issues/221-review.md) · [Issue #221](https://github.com/MColbrook/AIM/issues/221)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

@@ -2,9 +2,9 @@
 
 **Area:** Applied topology and structured linear algebra
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-24
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -39,6 +39,12 @@ Constrained invertibility encodes interleavings between persistence modules buil
 3. E. Miller, [III. Distances between modules](https://sites.math.duke.edu/~ezra/Talks/distances.pdf), Combinatorial Coworkspace, 24–27 March 2026, slide 13 (PDF page 58), for the conjecture and progress with a size-dependent constant.
 
 ## Status review
+
+Jiaxuan Ren gives feasible inverse patterns whose radius-$`c`$ weakening violates Hall's condition, for every fixed odd $`c`$ and every field. Both reachability conditions are measured in the original graph of the same inverse pair.
+
+[Proof](https://doi.org/10.5281/zenodo.24545866) · [Review](../research/solution_reviews/2026-12-24-open-issues/194-review.md) · [Issue #194](https://github.com/MColbrook/AIM/issues/194)
+
+### Earlier status review
 
 The choice $`c=1`$ fails: [1, Example 6.7] gives a feasible pair of size three with no permutation-matrix solution. The target is the existence of some constant for all sizes, rather than the particular choice $`c=3`$ or a bound that grows with $`n`$.
 

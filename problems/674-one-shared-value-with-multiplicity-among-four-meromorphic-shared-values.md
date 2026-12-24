@@ -1,8 +1,8 @@
 # 674. One shared value with multiplicity among four meromorphic shared values
 
 **Area:** Complex analysis and value distribution
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🏆 LEAN VERIFIED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -29,6 +29,11 @@ This is a foundational question in value distribution: how much information abou
 
 ## Status review
 
+Fang, Hu, Li, Tang and Zhang prove the unrestricted three-IM/one-CM theorem. The registered Lean theorem covers arbitrary growth, distinct sphere values and empty shared fibres. The verification record includes the theorem-to-target comparison and the external kernel and axiom logs.
+
+[Lean proof](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/2874a773c15da244347c6a6ccdc1a30e9bdd2a26/Solution.lean) · [Lean verification record](../research/solution_reviews/2026-12-24-open-issues/205-review.md) · [Issue #205](https://github.com/MColbrook/AIM/issues/205)
+
+### Earlier status review
 
 **Known cases:** The current v8 primary retains the two-infinite-order case as Conjecture 1. Its finite-order theorem, the two-CM theorem, and five-shared-pair results do not settle one-CM/three-IM at arbitrary growth. Fresh later-result and public-venue searches found no matching complete announcement.
 
