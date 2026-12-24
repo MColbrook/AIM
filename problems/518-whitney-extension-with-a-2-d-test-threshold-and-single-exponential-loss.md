@@ -1,8 +1,8 @@
 # 518. Whitney extension with a 2^D test threshold and single-exponential loss
 
 **Area:** Numerical analysis; approximation and complexity
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -35,6 +35,12 @@ Quantitative local tests for smooth interpolation could improve the guarantees a
 - J. Carruth, A. Frei-Pearson and A. Israel, [*The norm of linear extension operators for $`C^{m-1,1}(\mathbb R^n)`$*](https://arxiv.org/html/2109.03770v2), Advances in Mathematics 410 (2022), 108698, [DOI:10.1016/j.aim.2022.108698](https://doi.org/10.1016/j.aim.2022.108698), Introduction, Theorems 1.2–1.4 and the subsequent simultaneous-constants question.
 
 ## Status review
+
+The proposed Whitney finiteness principle holds with the exact test size 2^D and a loss bounded by exp(γD^p) with absolute constants.
+
+[Manuscript by Kaiwen Jin](../research/solutions/518-whitney-extension/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/242-review.md) · [Pull request #242](https://github.com/MColbrook/AIM/pull/242)
+
+### Earlier status review
 
 
 **Known cases:** The latest author version improves the extension loss at a larger test threshold; it retains the simultaneous 2^D and exp(poly(D)) question. No later matching result was located.

@@ -2,9 +2,9 @@
 
 **Area:** Nonlocal free-boundary PDEs; optimal stopping
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -39,6 +39,12 @@ This would obtain the expected regularity of a jump-process stopping value with 
 2. X. Ros-Oton, C. Torres-Latorre and M. Weidner, *Semiconvexity estimates for nonlinear integro-differential equations*, Comm. Pure Appl. Math. (2025), Theorem 1.3. [Article](https://doi.org/10.1002/cpa.22237).
 
 ## Status review
+
+The interior $`C^{1+s}`$ bound holds for every indicated noninteger $`\beta>1+s`$, including arbitrary bounded exterior data.
+
+[Manuscript by Kaiwen Jin](../research/solutions/465-nonlocal-obstacle-minimal-smoothness/paper/manuscript.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/188-review.md) · [Pull request #188](https://github.com/MColbrook/AIM/pull/188)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

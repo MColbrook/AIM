@@ -2,9 +2,9 @@
 
 **Area:** Nonlocal PDEs; propagation of a diffusing front
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -49,6 +49,12 @@ The assertion would locate the transition between a moving compact front and imm
 3. F. del Teso and E. R. Jakobsen, *A Convergent Finite Difference-Quadrature Scheme for the Porous Medium Equation with Nonlocal Pressure*, Found. Comput. Math. (2026), §2's review of the PDE theory. [Article](https://doi.org/10.1007/s10208-026-09752-y).
 
 ## Status review
+
+A global bounded energy weak solution in dimension three with $`m=3/2`$ and $`s\in(7/8,1)`$ has compact essential support for a positive initial interval. This refutes universal instantaneous spreading in the frozen class.
+
+[Manuscript by Kaiwen Jin](../research/solutions/468-fractional-pressure-weak-counterexample/paper.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/192-review.md) · [Pull request #192](https://github.com/MColbrook/AIM/pull/192)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

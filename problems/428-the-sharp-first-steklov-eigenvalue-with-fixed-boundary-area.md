@@ -1,8 +1,8 @@
 # 428. The sharp first Steklov eigenvalue with fixed boundary area
 
 **Area:** Spectral geometry and shape optimization
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -37,6 +37,12 @@ The constant measures the greatest fundamental boundary relaxation frequency obt
 3. D. Chen, H. Liu and C. Yang, [*Isoperimetric bounds for the weighted Neumann and Steklov eigenvalues in dimensions three through six*](https://arxiv.org/html/2609.33555), v1 (2026), Section 1.1 and Corollary 1.4.
 
 ## Status review
+
+The submitted matched model gives the exact sharp fixed-boundary-area Steklov constant for each dimension n ≥ 3. Smooth connected perforated balls approach the value.
+
+[Manuscript by Kaiwen Jin](../research/solutions/428-first-steklov-fixed-area/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/252-review.md) · [Pull request #252](https://github.com/MColbrook/AIM/pull/252)
+
+### Earlier status review
 
 Reference 1 gives a finite universal upper bound and examples showing that the ball is not optimal, even among contractible domains. Reference 2 explicitly reconfirms that the sharp boundary-area-only constant remains unknown in general.
 

@@ -1,8 +1,8 @@
 # 104. Does an indicator Gabor basis force tiling and spectrality?
 
 **Area:** Spectral theory and mathematical physics
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -35,6 +35,9 @@ Gabor bases describe exact orthogonal time and frequency expansions. This implic
 
 ## Status review
 
+**Resolution (2026-12-23)** — Kaiwen Jin's [PR #246](https://github.com/MColbrook/AIM/pull/246) gives a bounded spectral indicator window with a Gabor orthonormal basis that fails to tile by translations in dimension four and higher. This refutes the requirement that both properties always hold. The separate spectrality-only implication remains open. [Scope review](../research/solution_reviews/2026-12-23-active-prs/246-review.md). [Proof](../research/solutions/104-indicator-gabor/main.pdf).
+
+### Earlier status review
 
 **Known cases:** Liehr's 2026 compact-support classification assumes a one-dimensional lattice; product/separable results are also restricted. The nonproduct-window counterexample is not an indicator window. No theorem for arbitrary finite-measure sets and arbitrary countable time-frequency sets found.
 

@@ -2,9 +2,9 @@
 
 **Area:** Variational interfaces and nonlinear PDE
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -27,6 +27,12 @@ Entropy measures encode the limiting interfacial energy in the Aviles–Giga mod
 2. Camillo De Lellis and Felix Otto, *Structure of entropy solutions to the eikonal equation*, Journal of the European Mathematical Society 5 (2003), 107–145. [Article](https://ems.press/journals/jems/articles/141). Main structure theorem establishes rectifiability of the jump set; concentration of every entropy production there is the additional issue.
 
 ## Status review
+
+All the stipulated $`C^{1,1}`$ entropy productions are concentrated on the approximate jump set, under the frozen hypotheses alone.
+
+[Manuscript by Kaiwen Jin](../research/solutions/156-eikonal-entropy-concentration/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/207-review.md) · [Pull request #207](https://github.com/MColbrook/AIM/pull/207)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

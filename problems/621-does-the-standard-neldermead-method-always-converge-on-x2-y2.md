@@ -1,8 +1,8 @@
 # 621. Does the standard Nelder–Mead method always converge on x²+y²?
 
 **Area:** Continuous optimization
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -28,6 +28,10 @@ An answer would establish a rigorous global behavior test for a widely used deri
 3. A. Galántai, [*The Nelder–Mead Simplex Algorithm Is Sixty Years Old: New Convergence Results and Open Questions*](https://doi.org/10.3390/a17110523), *Algorithms* **17** (2024), 523, on value and simplex-convergence results and their limits.
 
 ## Status review
+
+**Resolution (2026-12-23)** — Affirmative. G. A. Mack's [27 October resolution](https://zenodo.org/records/23680640) covers the original expansion-including method in exact arithmetic. Kaiwen Jin's [PR #249](https://github.com/MColbrook/AIM/pull/249) gives an alternative proof with an independently replayed exact certificate. [Scope and proof audit](../research/solution_reviews/2026-12-23-active-prs/249-review.md).
+
+### Earlier status review
 
 The later general convergence theorems checked do not resolve this all-starting-triangle minimizer question; they have extra step conditions or weaker conclusions. Bounded searches through 22 October 2026 found no exact proof, counterexample, or announcement. The [audit](../FURTHER_problems/_tracking/w001-nelder-mead-quadratic-global-convergence-status-2026-10-22.json) records these limits and the duplicate check.
 

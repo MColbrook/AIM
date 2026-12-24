@@ -2,9 +2,9 @@
 
 **Area:** Stable nonlinear approximation and numerical analysis
 
-**Status:** 🟡 PARTIAL
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-24
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -57,6 +57,12 @@ These widths measure how accurately numerical methods can encode and reconstruct
 3. G. Petrova and P. Wojtaszczyk, [Lipschitz widths](https://arxiv.org/abs/2111.01341), §6, especially Theorems 6.1–6.2, comparing decoder-only Lipschitz widths with stable manifold widths.
 
 ## Status review
+
+For every admissible Besov tuple the stable width is bounded above by Cn^(-s/d), with one stability bound independent of parameter count and a decoder defined on the full parameter space.
+
+[Manuscript by Kaiwen Jin](../research/solutions/542-stable-manifold-widths-besov/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/248-review.md) · [Pull request #248](https://github.com/MColbrook/AIM/pull/248)
+
+### Earlier status review
 
 **Known cases:** For $`p=2`$, [1, Theorem 4.1] bounds stable widths with a fixed stability constant by entropy numbers after a constant-factor change in dimension; this gives the requested rate. The lower bound in [1, (6.15)] also follows from the sharp ordinary manifold-width lower bound in [2], since admissible Lipschitz maps are continuous.
 

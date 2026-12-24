@@ -2,9 +2,9 @@
 
 **Area:** Geometric dynamics / optimal circumscribed paths
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -23,6 +23,12 @@ This dynamical system encodes stationary perimeter problems for polygons circums
 3. M. Bialy and S. Tabachnikov, *Remarks on the outer length billiards* (2026), [arXiv:2603.05998](https://arxiv.org/abs/2603.05998), introduction and Theorems 1–3. Establishes low-period obstructions and constructs individual periodic invariant curves.
 
 ## Status review
+
+A smooth positively curved planar body with the stated invariant foliation of its entire exterior has elliptical boundary.
+
+[Manuscript by Kaiwen Jin](../research/solutions/265-outer-length-billiard-integrability/manuscript.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/213-review.md) · [Pull request #213](https://github.com/MColbrook/AIM/pull/213)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

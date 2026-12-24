@@ -1,8 +1,8 @@
 # 941. Maximal clamped-plate compliance under a variable bounded load
 
 **Area:** Shape optimization / fourth-order elasticity
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -55,6 +55,12 @@ The first-eigenvalue clamped-plate and first-buckling-load conjectures concern d
 2. P. Freitas and R. Leylekian, *Extremal problems for clamped plates under tension*, Journal de Mathématiques Pures et Appliquées **208** (2026), 103867. [DOI](https://doi.org/10.1016/j.matpur.2026.103867), [author version](https://arxiv.org/abs/2507.07040). Model (3) and Theorem B optimize the response to the constant load $`1`$ for $`\Delta^2-\tau\Delta`$, $`\tau\ge0`$. They do not state the variable-load inequality above.
 
 ## Status review
+
+The stated sharp ball compliance bound holds for every finite-volume open Euclidean set and every measurable real load with absolute value at most one, in every stated dimension.
+
+[Manuscript by Kaiwen Jin](../research/solutions/941-maximal-clamped-plate-compliance-under-a-variable-bounded-load/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/247-review.md) · [Pull request #247](https://github.com/MColbrook/AIM/pull/247)
+
+### Earlier status review
 
 
 **Known cases:** The load may vary measurably in [-1,1], in every dimension N>=3. The 2025 and 2026 ball-maximality results assume constant load or a different tension model; no matching variable-load result found.

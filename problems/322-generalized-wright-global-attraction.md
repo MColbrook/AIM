@@ -2,9 +2,9 @@
 
 **Area:** Population dynamics and nonlinear delayed feedback
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-18
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -40,6 +40,12 @@ Delayed density feedback models reproduction responding to an earlier population
 6. Eduardo Liz, *Clark's Equation: A Useful Difference Equation for Population Models, Predictive Control, and Numerical Approximations*, Qualitative Theory of Dynamical Systems 19 (2020), 71, [DOI](https://doi.org/10.1007/s12346-020-00405-1); [author-hosted full text](https://dma.uvigo.es/~eliz/pdf/QTDS2020.pdf), Eq. (1.3), §2.1 and §3. Restates the distinct discrete-time counterexamples of Jiménez López–Parreño (2016).
 
 ## Status review
+
+The submission proves global attraction for every continuous history and every feedback in the frozen class with $`0<-f'(0)<\pi/2`$.
+
+[Manuscript by Kaiwen Jin](../research/solutions/322-generalized-wright-global-attraction/paper/manuscript.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/218-review.md) · [Pull request #218](https://github.com/MColbrook/AIM/pull/218)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

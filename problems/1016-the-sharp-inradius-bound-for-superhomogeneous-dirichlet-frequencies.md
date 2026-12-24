@@ -2,7 +2,7 @@
 
 **Area:** Spectral theory and spectral geometry
 **Status:** 🟡 PARTIAL
-**Last checked:** 2026-11-03
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -48,6 +48,15 @@ The constant gives the best domain-independent control of a nonlinear Dirichlet 
 1. M. J. Colbrook, [*Critical inradius asymptotics and a supremum-norm bound for convex domains*](../research/solutions/1016-inradius-critical-asymptotics/aim1016.pdf), 3 November 2026. [TeX source](../research/solutions/1016-inradius-critical-asymptotics/aim1016.tex), [package and reproduction](../research/solutions/1016-inradius-critical-asymptotics/README.md), and [independent AI review](../research/solution_reviews/2026-11-03-spectral-batch/1016-review.md).
 
 ## Status review
+
+| Reviewed result (2026-12-23) | Submission | Independent AI audit |
+| --- | --- | --- |
+| Supercritical endpoint asymptotic | [Proof](../research/solutions/1016-inradius-critical-asymptotics/supercritical-endpoint/README.md) | [#224](../research/solution_reviews/2026-12-23-active-prs/224-review.md) |
+| Conformal-radius expansion in the plane | [Proof](../research/solutions/1016-inradius-critical-asymptotics/planar-conformal-radius/README.md) | [#225](../research/solution_reviews/2026-12-23-active-prs/225-review.md) |
+| Universal sharp large-p prefactor | [Proof](../research/solutions/1016-inradius-critical-asymptotics/large-p-sharp/proof.md) | [#235](../research/solution_reviews/2026-12-23-active-prs/235-review.md) |
+| Fixed-polytope contact weights and peak displacement | [Proof](../research/solutions/1016-inradius-critical-asymptotics/fixed-polytope-wall-weights/proof.md) | [#237](../research/solution_reviews/2026-12-23-active-prs/237-review.md) |
+| Joint polygon-size and large-p bounds | [Proof](../research/solutions/1016-inradius-critical-asymptotics/regular-polygon-joint-scale/proof.md) | [#238](../research/solution_reviews/2026-12-23-active-prs/238-review.md) |
+| Planar triangle reduction, strip limit and finite shape cover | [Proof](../research/solutions/1016-inradius-critical-asymptotics/fixed-exponents-triangle-strip/proof.md) | [#265](../research/solution_reviews/2026-12-23-active-prs/265-review.md) |
 
 **Known cases:** For $`p=N`$, the critical large-$`q`$ asymptotic is $`q^{N-1}C_{\mathrm{opt}}(N,N,q)\to |S^{N-1}|(eN^2/(N-1))^{N-1}`$. A separate explicit lower bound is proved for $`q=\infty,\ p\ge N+1`$; it is not asserted sharp.
 

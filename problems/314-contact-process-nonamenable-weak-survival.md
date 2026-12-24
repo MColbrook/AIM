@@ -2,9 +2,9 @@
 
 **Area:** Spatial epidemics and nonequilibrium phase transitions
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-17
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -48,6 +48,12 @@ The contact process is a basic susceptible–infected–susceptible epidemic mod
 - [Xiangying Huang, *Exponential growth and continuous phase transitions for the contact process on trees*, arXiv:1911.03330v2, 11 December 2019](https://arxiv.org/abs/1911.03330), §1, periodic-tree definition and Theorem 7 (manuscript pp. 4–5).
 
 ## Status review
+
+The submission establishes strict separation of the two critical parameters on every nonamenable Cayley graph in the problem, for its fixed finite symmetric generating set.
+
+[Manuscript by Kaiwen Jin](../research/solutions/314-kaiwen-jin-contact-process-weak-survival/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/212-review.md) · [Pull request #212](https://github.com/MColbrook/AIM/pull/212)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

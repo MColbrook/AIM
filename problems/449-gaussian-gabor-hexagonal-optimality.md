@@ -4,7 +4,8 @@
 
 **Status:** 🟡 PARTIAL
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
+
 ## Problem statement
 
 Put $`g(t)=2^{1/4}e^{-\pi t^2}`$. For each $`\delta>1`$ and full-rank lattice $`\Lambda\subset\mathbb R^2`$ of covolume $`1/\delta`$, let $`A_\Lambda,B_\Lambda`$ be the largest lower and smallest upper constants in
@@ -33,9 +34,13 @@ The ratio measures how unevenly Gaussian time-frequency measurements respond to 
 
 ## Status review
 
-**Known cases:** The hexagonal-lattice bound is established in special sampling-density regimes, including even integer densities.
+**Known cases:** The audit verifies hexagonal optimality for every shape on $`1<\delta\le201/200`$ and $`\delta\ge29\sqrt3/(8\pi)`$. The earlier results also cover even integer densities.
 
-**Remaining target:** Optimality among all lattices at every real sampling density greater than one.
+**Remaining target:** Verify the intermediate range $`201/200<\delta<29\sqrt3/(8\pi)`$ outside the known cases.
+
+[Manuscript by Kaiwen Jin](../research/solutions/449-gaussian-gabor-hexagonal-optimality/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/214-review.md) · [Pull request #214](https://github.com/MColbrook/AIM/pull/214)
+
+### Earlier literature check
 
 **Literature check:** Open in cited literature; no later resolution located.
 

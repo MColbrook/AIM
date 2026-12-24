@@ -2,9 +2,9 @@
 
 **Area:** Stochastic PDEs; chemical and population kinetics
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -46,6 +46,12 @@ Quadratic interactions model bimolecular chemistry and population interactions. 
 4. D. Milesis and M. Salins, *Global in time solutions to stochastic reaction-diffusion systems with superlinear reactions satisfying a triangular control of mass* (2026 preprint). [Preprint](https://arxiv.org/abs/2604.06645).
 
 ## Status review
+
+The universal global-existence assertion fails. In dimension eight, a finite system with smooth divergence-free constant transport and quadratic-growth autonomous reactions has a nonnegative smooth initial condition and blows up in finite time with positive probability.
+
+[Manuscript by Kaiwen Jin](../research/solutions/456-autonomous-quadratic-rd-counterexample/paper.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/216-review.md) · [Pull request #216](https://github.com/MColbrook/AIM/pull/216)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

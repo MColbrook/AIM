@@ -2,9 +2,9 @@
 
 **Area:** Eigenvalue computation and nonnormal operators
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -26,6 +26,10 @@ Controlled eigenvector conditioning and eigenvalue separation enable reliable fa
 2. N. Amsel et al., [Linear Systems and Eigenvalue Problems: Open Questions from a Simons Workshop](https://arxiv.org/abs/2602.05394), 2026; Problem 3.1 and equation (6).
 
 ## Status review
+
+**Resolution (2026-12-23)** — Matthew J. Colbrook's [*Deterministic regularisation of the nonsymmetric eigenproblem*](https://arxiv.org/abs/2611.28614v2), Theorem 1.1, proves the full arithmetic-operation target. The cost counts unit-cost real field operations and comparisons. [Scope review](../research/solution_reviews/2026-12-23-active-prs/041-publication-review.md).
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located
 

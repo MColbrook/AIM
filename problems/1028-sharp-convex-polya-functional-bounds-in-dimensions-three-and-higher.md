@@ -2,7 +2,7 @@
 
 **Area:** Spectral shape optimization
 **Status:** 🟡 PARTIAL
-**Last checked:** 2026-11-03
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -37,7 +37,11 @@ The functional compares a domain's lowest vibration frequency with its torsional
 
 ## Status review
 
-**Known cases:** The sharp upper constant $`\sup F=\pi^2/12`$ holds in every dimension $`d\ge3`$ required here. Each bounded convex domain has strict inequality; elongated boxes approach the supremum. The proof preserves attribution to Deng for the one-dimensional upper-bound mechanism.
+| Reviewed result (2026-12-23) | Submission | Independent AI audit |
+| --- | --- | --- |
+| Sharp rectangular-box comparison and large-dimension asymptotics | [Proof](../research/solutions/1028-eigenvalue-torsion-upper-constant/rectangular-box-dimension/proof.md) | [#267](../research/solution_reviews/2026-12-23-active-prs/267-review.md) |
+
+**Known cases:** The sharp upper constant $`\sup F=\pi^2/12`$ holds in every dimension $`d\ge3`$ required here. Each bounded convex domain has strict inequality; elongated boxes approach the supremum. Among rectangular boxes, the cube minimizes the functional. The proof of the upper bound preserves attribution to Deng for the one-dimensional upper-bound mechanism.
 
 **Remaining target:** Prove or disprove the proposed lower constant $`\inf F=\pi^2/[2(d+1)(d+2)]`$ for every $`d\ge3`$. The appended lower-route obstruction concerns test functions that are not torsion functions and is not a counterexample to this target.
 

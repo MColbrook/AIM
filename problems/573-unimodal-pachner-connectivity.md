@@ -2,9 +2,9 @@
 
 **Area:** Computational topology and triangulated 3-manifolds
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-24
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -26,6 +26,12 @@ Triangulation moves support manifold recognition and simplification algorithms. 
 2. B. A. Burton, [Code accompanying computational topology papers](https://people.smp.uq.edu.au/BenjaminBurton/code/), including the experiments with A. He.
 
 ## Status review
+
+The stated generalized or ideal triangulations with the same internal-vertex count and at least two tetrahedra have a common descendant by legal 2–3 moves.
+
+[Manuscript by Kaiwen Jin](../research/solutions/573-unimodal-pachner-connectivity/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/196-review.md) · [Pull request #196](https://github.com/MColbrook/AIM/pull/196)
+
+### Earlier status review
 
 Arbitrary sequences of $`2`$–$`3`$ and $`3`$–$`2`$ moves are known to connect the triangulations under these hypotheses. Theorem 3.2 of [1] proves a unimodal sequence when the descending moves may instead be $`2`$–$`0`$ moves. That theorem does not establish the conjecture above, which permits only $`2`$–$`3`$ and $`3`$–$`2`$ moves.
 

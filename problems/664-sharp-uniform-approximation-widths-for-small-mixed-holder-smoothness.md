@@ -1,8 +1,8 @@
 # 664. Sharp uniform approximation widths for small mixed Hölder smoothness
 
 **Area:** Approximation theory and numerical analysis
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -48,6 +48,12 @@ Kolmogorov widths measure how well one fixed finite-dimensional approximation sp
 3. K.V. Pozharska, [Orders of decay of entropy numbers and Kolmogorov width of mixed smoothness function classes](https://www.imath.kiev.ua/~young/youngconf2025/abstracts/Pozharska.pdf), official conference abstract,4–6June2025, Theorem2. Its sharp estimates use the stronger $`B_{q,1}`$ target norm; the abstract explicitly distinguishes the unresolved Lebesgue-norm problem.
 
 ## Status review
+
+The Kolmogorov widths have order n^(-r)(log n)^(d-1+r) for every d ≥ 3 and 0 < r < 1/2 in the stated complex uniform norm.
+
+[Manuscript by Kaiwen Jin](../research/solutions/664-mixed-holder-widths/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/241-review.md) · [Pull request #241](https://github.com/MColbrook/AIM/pull/241)
+
+### Earlier status review
 
 Reviewed18October2026 against both complete eligible preprints and selected current primary comparisons. Their final19-page and23-page journal editions have not been fully compared with the26-page and24-page preprints. The inspected final publisher introductions retain the open sharpness question; no final-edition proof parity is asserted.
 

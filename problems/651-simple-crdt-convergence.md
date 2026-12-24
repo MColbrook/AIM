@@ -2,9 +2,9 @@
 
 **Area:** Numerical conformal mapping
 
-**Status:** 🟡 PARTIAL
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-11-04
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -54,6 +54,12 @@ A convergence theorem would supply a mathematical guarantee for a numerical conf
 2. C. J. Bishop, [Bounds for the CRDT conformal mapping algorithm](https://doi.org/10.1007/BF03321771), *Computational Methods and Function Theory* 10(1) (2010), 325–366. [Author manuscript](https://www.math.stonybrook.edu/~bishop/papers/crdt.pdf), Section 7, Figure 26 and Question (3).
 
 ## Status review
+
+The universal convergence assertion is false. For the submitted polygon and constrained Delaunay triangulation, the iteration from the prescribed initial vector is defined for every step and its even and odd subsequences have distinct limits.
+
+[Manuscript by Kaiwen Jin](../research/solutions/651-simple-crdt-counterexample/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/250-review.md) · [Pull request #250](https://github.com/MColbrook/AIM/pull/250)
+
+### Earlier status review
 
 **Known cases:** The new [manuscript](../research/solutions/651-crdt-quadrilaterals-partial/main.pdf) proves global convergence for all simple quadrilaterals with four prevertices, including concave and straight-angle cases. It proves $`0<g'(s)<1`$ for every finite scalar parameter, giving convergence from every finite initial value. This applies to the catalogue procedure when its prescribed subdivision leaves four vertices, with explicit nonempty examples.
 

@@ -2,9 +2,9 @@
 
 **Area:** Heat transfer and flow optimization
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -27,6 +27,12 @@ This gives the largest heat flux obtainable from planar stirring with a fixed vi
 2. Anuj Kumar, *Three dimensional branching pipe flows for optimal scalar transport between walls* (2022). [Paper](https://arxiv.org/abs/2205.03367). Main theorem removes the logarithmic loss by a three-dimensional construction.
 
 ## Status review
+
+The optimal steady planar Nusselt number has order Pe^(2/3)/(log Pe)^(4/3) for the fixed period in AIM 160. In particular, the proposed lower bound of order Pe^(2/3) fails.
+
+[Manuscript by Kaiwen Jin](../research/solutions/160-two-dimensional-wall-transport/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/243-review.md) · [Pull request #243](https://github.com/MColbrook/AIM/pull/243)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

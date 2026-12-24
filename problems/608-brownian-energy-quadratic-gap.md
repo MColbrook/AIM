@@ -2,9 +2,9 @@
 
 **Area:** Interacting diffusions and sampling
 
-**Status:** 🟡 PARTIAL
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-24
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -42,6 +42,12 @@ A positive answer would reduce the slowest relaxation mode of a continuous energ
 3. S. Kim and F. Sau, [One- and two-particle spectral gap identities for the symmetric inclusion process and related models](https://arxiv.org/abs/2412.01489), 2024.
 
 ## Status review
+
+The Brownian-energy spectral gap equals the minimum on degrees one and two for every connected weighted graph and every positive vector of Dirichlet parameters.
+
+[Manuscript by Kaiwen Jin](../research/solutions/608-brownian-energy-quadratic-gap/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/215-review.md) · [Pull request #215](https://github.com/MColbrook/AIM/pull/215)
+
+### Earlier status review
 
 **Known cases:** When every $`\alpha_x\ge1`$, degree one suffices. Two-particle reduction is also known asymptotically as all site weights are scaled toward zero.
 

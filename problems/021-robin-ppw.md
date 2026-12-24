@@ -2,9 +2,9 @@
 
 **Area:** Robin spectra and resonator design
 
-**Status:** 🟡 PARTIAL
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -26,6 +26,12 @@ The inequality would identify the shape that maximally separates the first two f
 2. G. Dai and Y. Sun, [Upper bound estimation for the ratio of the first two eigenvalues of Robin Laplacian](https://arxiv.org/abs/2511.20988v3), preprint, revised December 2025, Theorems 1.1–1.2 and discussion following them.
 
 ## Status review
+
+There are smooth convex counterexamples to the universal same-volume Robin ratio inequality in every sufficiently large dimension, with the same positive Robin parameter on each domain and its comparison ball.
+
+[Manuscript by Kaiwen Jin](../research/solutions/021-robin-ppw/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/251-review.md) · [Pull request #251](https://github.com/MColbrook/AIM/pull/251)
+
+### Earlier status review
 
 **Known cases:** The cited sharp bound holds under its additional ground-state distribution condition, and its large-parameter conclusion applies to a fixed domain.
 

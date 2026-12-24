@@ -2,9 +2,9 @@
 
 **Area:** Kinetic theory
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -30,6 +30,12 @@ The question asks whether the kinetic model underlying dilute-gas simulation rem
 - [Christopher Henderson, Stanley Snelson and Andrei Tarfulea, *Classical solutions of the Boltzmann equation with irregular initial data* (Ann. Sci. Éc. Norm. Supér., 2025), local large-data and global near-equilibrium results for the non-cutoff setting](https://arxiv.org/abs/2207.03497).
 
 ## Status review
+
+The frozen uniqueness assertion fails for pointwise smooth solutions. The stationary Maxwellian and strictly positive global smooth solutions with prescribed increasing bounded energy share the same admissible initial datum.
+
+[Manuscript by Kaiwen Jin](../research/solutions/074-hard-sphere-smooth-nonuniqueness/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/255-review.md) · [Pull request #255](https://github.com/MColbrook/AIM/pull/255)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

@@ -2,9 +2,9 @@
 
 **Area:** Self-organized criticality
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -28,6 +28,12 @@ The equality would connect the density selected by slow driving and boundary dis
 - [Nicolas Forien, *A new proof of superadditivity and of the density conjecture for Activated Random Walks on the line* (2025 preprint)](https://arxiv.org/abs/2502.02579), explicitly one-dimensional progress.
 
 ## Status review
+
+For every positive sleep rate, the expected stationary sleeper density in the stated killed square converges to the iid Poisson fixation threshold on the square lattice.
+
+[Manuscript by Kaiwen Jin](../research/solutions/180-activated-random-walk-density/manuscript.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/202-review.md) · [Pull request #202](https://github.com/MColbrook/AIM/pull/202)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 
