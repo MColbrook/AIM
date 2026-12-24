@@ -1,8 +1,8 @@
 # 816. Do nearest-point strata of finitely many convex sites have finitely many components?
 
 **Area:** Convex geometry and Voronoi topology
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -28,6 +28,11 @@ This asks whether a Voronoi decomposition built from arbitrary convex sites has 
 
 ## Status review
 
+Four disjoint compact convex bodies in $`\mathbb R^3`$ can have infinitely many isolated points in $`X_4`$. Albert Howard reported a four-site construction of this type. The linked proof supplies an independently derived example.
+
+[Counterexample proof](../research/solution_reviews/2026-12-24-open-issues/228-review.md) · [Issue #228](https://github.com/MColbrook/AIM/issues/228)
+
+### Earlier status review
 
 **Known cases:** The source proves finiteness for X1 and connectedness of X1 union X2, not finiteness of every exact multiplicity stratum. Semialgebraic-site finiteness and non-Euclidean bisector examples impose or change hypotheses. Author/title and current-resolution searches found no matching unrestricted Euclidean theorem or counterexample.
 

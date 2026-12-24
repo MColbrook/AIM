@@ -2,9 +2,9 @@
 
 **Area:** Nonlinear wave turbulence
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -32,6 +32,12 @@ This would rigorously demonstrate an indefinitely continuing transfer toward fin
 - Sebastian Herr and Beomjong Kwak, [*Global well-posedness of the cubic nonlinear Schrödinger equation on $`\mathbb T^2`$*](https://doi.org/10.1007/s00222-026-01418-4) (2026), introduction and main theorem: recent global existence at low regularity, a different issue from long-time Sobolev growth.
 
 ## Status review
+
+Xi Chen's Theorem 1.1 claims one smooth global trajectory on the specified square torus with $`\|u(t)\|_{H^s}\to\infty`$ for every $`s>1`$. Taking $`s=2`$ gives the exact AIM consequence. The construction underlying the finite-extension proposition still awaits a complete independent audit.
+
+[Candidate preprint](https://hexagonmath.org/2612.00529v2) · [Review](../research/solution_reviews/2026-12-24-open-issues/227-review.md) · [Issue #227](https://github.com/MColbrook/AIM/issues/227)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

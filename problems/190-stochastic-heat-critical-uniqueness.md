@@ -2,9 +2,9 @@
 
 **Area:** Stochastic reaction–diffusion equations
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -36,6 +36,12 @@ Noise coefficients with limited smoothness arise in population-density and branc
 - [Yi Han, *Stochastic heat equation with nondegenerate Hölder diffusion coefficient: uniqueness below the three-fourth threshold* (August 2026 preprint)](https://arxiv.org/abs/2608.01279), §1 and its distinction between weak and pathwise uniqueness.
 
 ## Status review
+
+P. S. Li, J. Xiong and X. Yang prove pathwise uniqueness at the stated endpoint. Their theorem applies with zero drift and a coefficient depending only on the solution value. It covers real-valued solutions and permits the coefficient to vanish.
+
+[Proof](https://arxiv.org/html/2611.26544v2) · [Review](../research/solution_reviews/2026-12-24-open-issues/193-review.md) · [Issue #193](https://github.com/MColbrook/AIM/issues/193)
+
+### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

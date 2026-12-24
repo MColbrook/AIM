@@ -1,0 +1,11 @@
+# AIM 160 · Corrected-flux upper bound
+
+The AI review checked [Xiuzhi Yang's manuscript](https://github.com/HandsomeSteven666/two-dimensional-wall-transport-log-correction/blob/3ebfd3e4ee98a0cd55a943b34dc3353be09a3ceb/manuscript/wall_transport_global_log_proof.tex) at the revision reported in [issue #264](https://github.com/MColbrook/AIM/issues/264). It supplies another proof of the logarithmic upper bound in [AIM 160](../../../problems/160-two-dimensional-wall-transport.md). The catalogue already records the result from [PR #243](https://github.com/MColbrook/AIM/pull/243).
+
+The manuscript allows a fixed horizontal period of one, both walls no-slip and a steady smooth divergence-free velocity. Its periodic streamfunction allows distinct constants on the walls, so horizontal mean wind is covered. With $`-\Delta r=u\cdot\nabla\xi`$ and Dirichlet inverse, $`u\xi+\nabla r`$ has zero divergence. Its horizontal mean vertical flux equals the spatial average of $`w\xi`$. A fixed function of the streamfunction has zero derivative along $`u`$, so testing the corrected flux with a streamfunction cutoff leaves only the error involving $`\nabla r`$.
+
+The dyadic first-crossing step bounds $`\int W^2`$ by $`320G`$, where $`G`$ is the scalar Dirichlet energy. The one-dimensional wall clipping uses the zero wall velocity and preserves the trace at the chosen stopping height. The weighted estimates sum to at most $`32\sqrt{5}\sqrt{EG}`$, with $`E`$ the velocity Dirichlet energy. The derivatives of different cutoffs lie in disjoint streamfunction annuli. Cauchy–Schwarz on these annuli therefore charges each part of the defect energy $`A=\|\nabla r\|_2^2`$ only once. With flux normalized to one the bound is $`n^2/4\le 32\sqrt{5}A\sqrt{EG}`$, where the number of dyadic levels is of logarithmic order in $`1/A`$ for small $`A`$.
+
+The exact variational optimizer obeys $`J_*=A_*+G_*=\mathrm{Nu}-1`$. Dividing its scalar by $`J_*`$ normalizes the flux. Its two quadratic energies sum to $`1/J_*`$, which yields the stated upper bound $`\mathrm{Nu}\lesssim\mathrm{Pe}^{2/3}(\log\mathrm{Pe})^{-4/3}`$ once the large-$`J_*`$ logarithm is inverted. This implies the negative answer directly. The matching lower bound is the published branching result identified in the [existing audit](../2026-12-23-active-prs/243-review.md).
+
+Reviewed 2026-12-24.

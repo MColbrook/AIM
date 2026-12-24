@@ -1,8 +1,8 @@
 # 939. Diagonal concavity for sums of elementary symmetric polynomials
 
 **Area:** Nonlinear analysis and curvature equations
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -38,6 +38,11 @@ An exact one-variable concavity test would simplify checking structural assumpti
 
 ## Status review
 
+The counterexample in the note submitted by Orbitalmoss uses $`f_a=\sigma_1+\sigma_3`$. For $`n\ge p\ge4`$ its $`p`$th root is concave along the diagonal and fails concavity on the positive orthant.
+
+[Proof](https://github.com/user-attachments/files/35477830/note.pdf) · [Review](../research/solution_reviews/2026-12-24-open-issues/195-review.md) · [Issue #195](https://github.com/MColbrook/AIM/issues/195)
+
+### Earlier status review
 
 **Known cases:** The scalar hypothesis is diagonal concavity, not real-rootedness. Quadratic cases and derivative-convolution announcements do not prove this general implication.
 

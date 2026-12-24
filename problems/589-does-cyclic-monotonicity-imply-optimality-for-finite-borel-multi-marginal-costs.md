@@ -1,8 +1,8 @@
 # 589. Does cyclic monotonicity imply optimality for finite Borel multi-marginal costs?
 
 **Area:** Optimal transport and convex analysis
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -35,6 +35,12 @@ Cyclic monotonicity checks every finite rearrangement of points in a plan's supp
 4. M. Petrache, [*Cyclically monotone non-optimal $`N`$-marginal transport plans and Smirnov-type decompositions for $`N`$-flows*](https://doi.org/10.1051/cocv/2020050), *ESAIM: Control, Optimisation and Calculus of Variations* **26** (2020), article 120, §2.2. Its counterexample uses an infinite-valued cost, and it leaves the finite-valued case open.
 
 ## Status review
+
+Albert Howard's counterexample uses a cost taking only the values $`0,1,2`$ and uniform marginals on $`[0,1]`$. The diagonal coupling has cyclically monotone topological support and cost one, while another coupling has cost zero.
+
+[Proof](https://github.com/user-attachments/files/36312907/AIM-589-Albert-Howard.pdf) · [Review](../research/solution_reviews/2026-12-24-open-issues/231-review.md) · [Issue #231](https://github.com/MColbrook/AIM/issues/231)
+
+### Earlier status review
 
 The 2025 survey explicitly asks whether continuity can be removed. Griessler's theorem and the later De Pascale–Kausamo theorem still require it. Petrache's counterexample uses $`+\infty`$ and so does not decide the finite-valued question. A 2026 multi-marginal duality preprint located in the current-status search still assumes bounded **continuous** cost and an additional splitting condition. Focused proof, counterexample and announcement searches through 2026-10-22 found no result settling this exact nonnegative Borel case; the search is bounded. No equivalent target was found in the local AIM or admitted FURTHER problems. The [source review](../FURTHER_problems/_tracking/multimarginal-borel-cyclic-original-2026-10-22.json) and [status audit](../FURTHER_problems/_tracking/multimarginal-borel-cyclic-status-2026-10-22.json) record the exact assumptions and limits.
 

@@ -2,7 +2,7 @@
 
 [Repository overview](README.md) · [Solved and claimed solutions](RESOLVED.md)
 
-**797 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
+**788 open targets**, grouped by subject with solved problems listed immediately below each open list. Open and Partial entries are counted once each; Solved and Lean verified entries count in the Solved column. Every linked page gives the precise statement, an application where one is identified or a note on its mathematical significance, references, known cases, and its own literature-review date. See the [status legend](README.md#problem-status) and the [resolution archive](RESOLVED.md).
 
 ## Browse by subject
 
@@ -11,22 +11,22 @@
 | [Spectral theory and spectral geometry](#spectral-theory-and-spectral-geometry) | [36](#spectral-open) | [19](#spectral-solved) |
 | [Operators, matrices and computation](#operators-matrices-and-computation) | [58](#operators-open) | [29](#operators-solved) |
 | [Inverse problems, control and dynamics](#inverse-problems-control-and-dynamics) | [18](#inverse-open) | [11](#inverse-solved) |
-| [PDEs, fluids and materials](#pdes-fluids-and-materials) | [48](#pdes-materials-open) | [13](#pdes-materials-solved) |
+| [PDEs, fluids and materials](#pdes-fluids-and-materials) | [46](#pdes-materials-open) | [15](#pdes-materials-solved) |
 | [Probability, statistics and learning](#probability-statistics-and-learning) | [56](#probability-statistics-open) | [17](#probability-statistics-solved) |
 | [Numerical analysis and scientific computing](#numerical-analysis-and-scientific-computing) | [9](#numerical-analysis-open) | [20](#numerical-analysis-solved) |
-| [Geometry and topology](#geometry-and-topology) | [165](#geometry-topology-open) | [26](#geometry-topology-solved) |
-| [Combinatorics, optimization and information theory](#combinatorics-optimization-and-information-theory) | [20](#optimization-information-open) | [6](#optimization-information-solved) |
+| [Geometry and topology](#geometry-and-topology) | [163](#geometry-topology-open) | [28](#geometry-topology-solved) |
+| [Combinatorics, optimization and information theory](#combinatorics-optimization-and-information-theory) | [18](#optimization-information-open) | [8](#optimization-information-solved) |
 | [Waves, quantum systems and spectral geometry](#waves-quantum-systems-and-spectral-geometry) | [20](#spectral2-open) | [12](#spectral2-solved) |
 | [Imaging, control, geometry and dynamics](#imaging-control-geometry-and-dynamics) | [21](#inverse2-open) | [9](#inverse2-solved) |
 | [Fluids, kinetic theory and continuum mechanics](#fluids-kinetic-theory-and-continuum-mechanics) | [30](#continuum2-open) | [18](#continuum2-solved) |
-| [Stochastic growth, populations and statistical mechanics](#stochastic-growth-populations-and-statistical-mechanics) | [20](#stochastic2-open) | [11](#stochastic2-solved) |
+| [Stochastic growth, populations and statistical mechanics](#stochastic-growth-populations-and-statistical-mechanics) | [19](#stochastic2-open) | [12](#stochastic2-solved) |
 | [Many-body physics, quantum information and wave analysis](#many-body-physics-quantum-information-and-wave-analysis) | [24](#spectral3-open) | [15](#spectral3-solved) |
-| [Nonlinear waves, fluids and kinetic equations](#nonlinear-waves-fluids-and-kinetic-equations) | [50](#waves-fluids-kinetics-open) | [9](#waves-fluids-kinetics-solved) |
+| [Nonlinear waves, fluids and kinetic equations](#nonlinear-waves-fluids-and-kinetic-equations) | [49](#waves-fluids-kinetics-open) | [9](#waves-fluids-kinetics-solved) |
 | [Diffusion, materials and variational problems](#diffusion-materials-and-variational-problems) | [49](#diffusion-materials-open) | [21](#diffusion-materials-solved) |
 | [Applied geometry, control and information](#applied-geometry-control-and-information) | [37](#inverse3-open) | [12](#inverse3-solved) |
 | [Stochastic dynamics, reaction networks and applied optimization](#stochastic-dynamics-reaction-networks-and-applied-optimization) | [34](#stochastic3-open) | [12](#stochastic3-solved) |
 | [Bayesian inverse problems and uncertainty quantification](#bayesian-inverse-problems-and-uncertainty-quantification) | [3](#bayesian-inverse-uncertainty-quantification-open) | [0](#bayesian-inverse-uncertainty-quantification-solved) |
-| [Complex analysis and potential theory](#complex-analysis-and-potential-theory) | [50](#complex-analysis-potential-theory-open) | [10](#complex-analysis-potential-theory-solved) |
+| [Complex analysis and potential theory](#complex-analysis-and-potential-theory) | [49](#complex-analysis-potential-theory-open) | [11](#complex-analysis-potential-theory-solved) |
 | [Continuous optimization and variational analysis](#continuous-optimization-and-variational-analysis) | [4](#continuous-optimization-open) | [0](#continuous-optimization-solved) |
 | [Electrochemistry and energy storage](#electrochemistry-and-energy-storage) | [5](#electrochemistry-energy-storage-open) | [0](#electrochemistry-energy-storage-solved) |
 | [Fluid–structure interaction](#fluid–structure-interaction) | [4](#fluid-structure-interaction-open) | [0](#fluid-structure-interaction-solved) |
@@ -267,7 +267,6 @@
 | 071 | [Global regularity of the three-dimensional Navier–Stokes equations](problems/071-navier-stokes-global-regularity.md) | 🔵 OPEN | Fluid dynamics |
 | 072 | [Global regularity for supercritical dissipative surface quasi-geostrophic flow](problems/072-supercritical-sqg.md) | 🔵 OPEN | Geophysical fluid dynamics |
 | 075 | [The no-slip inviscid limit in two dimensions](problems/075-no-slip-inviscid-limit.md) | 🔵 OPEN | Fluid dynamics and boundary layers |
-| 076 | [Bressan's logarithmic lower bound on the cost of mixing](problems/076-bressan-mixing-cost.md) | 🔵 OPEN | Transport and mixing |
 | 077 | [Global smoothness for the real scalar defocusing septic wave equation](problems/077-scalar-supercritical-wave.md) | 🔵 OPEN | Nonlinear waves |
 | 078 | [Soliton resolution for bounded nonradial energy-critical waves](problems/078-nonradial-soliton-resolution.md) | 🔵 OPEN | Nonlinear waves |
 | 079 | [Global regularity of two-dimensional ideal incompressible MHD](problems/079-ideal-mhd-two-dimensions.md) | 🔵 OPEN | Magnetohydrodynamics |
@@ -286,7 +285,6 @@
 | 634 | [Strong unique continuation under a small local form bound](problems/634-strong-unique-continuation-under-a-small-local-form-bound.md) | 🟡 PARTIAL | Partial differential equations and quantum mechanics |
 | 937 | [Perron resolutivity for the porous medium equation on general spacetime sets](problems/937-perron-resolutivity-for-the-porous-medium-equation-on-general-spacetime-sets.md) | 🟡 PARTIAL | PDEs, fluids and materials |
 | 938 | [Interior continuity for general multiphase Stefan equations](problems/938-interior-continuity-for-general-multiphase-stefan-equations.md) | 🟡 PARTIAL | Degenerate parabolic PDEs / phase transitions |
-| 939 | [Diagonal concavity for sums of elementary symmetric polynomials](problems/939-diagonal-concavity-for-sums-of-elementary-symmetric-polynomials.md) | 🟡 PARTIAL | Nonlinear analysis and curvature equations |
 | 940 | [The sharp planar torsion-gradient constant and its optimizing domains](problems/940-the-sharp-planar-torsion-gradient-constant-and-its-optimizing-domains.md) | 🟡 PARTIAL | Elliptic PDE and convex shape optimization |
 | 942 | [Classical existence near a critical nonisentropic vortex sheet](problems/942-classical-existence-near-a-critical-nonisentropic-vortex-sheet.md) | 🟡 PARTIAL | Compressible flow and free boundaries |
 | 943 | [Bounded-potential Schrödinger observability on higher-dimensional tori](problems/943-bounded-potential-schrodinger-observability-on-higher-dimensional-tori.md) | 🟡 PARTIAL | Schrödinger equations and control theory |
@@ -321,6 +319,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 073 | [Large-data global classical solutions of relativistic Vlasov–Maxwell](problems/073-vlasov-maxwell-global-classical.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Global-classical-solutions-of-the-three-dimensional-relativistic-Vlasov-Maxwell-system-September-23-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 074 | [Large-data global smoothness for the spatially inhomogeneous Boltzmann equation](problems/074-inhomogeneous-boltzmann-regularity.md) | ✅ SOLVED | Counterexample to uniqueness — one Maxwellian datum has infinitely many global strictly positive smooth pointwise solutions with bounded energy. | [Proof](research/solutions/074-hard-sphere-smooth-nonuniqueness/paper/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/255-review.md) |
+| 076 | [Bressan's logarithmic lower bound on the cost of mixing](problems/076-bressan-mixing-cost.md) | ✅ SOLVED | Smooth incompressible counterexample with sublogarithmic cost | [Proof](https://arxiv.org/html/2612.03858v1) | [Review](research/solution_reviews/2026-12-24-open-issues/221-review.md) |
 | 083 | [The bulk ground-state energy of the planar Lennard–Jones system](problems/083-lennard-jones-planar-crystallization.md) | ✅ SOLVED | Affirmative proof | [Proof](https://zenodo.org/api/records/23835694/files/lennard_jones.pdf/content) | [Review](research/solution-status-audit-2026-11-03/lane-a/083.json) |
 | 087 | [Gaussian-energy optimality of the triangular lattice among periodic configurations](problems/087-triangular-universal-optimality.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/An-atomic-certificate-for-triangular-lattice-universal-optimality-September-26-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 089 | [One-dimensionality of monotone Allen–Cahn fronts in dimension five](problems/089-de-giorgi-dimension-five.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/De-Giorgis-conjecture-in-dimension-eight-September-26-2026/article.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
@@ -331,6 +330,7 @@
 | 451 | [A mixed Sobolev estimate for reconstructing a scalar potential](problems/451-bourgain-brezis-mixed-sobolev-gradient-estimate.md) | ✅ SOLVED | Counterexample | [Proof](research/solutions/451-mixed-sobolev-counterexample/paper/main.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/451-review.md) |
 | 597 | [Entropy chain rule on nonsmooth nonconvex Lipschitz domains](problems/597-entropy-chain-rule-lipschitz.md) | ✅ SOLVED | Affirmative proof | [Proof](research/solutions/597-entropy-chain-rule-lipschitz/paper/manuscript.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/597-review.md) |
 | 665 | [Smooth-gradient approximation of finite-Fisher-information scores](research/resolved/665-fisher-score-gradient-closure.md) | ✅ SOLVED | Affirmative proof | [Proof](research/solutions/618-fisher-score/PROOF.md) | [Review](research/solution_reviews/2026-10-02/618-review.md) |
+| 939 | [Diagonal concavity for sums of elementary symmetric polynomials](problems/939-diagonal-concavity-for-sums-of-elementary-symmetric-polynomials.md) | ✅ SOLVED | Diagonal concavity does not imply full concavity for p at least four | [Proof](https://github.com/user-attachments/files/35477830/note.pdf) | [Review](research/solution_reviews/2026-12-24-open-issues/195-review.md) |
 | 941 | [Maximal clamped-plate compliance under a variable bounded load](problems/941-maximal-clamped-plate-compliance-under-a-variable-bounded-load.md) | ✅ SOLVED | The ball with unit constant load maximizes compliance over all bounded signed loads | [Proof](research/solutions/941-maximal-clamped-plate-compliance-under-a-variable-bounded-load/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/247-review.md) |
 
 ## Probability, statistics and learning
@@ -494,7 +494,6 @@
 | 537 | [Does zero simplicial volume force zero Euler characteristic?](problems/537-does-zero-simplicial-volume-force-zero-euler-characteristic.md) | 🟡 PARTIAL | Geometry and topology |
 | 538 | [Closed geodesics on complete manifolds of finite volume](problems/538-closed-geodesics-on-complete-manifolds-of-finite-volume.md) | 🔵 OPEN | Riemannian geometry / geodesic dynamics |
 | 539 | [Finite homotopy models for spherical Čech complexes](problems/539-spherical-cech-finite-homotopy-models.md) | 🔵 OPEN | Applied and computational topology |
-| 544 | [Bounded weakening for constrained invertibility](problems/544-constrained-invertibility-bounded-weakening.md) | 🔵 OPEN | Applied topology and structured linear algebra |
 | 545 | [Does finite blocking of geodesics force a closed manifold to be flat?](problems/545-does-finite-blocking-of-geodesics-force-a-closed-manifold-to-be-flat.md) | 🟡 PARTIAL | Geometry and topology |
 | 546 | [Uniqueness of the closed genus-one self-shrinker in three dimensions](problems/546-uniqueness-of-the-closed-genus-one-self-shrinker-in-three-dimensions.md) | 🔵 OPEN | Geometric analysis and mean curvature flow |
 | 547 | [Lawson surfaces as Willmore minimizers in every higher genus](problems/547-lawson-surfaces-as-willmore-minimizers-in-every-higher-genus.md) | 🔵 OPEN | Geometric analysis and bending-energy minimization |
@@ -584,7 +583,6 @@
 | 813 | [Minimum-volume convex bodies of prescribed minimum width](problems/813-minimum-volume-convex-bodies-of-prescribed-minimum-width.md) | 🟡 PARTIAL | Convex geometry and shape optimization |
 | 814 | [Smooth classification of four-manifolds with conformal curvature ratio below eight](problems/814-smooth-classification-of-four-manifolds-with-conformal-curvature-ratio-below-eight.md) | 🟡 PARTIAL | Geometry and topology |
 | 815 | [Constant nonzero Bismut holomorphic sectional curvature](problems/815-constant-nonzero-bismut-holomorphic-sectional-curvature.md) | 🟡 PARTIAL | Hermitian differential geometry |
-| 816 | [Do nearest-point strata of finitely many convex sites have finitely many components?](problems/816-do-nearest-point-strata-of-finitely-many-convex-sites-have-finitely-many-components.md) | 🟡 PARTIAL | Convex geometry and Voronoi topology |
 | 817 | [Rational coefficients in supernatural decompositions of sheaf cohomology](problems/817-rational-coefficients-in-supernatural-decompositions-of-sheaf-cohomology.md) | 🟡 PARTIAL | Algebraic geometry / cohomology of coherent sheaves |
 | 818 | [Hyperbolicity of general vortex thermostats](problems/818-hyperbolicity-of-general-vortex-thermostats.md) | 🟡 PARTIAL | Geometric dynamics / nonequilibrium statistical mechanics |
 | 819 | [One homothety factor for optimal convex-body covers in every dimension](problems/819-one-homothety-factor-for-optimal-convex-body-covers-in-every-dimension.md) | 🟡 PARTIAL | Geometry and topology / convex geometry |
@@ -659,6 +657,7 @@
 | 529 | [Limiting Betti-number distributions in preferential-attachment networks](problems/529-preferential-attachment-betti-limit.md) | ✅ SOLVED | The normalized high-dimensional Betti numbers converge to an explicitly described nondegenerate law with all positive moments, excluding the proposed power-law tail. | [Proof](research/solutions/529-preferential-attachment-betti-limit/paper/main.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/529-review.md) |
 | 534 | [Triangle inequality for the pullback distance of verbose persistence barcodes](problems/534-verbose-persistence-pullback-triangle.md) | ✅ SOLVED | Counterexample | [Proof](research/solutions/siavash-sadeghi-544/aim544_counterexample.pdf) | [Review](research/solution_reviews/2026-10-02-active-prs/534-review.md) |
 | 543 | [Simplices maximize the isotropic constant](problems/543-simplex-maximal-isotropic-constant.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/A-sharp-entropy-bound-and-the-simplex-inequality-for-isotropic-constants-October-5-2026/isotropic-simplex.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
+| 544 | [Bounded weakening for constrained invertibility](problems/544-constrained-invertibility-bounded-weakening.md) | ✅ SOLVED | No uniform odd weakening radius over any field | [Proof](https://doi.org/10.5281/zenodo.24545866) | [Review](research/solution_reviews/2026-12-24-open-issues/194-review.md) |
 | 559 | [Deciding nonnegativity of unnormalized univariate trace polynomials](problems/559-univariate-trace-decidability.md) | ✅ SOLVED | Algorithmic undecidability proved | [Proof](research/solutions/559-univariate-trace-decidability/paper/trace_decidability.pdf) | [Review](research/solution_reviews/2026-10-13-yui-prs/559-review.md) |
 | 565 | [Asymmetry at the Macbeath point of a convex body](problems/565-macbeath-center-asymmetry.md) | ✅ SOLVED | A square pyramid is a counterexample to the proposed Macbeath-center asymmetry inclusion. | [Proof](research/solutions/565-macbeath-center-asymmetry/paper/macbeath_counterexample.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/565-review.md) |
 | 573 | [Unimodal connectivity by 2–3 and 3–2 Pachner moves](problems/573-unimodal-pachner-connectivity.md) | ✅ SOLVED | A common descendant exists using only positive Pachner moves | [Proof](research/solutions/573-unimodal-pachner-connectivity/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/196-review.md) |
@@ -673,6 +672,7 @@
 | 640 | [Coboundary expansion of random balanced Cayley complexes](problems/640-random-balanced-cayley-expansion.md) | ✅ SOLVED | Elementary abelian2-groups deterministically refute the proposed uniform random coboundary-expansion assertion. | [Proof](research/solutions/640-random-balanced-cayley-obstruction/paper/main.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/640-review.md) |
 | 643 | [Zero in the upper-Laplacian spectrum of low-degree simplicial complexes](problems/643-low-degree-simplicial-zero-spectrum.md) | ✅ SOLVED | Counterexample on a countable pure three-complex: maximum triangle degree three, coercive normalized upper Laplacian on the full weighted space, and trivial kernel. | [Proof](research/solutions/643-low-degree-simplicial-zero-spectrum/paper/degree_three_counterexample.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/643-review.md) |
 | 647 | [Connectivity when the last isolated point disappears in a polytope](problems/647-polytopal-connectivity-last-isolated-point.md) | ✅ SOLVED | For every fixed full-dimensional convex polytope in every fixed dimension at least three, connectivity occurs exactly when the last isolated vertex disappears with high probability. | [Proof](research/solutions/647-polytopal-connectivity-last-isolated-point/paper/connectivity-polytope.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/647-review.md) |
+| 816 | [Do nearest-point strata of finitely many convex sites have finitely many components?](problems/816-do-nearest-point-strata-of-finitely-many-convex-sites-have-finitely-many-components.md) | ✅ SOLVED | Four compact convex sites with infinitely many fourfold nearest-point components | [Proof](research/solution_reviews/2026-12-24-open-issues/228-review.md) | [Review](research/solution_reviews/2026-12-24-open-issues/228-review.md) |
 
 ## Combinatorics, optimization and information theory
 
@@ -689,7 +689,6 @@
 | 497 | [The three-quarter conjecture for binary fix-free codes](problems/497-fix-free-three-quarter.md) | 🟡 PARTIAL | Information theory and lossless compression |
 | 551 | [Does the Mumford–Shah calibration dual always attain the segmentation energy?](problems/551-does-the-mumfordshah-calibration-dual-always-attain-the-segmentation-energy.md) | 🔵 OPEN | Continuous optimization |
 | 557 | [Unbounded chromatic number of associahedron graphs](problems/557-associahedron-chromatic.md) | 🔵 OPEN | Discrete and computational geometry |
-| 589 | [Does cyclic monotonicity imply optimality for finite Borel multi-marginal costs?](problems/589-does-cyclic-monotonicity-imply-optimality-for-finite-borel-multi-marginal-costs.md) | 🔵 OPEN | Optimal transport and convex analysis |
 | 590 | [Can bound entanglement produce a device-independent secret key?](problems/590-revised-peres.md) | 🟡 PARTIAL | Quantum information and cryptography |
 | 601 | [Polynomial-query convex optimization with almost linear memory](problems/601-polynomial-query-convex-optimization-with-almost-linear-memory.md) | 🟡 PARTIAL | Continuous optimization and first-order oracle complexity |
 | 602 | [BFGS convergence for a quadratic plus an absolute value](problems/602-bfgs-convergence-for-a-quadratic-plus-an-absolute-value.md) | 🔵 OPEN | Continuous optimization |
@@ -698,7 +697,6 @@
 | 606 | [A zero in the nontrivial spectrum of a power permutation](problems/606-helleseth-vanishing.md) | 🟡 PARTIAL | Information theory, sequence design and finite fields |
 | 612 | [Decomposing complete graphs into squares of Hamilton cycles](problems/612-hamilton-square-decomposition.md) | 🔵 OPEN | Graph theory and combinatorial designs |
 | 616 | [Weak convergence under subcritical vanishing damping](problems/616-weak-convergence-under-subcritical-vanishing-damping.md) | 🔵 OPEN | Continuous optimization |
-| 620 | [A multimarginal Minty converse](problems/620-a-multimarginal-minty-converse.md) | 🔵 OPEN | Continuous optimization and monotone operator theory |
 | 622 | [What is the one-dimensional convex-bandit minimax cumulative regret?](problems/622-what-is-the-one-dimensional-convex-bandit-minimax-cumulative-regret.md) | 🟡 PARTIAL | Optimization and information |
 | 623 | [Costas arrays at every order](problems/623-costas-all-orders.md) | 🟡 PARTIAL | Combinatorial signal design |
 | 627 | [Generic one-to-one boundary parametrization of the SDP-exact distance region](problems/627-generic-one-to-one-boundary-parametrization-of-the-sdp-exact-distance-region.md) | 🔵 OPEN | Algebraic geometry of continuous optimization |
@@ -713,6 +711,8 @@
 | 540 | [Sharp barrier-parameter growth for hyperbolic balls](problems/540-hyperbolic-ball-barrier-parameter.md) | ✅ SOLVED | The infimum of full-tensor barrier parameters has quadratic growth in the hyperbolic radius, without any symmetry assumption. | [Proof](research/solutions/540-hyperbolic-ball-barrier-parameter/paper/hyperbolic_ball_barriers.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/540-review.md) |
 | 567 | [Perfect Lee codes beyond dimension two](problems/567-golomb-welch.md) | ✅ SOLVED | Affirmative proof | [Proof](https://arxiv.org/pdf/2610.34291v1) | [Review](research/solution-status-audit-2026-11-03/lane-b/567.json) |
 | 585 | [Sidorenko's lower bound for bipartite homomorphism counts](problems/585-sidorenko.md) | ✅ SOLVED | Counterexample | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/A-counterexample-to-Sidorenkos-conjecture-September-23-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
+| 589 | [Does cyclic monotonicity imply optimality for finite Borel multi-marginal costs?](problems/589-does-cyclic-monotonicity-imply-optimality-for-finite-borel-multi-marginal-costs.md) | ✅ SOLVED | Nonoptimal cyclically monotone support for a bounded lower semicontinuous cost | [Proof](https://github.com/user-attachments/files/36312907/AIM-589-Albert-Howard.pdf) | [Review](research/solution_reviews/2026-12-24-open-issues/231-review.md) |
+| 620 | [A multimarginal Minty converse](problems/620-a-multimarginal-minty-converse.md) | ✅ SOLVED | Maximal c-monotonicity can omit the origin from the sum range | [Proof](https://github.com/user-attachments/files/36293658/AIM-620-Albert-Howard.pdf) | [Review](research/solution_reviews/2026-12-24-open-issues/229-review.md) |
 | 621 | [Does the standard Nelder–Mead method always converge on x²+y²?](problems/621-does-the-standard-neldermead-method-always-converge-on-x2-y2.md) | ✅ SOLVED | Affirmative convergence proof | [Proof](https://zenodo.org/records/23680640) | [Review](research/solution_reviews/2026-12-23-active-prs/249-review.md) |
 | 632 | [Classifying Costas polynomials over extension fields](problems/632-costas-polynomial.md) | ✅ SOLVED | Every Costas polynomial over an extension field has the stated linearized monomial form | [Proof](research/solutions/aim-632-costas-classification/paper/costas-classification.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/191-review.md) |
 
@@ -896,7 +896,6 @@
 | 187 | [A phase transition for continuum hard disks](problems/187-hard-disk-phase-transition.md) | 🔵 OPEN | Equilibrium fluids and phase transitions |
 | 188 | [A roughening transition in the three-dimensional Ising model](problems/188-ising-three-dimensional-roughening.md) | 🔵 OPEN | Interfaces and equilibrium statistical mechanics |
 | 189 | [Uniqueness of the planar spin-glass ground-state pair](problems/189-planar-spin-glass-ground-states.md) | 🔵 OPEN | Disordered magnetic materials |
-| 190 | [Pathwise uniqueness at the three-quarter Hölder threshold](problems/190-stochastic-heat-critical-uniqueness.md) | 🔵 OPEN | Stochastic reaction–diffusion equations |
 | 192 | [Polynomial mixing of planar Ising dynamics with plus boundary](problems/192-ising-plus-boundary-polynomial-mixing.md) | 🔵 OPEN | Statistical mechanics and stochastic relaxation |
 | 193 | [When is a random tree built by attaching prescribed branches compact?](problems/193-when-is-a-random-tree-built-by-attaching-prescribed-branches-compact.md) | 🟡 PARTIAL | Probability on real trees and random geometry |
 | 296 | [Positive-temperature order in the three-dimensional Edwards–Anderson spin glass](problems/296-ea-three-dimensional-order.md) | 🔵 OPEN | Stochastic growth, populations and statistical mechanics |
@@ -916,6 +915,7 @@
 | 178 | [Does directional transience imply ballistic transport in an iid medium?](problems/178-rwre-transience-ballisticity.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Directional-transience-implies-ballisticity-September-23-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 179 | [The directional zero–one law in three-dimensional random media](problems/179-rwre-directional-zero-one.md) | ✅ SOLVED | Affirmative proof | [Proof](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/A-directional-zero-one-law-under-strict-ellipticity-September-23-2026/paper.pdf) | [Review](research/solution_reviews/2026-10-13-openai-crosscheck/README.md) |
 | 180 | [The density conjecture for activated random walk on the square lattice](problems/180-activated-random-walk-density.md) | ✅ SOLVED | The stationary expected density in expanding squares equals the infinite-lattice fixation threshold | [Proof](research/solutions/180-activated-random-walk-density/manuscript.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/202-review.md) |
+| 190 | [Pathwise uniqueness at the three-quarter Hölder threshold](problems/190-stochastic-heat-critical-uniqueness.md) | ✅ SOLVED | Pathwise uniqueness at the three-quarter Hölder threshold | [Proof](https://arxiv.org/html/2611.26544v2) | [Review](research/solution_reviews/2026-12-24-open-issues/193-review.md) |
 | 191 | [Strong disorder versus a shifted pinning threshold](problems/191-pinning-strong-disorder-critical-shift.md) | ✅ SOLVED | For the specified Gaussian pinning model, strong disorder implies a strictly positive quenched–annealed critical-point shift. | [Proof](research/solutions/191-pinning-strong-disorder-critical-shift/paper/manuscript.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/191-review.md) |
 | 314 | [Weak survival of the contact process on nonamenable Cayley graphs](problems/314-contact-process-nonamenable-weak-survival.md) | ✅ SOLVED | The global and local thresholds are strictly separated on each stated Cayley graph | [Proof](research/solutions/314-kaiwen-jin-contact-process-weak-survival/paper/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/212-review.md) |
 | 348 | [Non-explosion of Brownian Fleming–Viot systems in arbitrary domains](problems/348-brownian-fleming-viot-nonexplosion.md) | ✅ SOLVED | Counterexample | [Proof](https://arxiv.org/pdf/2610.18802v1) | [Review](research/solution-status-audit-2026-11-03/lane-b/348.json) |
@@ -929,7 +929,7 @@
 
 | ID | Problem | Status | Area |
 | --- | --- | --- | --- |
-| 197 | [The logarithmic correction to dilute Bose-gas energy](problems/197-wu-bose-energy.md) | 🔵 OPEN | Quantum equations of state |
+| 197 | [The logarithmic correction to dilute Bose-gas energy](problems/197-wu-bose-energy.md) | 🟡 PARTIAL | Quantum equations of state |
 | 198 | [The optimal Lieb–Oxford constant](problems/198-optimal-lieb-oxford.md) | 🔵 OPEN | Electronic density-functional theory |
 | 200 | [The quantum PCP conjecture for local Hamiltonians](problems/200-quantum-pcp.md) | 🔵 OPEN | Quantum complexity; many-body energy approximation |
 | 201 | [Uniqueness of a boson star at every subcritical mass](problems/201-lieb-yau-boson-star-uniqueness.md) | 🟡 PARTIAL | Relativistic quantum matter; self-gravitating waves |
@@ -985,7 +985,6 @@
 | ID | Problem | Status | Area |
 | --- | --- | --- | --- |
 | 218 | [Fast dynamo action of the unit ABC flow](problems/218-abc-fast-dynamo.md) | 🔵 OPEN | Magnetohydrodynamics |
-| 226 | [One cubic NLS trajectory with unbounded Sobolev norm](problems/226-cubic-nls-unbounded-orbit.md) | 🔵 OPEN | Nonlinear wave turbulence |
 | 229 | [Finite-time growth of total variation in physical gas dynamics](problems/229-p-system-finite-time-bv.md) | 🔵 OPEN | Nonlinear hyperbolic conservation laws |
 | 230 | [Global finite-energy compressible flow at the diatomic exponent](problems/230-compressible-ns-physical-exponent.md) | 🔵 OPEN | Viscous compressible gas dynamics |
 | 231 | [Nonlinear orbital stability of small solitary gravity waves](problems/231-solitary-gravity-wave-nonlinear-stability.md) | 🔵 OPEN | Free-surface fluid dynamics |
@@ -1051,6 +1050,12 @@
 | 441 | [Global smooth propagation for a laser envelope coupled to ionization](problems/441-ionization-laser-envelope-global-regularity.md) | ✅ SOLVED | Counterexample to universal global regularity: finite-time gradient blowup for the actual coupled three-dimensional ionization system from smooth compactly supported optical data and zero nonnegative density, with one admissible positive photoionization coefficient. | [Proof](research/solutions/441-ionization-blowup/paper/ionization_blowup.pdf) | [Review](research/solution_reviews/2026-10-15-active-prs/441-review.md) |
 | 1048 | [Can neighboring water-wave Bloch bands overlap?](problems/1048-can-neighboring-water-wave-bloch-bands-overlap.md) | ✅ SOLVED | Nonoverlap for every positive-depth periodic C¹ graph bottom, every ordered band index and all Bloch phases. | [Proof](research/solutions/siavash-sadeghi-1048/research_nonoverlap_proof.pdf) | [Review](research/solution_reviews/2026-11-07-pr186/1048-review.md) |
 
+### Solution claimed
+
+| ID | Problem | Status | Outcome | Proof | Review |
+| --- | --- | --- | --- | --- | --- |
+| 226 | [One cubic NLS trajectory with unbounded Sobolev norm](problems/226-cubic-nls-unbounded-orbit.md) | 🟠 SOLUTION CLAIMED | Claimed single smooth trajectory with divergent higher Sobolev norms | [Proof](https://hexagonmath.org/2612.00529v2) | [Review](research/solution_reviews/2026-12-24-open-issues/227-review.md) |
+
 ## Diffusion, materials and variational problems
 
 <a name="diffusion-materials-open"></a>
@@ -1085,7 +1090,7 @@
 | 377 | [Global weak flow of three-dimensional nematic directors without a hemisphere restriction](problems/377-liquid-crystal-three-dimensional-weak.md) | 🔵 OPEN | Liquid crystals; coupled fluid and harmonic-map flow |
 | 381 | [Attainment of the three-dimensional neo-Hookean energy in the regular admissible class](problems/381-neo-hookean-critical-attainment.md) | 🔵 OPEN | Nonlinear elasticity; critical-growth energy minimization |
 | 384 | [Are nonequilibrium energy correlations governed by the inverse fractional heat operator?](problems/384-are-nonequilibrium-energy-correlations-governed-by-the-inverse-fractional-heat-operator.md) | 🔵 OPEN | Anomalous heat transport and stochastic lattice dynamics |
-| 452 | [Bounded-Hessian Liouville rigidity in dimensions three and four](problems/452-fully-nonlinear-bounded-hessian-liouville.md) | 🔵 OPEN | Fully nonlinear elliptic PDEs; blow-up analysis |
+| 452 | [Bounded-Hessian Liouville rigidity in dimensions three and four](problems/452-fully-nonlinear-bounded-hessian-liouville.md) | 🟡 PARTIAL | Fully nonlinear elliptic PDEs; blow-up analysis |
 | 459 | [Higher regularity for concave stable nonlocal equations](problems/459-concave-nonlocal-higher-regularity.md) | 🔵 OPEN | Nonlinear diffusion PDEs; stochastic control |
 | 464 | [Hölder regularity under directional nonlocal ellipticity alone](problems/464-rough-jump-kernel-holder-regularity.md) | 🔵 OPEN | Nonlocal PDEs; heterogeneous jump diffusion |
 | 466 | [Multidimensional weak uniqueness for porous-medium flow with fractional pressure](problems/466-fractional-pressure-pme-multidimensional-uniqueness.md) | 🔵 OPEN | Nonlocal PDEs; porous-medium transport |
@@ -1293,7 +1298,6 @@ No solved problems are currently recorded in this subject.
 | 670 | [Sharp local integrability of complex m-subharmonic functions](problems/670-sharp-local-integrability-of-complex-m-subharmonic-functions.md) | 🟡 PARTIAL | Complex analysis and potential theory |
 | 671 | [Are all isometries of the Mabuchi completion induced by smooth Kähler-potential isometries?](problems/671-are-all-isometries-of-the-mabuchi-completion-induced-by-smooth-kahler-potential-isometries.md) | 🔵 OPEN | Complex geometry and pluripotential theory |
 | 672 | [Algebraicity of the three-dimensional two-source quadrature domain](problems/672-algebraicity-of-the-three-dimensional-two-source-quadrature-domain.md) | 🔵 OPEN | Potential theory and free boundary problems |
-| 674 | [One shared value with multiplicity among four meromorphic shared values](problems/674-one-shared-value-with-multiplicity-among-four-meromorphic-shared-values.md) | 🟡 PARTIAL | Complex analysis and value distribution |
 | 675 | [Gradient propagation of smallness below codimension one](problems/675-gradient-propagation-of-smallness-below-codimension-one.md) | 🟡 PARTIAL | Elliptic PDE and quantitative unique continuation |
 | 676 | [Attenuating the singularities of positive closed currents by finite modifications](problems/676-attenuating-the-singularities-of-positive-closed-currents-by-finite-modifications.md) | 🟡 PARTIAL | Complex analysis and Kähler geometry |
 | 677 | [The sharp Landau image-disk constant](problems/677-the-sharp-landau-image-disk-constant.md) | 🔵 OPEN | Complex analysis and conformal geometry |
@@ -1349,6 +1353,7 @@ No solved problems are currently recorded in this subject.
 | --- | --- | --- | --- | --- | --- |
 | 669 | [Does metric completion preserve minimal Sobolev gradients?](problems/669-does-metric-completion-preserve-minimal-sobolev-gradients.md) | ✅ SOLVED | Counterexample: minimal Sobolev gradients need not be preserved by completion. | [Proof](research/solutions/669-does-metric-completion-preserve-minimal-sobolev-gradients/main.pdf) | [Review](research/solution_reviews/2026-11-07-complex-analysis/669-review.md) |
 | 673 | [Cluster values on the complex $`\ell_p`$ ball](problems/673-cluster-values-on-the-complex-ell-p-ball.md) | ✅ SOLVED | Cluster-value equality at every interior point of the complex ell-p ball, for all 1<p<infinity. | [Proof](research/solutions/673-cluster-values-on-the-complex-ell-p-ball/main.pdf) | [Review](research/solution_reviews/2026-11-07-complex-analysis/673-review.md) |
+| 674 | [One shared value with multiplicity among four meromorphic shared values](problems/674-one-shared-value-with-multiplicity-among-four-meromorphic-shared-values.md) | 🏆 LEAN VERIFIED | Three IM values and one CM value force four CM values | [Proof](https://github.com/QuanyuTang/three-im-one-cm-formalization/blob/2874a773c15da244347c6a6ccdc1a30e9bdd2a26/Solution.lean) | [Review](research/solution_reviews/2026-12-24-open-issues/205-review.md) · [Lean evidence](research/solution_reviews/2026-12-24-open-issues/205-review.md) |
 | 679 | [The square-root factorial multiplier sequence](problems/679-the-square-root-factorial-multiplier-sequence.md) | ✅ SOLVED | The square-root factorial sequence is a multiplier sequence; nonzero generating-function zeros are simple and negative. | [Proof](research/solutions/679-the-square-root-factorial-multiplier-sequence/main.pdf) | [Review](research/solution_reviews/2026-11-07-complex-analysis/679-review.md) |
 | 689 | [A sharp affine-modulus bound for harmonic homeomorphisms](problems/689-a-sharp-affine-modulus-bound-for-harmonic-homeomorphisms.md) | ✅ SOLVED | Counterexample to the sharp bound after the complete real-affine optimization. | [Proof](research/solutions/689-a-sharp-affine-modulus-bound-for-harmonic-homeomorphisms/main.pdf) | [Review](research/solution_reviews/2026-11-07-complex-analysis/689-review.md) |
 | 690 | [A Smirnov function without a Hilbert-domain holomorphic extension](problems/690-a-smirnov-function-without-a-hilbert-domain-holomorphic-extension.md) | ✅ SOLVED | Every stated Smirnov function extends holomorphically to the Hilbert polydisc; no proposed nonextendible example exists. | [Proof](research/solutions/690-a-smirnov-function-without-a-hilbert-domain-holomorphic/main.pdf) | [Review](research/solution_reviews/2026-11-07-complex-analysis/690-review.md) |
@@ -1518,19 +1523,19 @@ Adding a batch does not revalidate earlier entries. Counts below include only cu
 
 | Publication batch | Open targets | Entry review dates |
 | --- | ---: | --- |
-| Original collection | 55 | 2026-09-08–2026-12-23 |
-| Second collection | 67 | 2026-09-08–2026-12-23 |
-| Third collection | 75 | 2026-09-13–2026-11-03 |
+| Original collection | 54 | 2026-09-08–2026-12-23 |
+| Second collection | 66 | 2026-09-08–2026-12-23 |
+| Third collection | 74 | 2026-09-13–2026-12-24 |
 | September 2026 expansion — batch 1 | 8 | 2026-09-17 |
 | September 2026 expansion — batch 2 | 9 | 2026-09-17–2026-10-30 |
 | September 2026 expansion — batch 3 | 9 | 2026-09-17 |
 | September 2026 expansion — batch 4 | 6 | 2026-09-18–2026-10-30 |
 | September 2026 expansion — batch 5 | 8 | 2026-09-18–2026-10-13 |
 | September 2026 expansion — batch 6 | 6 | 2026-09-19–2026-10-13 |
-| September 22 expansion — PDE emphasis | 77 | 2026-09-22–2026-12-23 |
+| September 22 expansion — PDE emphasis | 77 | 2026-09-22–2026-12-24 |
 | September 2026 expansion — remaining accepted drafts | 6 | 2026-09-23–2026-10-13 |
-| Systematic expansion across numerical PDEs, statistics, uncertainty and topology | 99 | 2026-09-23–2026-11-04 |
-| Retained further problems, integrated 30 October 2026 | 372 | 2026-10-30–2026-12-23 |
+| Systematic expansion across numerical PDEs, statistics, uncertainty and topology | 96 | 2026-09-23–2026-11-04 |
+| Retained further problems, integrated 30 October 2026 | 369 | 2026-10-30–2026-12-23 |
 
 ## Maintaining the collection
 
