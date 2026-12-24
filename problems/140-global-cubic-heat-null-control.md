@@ -4,7 +4,7 @@
 
 **Status:** 🟡 PARTIAL
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-23
 
 ## Problem statement
 
@@ -33,6 +33,10 @@ This is a minimal model of localized intervention in a self-amplifying thermal o
 **Known cases:** Local null controllability is established for sufficiently small initial data.
 
 **Remaining target:** Null controllability in every prescribed positive time for arbitrary bounded initial data, while preventing blow-up.
+
+The [independent AI audit](../research/solution_reviews/2026-12-23-active-prs/262-review.md) of [PR #262](https://github.com/MColbrook/AIM/pull/262) checked the reduction from arbitrary initial data to the local addition proposition. The uniform corrections in that proposition remain unverified. [Submitted manuscript](https://github.com/yuiyuiui/AIM/blob/ec166ae791d22ebe5defefc970c293f324e09ac0/research/solutions/140-global-cubic-heat-null-control/main.pdf)
+
+### Earlier literature check (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

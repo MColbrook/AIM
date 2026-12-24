@@ -1,4 +1,4 @@
-# Open AIM pull requests and publication comparisons
+# AIM pull request audits and publication comparisons
 
 Snapshot taken on 2026-12-23 against AIM main at **b2ec0fac559f532fc0ed04fce81deea0ce07c68b**. All 65 open PR heads were fetched and checked against GitHub. OpenAI Codex (AI) performed the mathematical audits. Each outcome lists pull requests by descending PR number.
 
@@ -9,6 +9,8 @@ Snapshot taken on 2026-12-23 against AIM main at **b2ec0fac559f532fc0ed04fce81de
 - The December harmonic-measure paper gives a dimension gap for upper Hausdorff dimensions in dimensions at least three. AIM 714 instead compares planar multifractal dimension-sublevel spectra across two classes of domains. The critical wave-map paper concerns the two-dimensional wave-map equation. AIM 1056 asks about higher Sobolev norms for half-wave maps on the circle.
 
 ## Pull-request snapshot
+
+The 46 solutions and 15 accepted partial results cover 50 distinct problems. Three additional submissions have outstanding proof checks. Their problem pages record the established cases and the remaining targets. PR #210 was skipped.
 
 ### Solved
 
@@ -61,7 +63,7 @@ Snapshot taken on 2026-12-23 against AIM main at **b2ec0fac559f532fc0ed04fce81de
 | [#190](https://github.com/MColbrook/AIM/pull/190) | [354](../../../problems/354-voltage-conductance-periodic.md) | [`ac2ededd2992`](https://github.com/MColbrook/AIM/pull/190/commits/ac2ededd299278b14b8ada947e6dfdcd77d6f2ca) | 16 | [Solved](190-review.md) |
 | [#188](https://github.com/MColbrook/AIM/pull/188) | [465](../../../problems/465-nonlocal-obstacle-minimal-smoothness.md) | [`e935d80d11de`](https://github.com/MColbrook/AIM/pull/188/commits/e935d80d11de6bb1be37c56a874e65b757cdad1c) | 5 | [Solved](188-review.md) |
 
-### Partially resolved
+### Accepted partial results
 
 | PR | AIM | Submitted revision | Changed files | Review state |
 | --- | --- | --- | ---: | --- |
@@ -80,14 +82,14 @@ Snapshot taken on 2026-12-23 against AIM main at **b2ec0fac559f532fc0ed04fce81de
 | [#225](https://github.com/MColbrook/AIM/pull/225) | [1016](../../../problems/1016-the-sharp-inradius-bound-for-superhomogeneous-dirichlet-frequencies.md) | [`20520affbb1f`](https://github.com/MColbrook/AIM/pull/225/commits/20520affbb1fb1bb65f197d3779710d9696c4705) | 1 | [Partially resolved](225-review.md) |
 | [#224](https://github.com/MColbrook/AIM/pull/224) | [1016](../../../problems/1016-the-sharp-inradius-bound-for-superhomogeneous-dirichlet-frequencies.md) | [`1e56d989ce36`](https://github.com/MColbrook/AIM/pull/224/commits/1e56d989ce36ff83f9ffbd9e7d4f634227c16709) | 1 | [Partially resolved](224-review.md) |
 | [#223](https://github.com/MColbrook/AIM/pull/223) | [1019](../../../problems/1019-the-sharp-logarithmic-sobolev-constant-of-a-flat-torus.md) | [`4330dc76329d`](https://github.com/MColbrook/AIM/pull/223/commits/4330dc76329d1d586ba7c8f3b7f9fbe0d6f64105) | 2 | [Partially resolved](223-review.md) |
-| [#214](https://github.com/MColbrook/AIM/pull/214) | [449](../../../problems/449-gaussian-gabor-hexagonal-optimality.md) | [`6fe1ad24028b`](https://github.com/MColbrook/AIM/pull/214/commits/6fe1ad24028b12c60caa389d865bd648cb645f94) | 36 | [Partially resolved](214-review.md) |
 
-### Audit incomplete
+### Awaiting completion of the audit
 
 | PR | AIM | Submitted revision | Changed files | Review state |
 | --- | --- | --- | ---: | --- |
 | [#263](https://github.com/MColbrook/AIM/pull/263) | [019](../../../problems/019-polygonal-ppw.md) | [`fa39be406ece`](https://github.com/MColbrook/AIM/pull/263/commits/fa39be406ece74d47cf38c72da3c4b5d8ac93c19) | 286 | [Quadrilateral case checked. Full audit incomplete](263-review.md) |
 | [#262](https://github.com/MColbrook/AIM/pull/262) | [140](../../../problems/140-global-cubic-heat-null-control.md) | [`ec166ae791d2`](https://github.com/MColbrook/AIM/pull/262/commits/ec166ae791d22ebe5defefc970c293f324e09ac0) | 2 | [Reduction checked. Global construction unconfirmed](262-review.md) |
+| [#214](https://github.com/MColbrook/AIM/pull/214) | [449](../../../problems/449-gaussian-gabor-hexagonal-optimality.md) | [`6fe1ad24028b`](https://github.com/MColbrook/AIM/pull/214/commits/6fe1ad24028b12c60caa389d865bd648cb645f94) | 36 | [Two density ranges checked. Intermediate range pending](214-review.md) |
 
 ### Skipped
 

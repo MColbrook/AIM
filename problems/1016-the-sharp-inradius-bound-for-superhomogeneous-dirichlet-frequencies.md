@@ -49,9 +49,14 @@ The constant gives the best domain-independent control of a nonlinear Dirichlet 
 
 ## Status review
 
-**Additional reviewed progress (2026-12-23)** — [Supercritical endpoint asymptotic](../research/solution_reviews/2026-12-23-active-prs/224-review.md) · [Conformal-radius expansion in the plane](../research/solution_reviews/2026-12-23-active-prs/225-review.md) · [Universal sharp large-p prefactor](../research/solution_reviews/2026-12-23-active-prs/235-review.md) · [Fixed-polytope contact weights and peak displacement](../research/solution_reviews/2026-12-23-active-prs/237-review.md) · [Joint polygon-size and large-p bounds](../research/solution_reviews/2026-12-23-active-prs/238-review.md).
-
-**Reviewed progress (2026-12-23)** — Planar triangle reduction, strip limit and finite shape cover. [Proof](../research/solutions/1016-inradius-critical-asymptotics/fixed-exponents-triangle-strip/proof.md) · [Independent AI audit](../research/solution_reviews/2026-12-23-active-prs/265-review.md).
+| Reviewed result (2026-12-23) | Submission | Independent AI audit |
+| --- | --- | --- |
+| Supercritical endpoint asymptotic | [Proof](../research/solutions/1016-inradius-critical-asymptotics/supercritical-endpoint/README.md) | [#224](../research/solution_reviews/2026-12-23-active-prs/224-review.md) |
+| Conformal-radius expansion in the plane | [Proof](../research/solutions/1016-inradius-critical-asymptotics/planar-conformal-radius/README.md) | [#225](../research/solution_reviews/2026-12-23-active-prs/225-review.md) |
+| Universal sharp large-p prefactor | [Proof](../research/solutions/1016-inradius-critical-asymptotics/large-p-sharp/proof.md) | [#235](../research/solution_reviews/2026-12-23-active-prs/235-review.md) |
+| Fixed-polytope contact weights and peak displacement | [Proof](../research/solutions/1016-inradius-critical-asymptotics/fixed-polytope-wall-weights/proof.md) | [#237](../research/solution_reviews/2026-12-23-active-prs/237-review.md) |
+| Joint polygon-size and large-p bounds | [Proof](../research/solutions/1016-inradius-critical-asymptotics/regular-polygon-joint-scale/proof.md) | [#238](../research/solution_reviews/2026-12-23-active-prs/238-review.md) |
+| Planar triangle reduction, strip limit and finite shape cover | [Proof](../research/solutions/1016-inradius-critical-asymptotics/fixed-exponents-triangle-strip/proof.md) | [#265](../research/solution_reviews/2026-12-23-active-prs/265-review.md) |
 
 **Known cases:** For $`p=N`$, the critical large-$`q`$ asymptotic is $`q^{N-1}C_{\mathrm{opt}}(N,N,q)\to |S^{N-1}|(eN^2/(N-1))^{N-1}`$. A separate explicit lower bound is proved for $`q=\infty,\ p\ge N+1`$; it is not asserted sharp.
 

@@ -29,11 +29,17 @@ The constant $`\alpha`$ gives the sharp logarithmic Sobolev inequality and the c
 
 ## Status review
 
-**Additional reviewed progress (2026-12-23)** — [Sharper explicit triangular-torus bound](../research/solution_reviews/2026-12-23-active-prs/223-review.md) · [Unique planar minimizing shape](../research/solution_reviews/2026-12-23-active-prs/226-review.md) · [Dimension-dependent comparison](../research/solution_reviews/2026-12-23-active-prs/230-review.md) · [Half-gap transition curve](../research/solution_reviews/2026-12-23-active-prs/232-review.md) · [Reduction to perfect frequency forms](../research/solution_reviews/2026-12-23-active-prs/233-review.md) · [Dimension descent and minimizing-shape dichotomy](../research/solution_reviews/2026-12-23-active-prs/234-review.md).
+| Reviewed result (2026-12-23) | Submission | Independent AI audit |
+| --- | --- | --- |
+| Sharper explicit triangular-torus bound | [Proof](../research/solutions/1019-flat-torus-log-sobolev/improved-bound/README.md) | [#223](../research/solution_reviews/2026-12-23-active-prs/223-review.md) |
+| Unique planar minimizing shape | [Proof](../research/solutions/1019-flat-torus-log-sobolev/planar-shape-minimum/README.md) | [#226](../research/solution_reviews/2026-12-23-active-prs/226-review.md) |
+| Dimension-dependent comparison | [Proof](../research/solutions/1019-flat-torus-log-sobolev/dimension-comparison/proof.md) | [#230](../research/solution_reviews/2026-12-23-active-prs/230-review.md) |
+| Half-gap transition curve | [Proof](../research/solutions/1019-flat-torus-log-sobolev/skew-transition/proof.md) | [#232](../research/solution_reviews/2026-12-23-active-prs/232-review.md) |
+| Reduction to perfect frequency forms | [Proof](../research/solutions/1019-flat-torus-log-sobolev/perfect-form-reduction/proof.md) | [#233](../research/solution_reviews/2026-12-23-active-prs/233-review.md) |
+| Dimension descent and minimizing-shape dichotomy | [Proof](../research/solutions/1019-flat-torus-log-sobolev/minimizer-rigidity/proof.md) | [#234](../research/solution_reviews/2026-12-23-active-prs/234-review.md) |
+| Exact circle-fiber equality on a family of skew tori | [Proof](../research/solutions/1019-flat-torus-log-sobolev/circle-fiber-skew/proof.md) | [#261](../research/solution_reviews/2026-12-23-active-prs/261-review.md) |
 
-**Reviewed progress (2026-12-23)** — Exact circle-fiber equality on a family of skew tori. [Proof](../research/solutions/1019-flat-torus-log-sobolev/circle-fiber-skew/proof.md) · [Independent AI audit](../research/solution_reviews/2026-12-23-active-prs/261-review.md).
-
-**Known cases:** The universal equality fails: a flat torus has $`\lambda(T)=1`$ and $`\alpha(T)\le1296/2669<1/2`$. The witness extends to an open family of metrics and every dimension at least two. Rectangular-product equality remains a separate known case.
+**Known cases:** The universal equality fails: a flat torus has $`\lambda(T)=1`$ and $`\alpha(T)<237/500<1/2`$. The witness extends to an open family of metrics and every dimension at least two. Rectangular-product equality remains a separate known case.
 
 **Remaining target:** Determine the sharp logarithmic Sobolev constant for general lattices, including its exact value for the displayed triangular-dual torus. Disproving universal equality alone does not answer that part of the entry.
 

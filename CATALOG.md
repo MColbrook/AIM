@@ -57,7 +57,7 @@
 | 016 | [Localization at every disorder strength in two dimensions](problems/016-anderson-planar-localization.md) | 🟡 PARTIAL | Disordered quantum transport |
 | 017 | [A fractal Weyl lower bound for obstacle resonances](problems/017-fractal-weyl-resonances.md) | 🔵 OPEN | Scattering and open wave systems |
 | 018 | [The three-dimensional Lieb–Thirring constant](problems/018-lieb-thirring-three-dimensional.md) | 🔵 OPEN | Quantum mechanics and spectral inequalities |
-| 019 | [The polygonal Payne–Pólya–Weinberger ratio conjecture](problems/019-polygonal-ppw.md) | 🔵 OPEN | Spectral shape optimization |
+| 019 | [The polygonal Payne–Pólya–Weinberger ratio conjecture](problems/019-polygonal-ppw.md) | 🟡 PARTIAL | Spectral shape optimization |
 | 022 | [The regular-polygon Steklov conjecture](problems/022-steklov-polygon-optimizer.md) | 🟡 PARTIAL | Boundary spectral optimization |
 | 295 | [Dirichlet spectral determination of smooth strictly convex planar domains](problems/295-convex-dirichlet-spectrum.md) | 🔵 OPEN | Spectral theory and spectral geometry |
 | 1006 | [Fourier leakage after symmetric rearrangement](problems/1006-fourier-leakage-after-symmetric-rearrangement.md) | 🟡 PARTIAL | Harmonic analysis and quantitative uncertainty principles |
@@ -1518,8 +1518,8 @@ Adding a batch does not revalidate earlier entries. Counts below include only cu
 
 | Publication batch | Open targets | Entry review dates |
 | --- | ---: | --- |
-| Original collection | 55 | 2026-09-08–2026-11-03 |
-| Second collection | 67 | 2026-09-08–2026-11-03 |
+| Original collection | 55 | 2026-09-08–2026-12-23 |
+| Second collection | 67 | 2026-09-08–2026-12-23 |
 | Third collection | 75 | 2026-09-13–2026-11-03 |
 | September 2026 expansion — batch 1 | 8 | 2026-09-17 |
 | September 2026 expansion — batch 2 | 9 | 2026-09-17–2026-10-30 |

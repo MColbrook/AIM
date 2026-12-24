@@ -15,7 +15,7 @@ Contributions made with or without AI are welcome.
 
 If a problem here is resolved, we encourage you to improve the proof, explain its ideas, explore its applications, and publish your work. Cite the actual proof and its authors, and cite AIM where you use its curation or research. You are welcome to share your preprint and corrections with the repository so that others can find and build on your contribution.
 
-**797 open targets** (325 open, 472 partial) · **269 solved entries** · **1 Lean verified** · **0 solution claims**. Counts reflect the statuses recorded in this collection.
+**797 open targets** (324 open, 473 partial) · **269 solved entries** · **1 Lean verified** · **0 solution claims**. Counts reflect the statuses recorded in this collection.
 
 **[Browse all 797 open targets →](CATALOG.md)** · **[Solved and claimed solutions →](RESOLVED.md)**
 
@@ -56,8 +56,10 @@ Partial results with linked proofs and reviews are listed below. These problems 
 
 | Problem | Partial result | Review |
 | --- | --- | --- |
+| [019. The polygonal Payne–Pólya–Weinberger ratio conjecture](problems/019-polygonal-ppw.md) | [Proof](https://github.com/yuiyuiui/AIM/blob/fa39be406ece74d47cf38c72da3c4b5d8ac93c19/research/solutions/019-polygonal-ppw/paper/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/263-review.md) |
 | [022. The regular-polygon Steklov conjecture](problems/022-steklov-polygon-optimizer.md) | [Proof](research/solutions/022-parallelogram-steklov/aim022.pdf) | [Review](research/solution_reviews/2026-11-03-spectral-batch/022-review.md) |
 | [040. Uniformly effective algebraic multigrid for diagonally dominant systems](problems/040-universal-algebraic-multigrid.md) | [Proof](https://arxiv.org/pdf/1506.08204v2) | [Review](research/solution_reviews/2026-10-15-active-prs/170-source-scope-root.md) |
+| [140. Global null control of a heat equation with cubic growth](problems/140-global-cubic-heat-null-control.md) | [Proof](https://www.numdam.org/item/10.5802/ambp.430.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/262-review.md) |
 | [351. Can one small initial velocity component prevent Navier–Stokes blow-up?](problems/351-can-one-small-initial-velocity-component-prevent-navierstokes-blow-up.md) | [Proof](research/solutions/351-vanishing-initial-component/paper/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/260-review.md) |
 | [449. Hexagonal optimality for Gaussian time-frequency sampling](problems/449-gaussian-gabor-hexagonal-optimality.md) | [Proof](research/solutions/449-gaussian-gabor-hexagonal-optimality/paper/main.pdf) | [Review](research/solution_reviews/2026-12-23-active-prs/214-review.md) |
 | [639. Sharp complexity of noisy continuous sensing of a Sobolev ellipsoid](problems/639-sharp-complexity-of-noisy-continuous-sensing-of-a-sobolev-ellipsoid.md) | [Proof](research/solutions/639-noisy-continuous-sensing-partial/main.pdf) | [Review](research/solution_reviews/2026-11-04-numerical-analysis/639-review.md) |

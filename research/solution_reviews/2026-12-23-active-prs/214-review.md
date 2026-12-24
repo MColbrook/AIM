@@ -10,6 +10,6 @@ For the critical strip the proof uses separate local and exterior witnesses. The
 
 For the high-density range the shortest-vector test bounds the reduced height of any competing shape. Rotation averaging gives the first-shell gain, and the higher-shell change is controlled relative to that gain. The independent rational replay verified $`P_{\rm min}>1/10`$, normalized tail change below $`197/1000`$ and reference tail below $`1/200`$. The two reference spectral edge sequences yield the requisite strict directions.
 
-The intermediate method uses contiguous closed rational density cells, exact finite-section signs and covered shape boxes. The full replay of those cells is still running. The verified ranges above support the partial entry.
+The intermediate method uses contiguous closed rational density cells, exact finite-section signs and covered shape boxes. The full replay of those cells remains incomplete. The verified ranges above support the partial entry.
 
 The mathematical audit was performed by AI without human peer review or local Lean verification. The manuscript PDF and LaTeX source are preserved.
