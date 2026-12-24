@@ -1,8 +1,8 @@
 # 1054. Exponential decay for all amplitudes of a damped semilinear wave
 
 **Area:** Nonlinear waves, fluids and kinetic equations
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -51,12 +51,19 @@ The estimate would give a fixed relative-energy decay guarantee for nonlinear vi
 
 ## Status review
 
+### Reviewed result (2026-12-24)
+
+A fixed analytic nonlinearity with full damping on the flat three-torus admits energy ratios approaching one at every prescribed positive time.
+
+[Resolution](https://doi.org/10.5281/zenodo.24585439) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/1054-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Both exponential rate and prefactor must be uniform over all initial energy. The final 2026 unique-continuation/stabilization theorem keeps dependence on the data bound; linear and semiglobal estimates do not settle this.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Both exponential rate and prefactor must be uniform over all initial energy. The final 2026 unique-continuation/stabilization theorem keeps dependence on the data bound; linear and semiglobal estimates do not settle this.
 

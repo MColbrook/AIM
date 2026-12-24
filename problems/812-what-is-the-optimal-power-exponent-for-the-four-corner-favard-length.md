@@ -1,8 +1,8 @@
 # 812. What is the optimal power exponent for the four-corner Favard length?
 
 **Area:** Geometry and topology
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -38,12 +38,19 @@ Favard length measures the average visible projection of a planar fractal. Up to
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The manuscript claims that the average projection length of the finite stages is asymptotic to a positive constant times $`(\log n)/n`$.
+
+[Claimed proof](https://hexagonmath.org/2612.01998v2) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/812-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Recent improvements of power lower bounds for the admissible decay exponent do not determine its supremum. The log(n)/n lower bound on Favard length gives an upper constraint on the exponent, not matching sharpness. No complete determination of the optimal exponent was located.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Recent improvements of power lower bounds for the admissible decay exponent do not determine its supremum. The log(n)/n lower bound on Favard length gives an upper constraint on the exponent, not matching sharpness. No complete determination of the optimal exponent was located.
 

@@ -2,9 +2,9 @@
 
 **Area:** Information theory / synchronization errors
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -22,6 +22,14 @@ Deletions model loss of synchronization in communication and molecular storage. 
 2. M. Pinto and J. Ribeiro, *Improved Capacity Upper Bounds for the Deletion Channel using a Parallelized Blahut-Arimoto Algorithm* (2026), [arXiv:2604.05867](https://arxiv.org/abs/2604.05867), abstract and main upper bounds. Provides updated numerical converse bounds.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The manuscript claims the capacity as a convergent dyadic series for every deletion probability, with explicit truncation errors.
+
+[Claimed proof](https://hexagonmath.org/2612.02064v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/137-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

@@ -1,8 +1,8 @@
 # 887. Does a multivariate Riccati diffusion forget its initial covariance under common noise?
 
 **Area:** Nonlinear filtering and data assimilation
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -41,12 +41,19 @@ An ensemble Kalman–Bucy filter estimates the covariance needed to weight incom
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims exponential $`L^p`$ contraction on compact sets of positive initial conditions for sufficiently large ensemble size.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/887-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Convergence of laws does not establish the displayed principal-root shared-Brownian coupling estimate. Scalar flow contractions are known, but discrete-generation fluctuation results and multivariate moment or deterministic-flow perturbation estimates do not give the common-noise Lipschitz contraction for all large ensemble sizes.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Convergence of laws does not establish the displayed principal-root shared-Brownian coupling estimate. Scalar flow contractions are known, but discrete-generation fluctuation results and multivariate moment or deterministic-flow perturbation estimates do not give the common-noise Lipschitz contraction for all large ensemble sizes.
 

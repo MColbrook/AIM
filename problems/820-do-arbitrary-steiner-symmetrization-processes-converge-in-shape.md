@@ -1,8 +1,8 @@
 # 820. Do arbitrary Steiner symmetrization processes converge in shape?
 
 **Area:** Convex and geometric analysis
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -29,12 +29,19 @@ The answer would determine whether the known failures of ordinary Steiner-iterat
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims common direction-dependent rotations giving Hausdorff convergence for every compact initial set and every prescribed direction sequence.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/820-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Square-summable angular increments, finitely many directions and finite unions of line segments are conditional positive results. They do not prove shape convergence for every direction sequence simultaneously for all compact initial sets with the source uniform-isometry convention.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Square-summable angular increments, finitely many directions and finite unions of line segments are conditional positive results. They do not prove shape convergence for every direction sequence simultaneously for all compact initial sets with the source uniform-isometry convention.
 

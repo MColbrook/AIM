@@ -2,9 +2,9 @@
 
 **Area:** Spatial logistics and random optimization
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -21,6 +21,14 @@ A limit law would quantify uncertainty in optimal routing cost when customer loc
 - [Sourav Chatterjee and Sanchayan Sen, *Minimal spanning trees and Stein’s method* (2013)](https://arxiv.org/abs/1307.1661), a distinct geometric optimization problem with a proved central limit theorem.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims a nondegenerate Gaussian limit for the globally optimal Euclidean tour length of uniform square samples.
+
+[Claimed proof](https://arxiv.org/abs/2611.31241v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/274-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

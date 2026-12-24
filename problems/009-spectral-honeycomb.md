@@ -2,9 +2,9 @@
 
 **Area:** Spectral partitions
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -32,6 +32,14 @@ Spectral partitions model optimal division into cells with balanced lowest vibra
 2. D. Bucur, I. Fragalà, B. Velichkov and G. Verzini, [On the honeycomb conjecture for a class of minimal convex partitions](https://arxiv.org/abs/1703.05383), Transactions of the AMS 370 (2018), introduction and spectral application.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The theorem claims the spectral honeycomb limit for the maximum of the first Dirichlet eigenvalues across the cells of a partition.
+
+[Claimed proof](https://arxiv.org/pdf/2612.25114v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/009-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

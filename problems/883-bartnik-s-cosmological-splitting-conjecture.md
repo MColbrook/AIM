@@ -1,8 +1,8 @@
 # 883. Bartnik's cosmological splitting conjecture
 
 **Area:** Mathematical relativity and Lorentzian geometry
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -35,8 +35,15 @@ The physically relevant case has $`n=3`$. The question concerns spatially closed
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
 
-### Online recheck, 2026-10-30
+Theorem 1.1 claims that timelike completeness and the timelike convergence condition in a globally hyperbolic spacetime with compact Cauchy surface force a global metric product.
+
+[Claimed proof](https://arxiv.org/abs/2612.21104v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/883-review.md)
+
+### Earlier status review (2026-10-30)
+
+#### Online recheck, 2026-10-30
 
 The June McCann-Ohanyan announcement remains explicitly withdrawn in the current primary record because its starting proposition is false. The follow-up paper formulates equivalent open assertions. Conditional line, symmetry, Busemann and sectional-curvature splitting results do not establish the three assumptions alone.
 

@@ -2,9 +2,9 @@
 
 **Area:** Computational geometry and parametric selection
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-10-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -40,6 +40,14 @@ Consider retaining the cheapest half of $`n`$ options whose costs are affine fun
 - OpenAI, [manuscript PDF](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/A-power-saving-for-planar-halving-lines-September-25-2026/main.pdf), result family 183 (2026). Statement locator: `Theorem 1.1, PDF page 2; Power-saving halving theorem label thm:halving-power, introduction.tex lines9-16.`.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims a near-linear upper bound on the number of planar halving lines for arbitrary point sets in general position.
+
+[Claimed proof](https://hexagonmath.org/2612.02442v3) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/346-review.md)
+
+### Earlier status review (2026-10-13)
 
 **Known cases:** The manuscript improves the upper exponent for planar halving lines from $`4/3`$ to $`4/3-\varepsilon_0`$ for one absolute $`\varepsilon_0>0`$.
 

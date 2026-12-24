@@ -1,8 +1,8 @@
 # 981. Which distance distributions with a density can a measured metric space realize?
 
 **Area:** Probability, statistics and learning
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -21,12 +21,19 @@ This is an inverse problem in probability and random geometry: it asks which one
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims that every probability density on the nonnegative half-line with the origin in its support is realized by the distance between two independent samples in a deterministic complete separable metric probability space.
+
+[Claimed proof](https://arxiv.org/abs/2608.28330v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/981-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The realization must be one deterministic complete separable measured metric space for every density with zero in its support. The latest discrete and bounded-positive-density theorem and author July status note leave the general density case open.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The realization must be one deterministic complete separable measured metric space for every density with zero in its support. The latest discrete and bounded-positive-density theorem and author July status note leave the general density case open.
 

@@ -1,8 +1,8 @@
 # 1003. Continuing stochastic Ricci flow through zero total area
 
 **Area:** Rough paths and singular stochastic equations
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -41,12 +41,19 @@ This asks whether a stochastic model of two-dimensional random geometry can cont
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims a conservative continuous extension of the area-measure process through zero, with zero occupation time there.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/1003-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The spatial measure-valued process must resume after collapse and spend zero time at zero. A CIR/squared-Bessel continuation of total area alone does not construct its spatial excursions.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The spatial measure-valued process must resume after collapse and spend zero time at zero. A CIR/squared-Bessel continuation of total area alone does not construct its spatial excursions.
 

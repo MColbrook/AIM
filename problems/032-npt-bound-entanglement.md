@@ -2,9 +2,9 @@
 
 **Area:** Quantum information and positive operators
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -26,6 +26,14 @@ The answer determines whether some negative-partial-transpose entanglement can n
 2. T. C. Fraser, F. Huber, B. Pozsgay and I. Vona, [On the two-copy distillability of Werner states and a new partial trace inequality](https://arxiv.org/abs/2607.24309), 2026. Resolves the two-copy Werner subproblem.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The preprint claims an eight-by-eight bipartite Werner state that is NPT and undistillable for every finite number of copies.
+
+[Claimed proof](https://arxiv.org/abs/2611.34921v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/032-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located
 

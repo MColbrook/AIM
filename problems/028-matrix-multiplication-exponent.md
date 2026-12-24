@@ -2,9 +2,9 @@
 
 **Area:** Numerical linear algebra and algebraic complexity
 
-**Status:** 🟡 PARTIAL
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-10-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -24,6 +24,14 @@ Matrix multiplication underlies dense factorizations, least squares, eigenvalue 
 - OpenAI, [manuscript PDF](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf), result family 107 (2026). Statement locator: `Theorem thm:main (section 1)`.
 
 ## Status review
+
+### Reviewed result (2026-12-24)
+
+The square matrix multiplication exponent over $`\mathbb C`$ is $`9/4`$.
+
+[Resolution](https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/028-review.md)
+
+### Earlier status review (2026-10-13)
 
 **Known cases:** Over the complex numbers, the square matrix-multiplication exponent is at most $`9/4`$, with exact algorithms using $`O_\varepsilon(n^{9/4+\varepsilon})`$ arithmetic operations.
 

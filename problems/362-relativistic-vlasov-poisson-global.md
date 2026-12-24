@@ -2,9 +2,9 @@
 
 **Area:** Plasma kinetics
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -26,6 +26,14 @@ This electrostatic kinetic approximation combines relativistic particle velociti
 2. R. T. Glassey, [*The Cauchy Problem in Kinetic Theory*](https://doi.org/10.1137/1.9781611971477), SIAM (1996), Chapter 4, §§4.1–4.6, pp. 117–135 (classical nonrelativistic theory and gravitational comparison).
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims global classical solutions for the three-dimensional repulsive relativistic Vlasov–Poisson system for arbitrary smooth compactly supported initial data.
+
+[Claimed proof](https://arxiv.org/abs/2611.01004v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/362-review.md)
+
+### Earlier status review (2026-09-22)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

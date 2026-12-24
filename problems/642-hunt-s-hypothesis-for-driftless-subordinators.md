@@ -1,8 +1,8 @@
 # 642. Hunt's hypothesis for driftless subordinators
 
 **Area:** Probability and potential theory
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -46,6 +46,13 @@ Subordinators provide random clocks for Markov processes. A known subordination 
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims a driftless subordinator with infinite Lévy measure failing Hunt's hypothesis.
+
+[Claimed proof](https://arxiv.org/abs/2612.00628v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/642-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Known special driftless subordinators and decompositions into two clocks satisfying (H) do not imply (H) for every driftless infinite-activity subordinator; closure under arbitrary sums is not supplied.
 
@@ -60,7 +67,7 @@ The pinned 27-page preprint has been read completely. The final 18-page publishe
 The [primary review](../FURTHER_problems/_tracking/parallel/rough-filtering/hunt-subordinator-review.json), [independent selected audit](../FURTHER_problems/_tracking/parallel/continuum/cross-hunt-subordinator-review.json), [semantic comparison](../FURTHER_problems/_tracking/hunt-subordinator-duplicates-review-2026-10-18.json), [catalogue comparison](../FURTHER_problems/_tracking/hunt-subordinator-catalogue-review-2026-10-18.json) and [coordinator review](../FURTHER_problems/_tracking/hunt-subordinator-coordinator-review-2026-10-18.json) record the scope and limits. These are AI checks, not human peer review.
 
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Known special driftless subordinators and decompositions into two clocks satisfying (H) do not imply (H) for every driftless infinite-activity subordinator; closure under arbitrary sums is not supplied.
 

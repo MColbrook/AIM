@@ -1,8 +1,8 @@
 # 1028. Sharp convex Pólya-functional bounds in dimensions three and higher
 
 **Area:** Spectral shape optimization
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-12-23
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -37,6 +37,14 @@ The functional compares a domain's lowest vibration frequency with its torsional
 
 ## Status review
 
+### Reviewed result (2026-12-24)
+
+The sharp convex-domain bounds are $`\pi^2/12`$ above and $`\pi^2/[2(d+1)(d+2)]`$ below in every requested dimension $`d\ge3`$. The new result establishes the lower endpoint and its sharpness by thin double cones.
+
+[Resolution](https://doi.org/10.5281/zenodo.24585439) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/1028-review.md)
+
+### Earlier status review (2026-12-23)
+
 | Reviewed result (2026-12-23) | Submission | Independent AI audit |
 | --- | --- | --- |
 | Sharp rectangular-box comparison and large-dimension asymptotics | [Proof](../research/solutions/1028-eigenvalue-torsion-upper-constant/rectangular-box-dimension/proof.md) | [#267](../research/solution_reviews/2026-12-23-active-prs/267-review.md) |
@@ -47,7 +55,7 @@ The functional compares a domain's lowest vibration frequency with its torsional
 
 **Reviewed result, 2026-11-03:** The sharp convex upper constant pi squared over twelve is established in every dimension; the lower constant remains open. The [manuscript](../research/solutions/1028-eigenvalue-torsion-upper-constant/aim1028.pdf) and [individual audit](../research/solution_reviews/2026-11-03-spectral-batch/1028-review.md) record the proof, checked references and exact target comparison. Review was performed by Codex (AI).
 
-### Earlier status check, 2026-10-30
+#### Earlier status check, 2026-10-30
 
 The residual is d>=3. The September 2026 announcement proves the planar convex case; unrestricted nonconvex domain constructions and perimeter-dependent functionals change the setting.
 

@@ -2,9 +2,9 @@
 
 **Area:** Spectral shape optimization
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -27,6 +27,14 @@ This is a design question for membranes and waveguides manufactured with a presc
 3. B. Bogosel and D. Bucur, [Polygonal Faber–Krahn inequality: local minimality via validated computing](https://github.com/beniamin-bogosel/PolyaSzego), accompanying author code and paper description (2024).
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims that the regular polygon uniquely minimizes the first Dirichlet eigenvalue at fixed area among simple polygons with at most the prescribed number of sides.
+
+[Claimed proof](https://arxiv.org/abs/2611.27968v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/004-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

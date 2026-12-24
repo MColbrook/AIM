@@ -1,8 +1,8 @@
 # 682. Real-rootedness of real powers of binomial coefficients
 
 **Area:** Polynomial zeros and coefficient transformations
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-11-07
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -28,7 +28,15 @@ This tests how a simple nonlinear change of coefficients affects polynomial zero
 
 ## Status review
 
-### Reviewed manuscript, 2026-11-07
+### Matching resolution claim (2026-12-24)
+
+The paper claims simple negative zeros of the binomial-coefficient powers for every finite degree and every real exponent at least two.
+
+[Claimed proof](https://arxiv.org/abs/2611.40129v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/682-review.md)
+
+### Earlier status review (2026-11-07)
+
+#### Reviewed manuscript, 2026-11-07
 
 Matthew J. Colbrook provides the following AI-found [manuscript](../research/solutions/682-real-rootedness-of-real-powers-of-binomial-coefficients/main.pdf). The Le Roy equivalence and all degrees at most five are proved.
 
@@ -38,7 +46,7 @@ Matthew J. Colbrook provides the following AI-found [manuscript](../research/sol
 
 **Review:** The [separate Codex AI audit](../research/solution_reviews/2026-11-07-complex-analysis/682-review.md) checks the complete argument against this exact target and records the primary-source comparisons. The verified restricted results do not resolve the remaining target, so this entry remains partially resolved. The results were found by AI; human peer review and formal verification are not claimed.
 
-### Earlier status record (historical)
+#### Earlier status record (historical)
 
 The following dated record describes the pre-submission state.
 
@@ -48,7 +56,7 @@ The following dated record describes the pre-submission state.
 
 **Previously recorded remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The September published conjecture covers all degrees and all real powers at least two. The Evidence Press quartic candidate only addresses degree four, and asymptotic free-probability results do not supply the missing uniform finite-degree assertion.
 

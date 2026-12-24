@@ -1,8 +1,8 @@
 # 516. Is the Brownian Lévy transformation ergodic?
 
 **Area:** Stochastic analysis and ergodic theory
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -43,12 +43,20 @@ The question asks whether repeated nonlinear transformations of Brownian noise l
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.1 claims exactness, which implies ergodicity, of the one-sided Brownian Lévy transformation.
+
+[Claimed proof](https://arxiv.org/abs/2611.34609v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/516-review.md)
+
+### Earlier status review (2026-10-30)
+
 Prokaj's results give sufficient conditions for mixing or exactness; they do not establish those conditions for this transformation. The 2022 paper explicitly distinguishes the continuous open question from its discrete results. Density of iterated paths in a topology also does not by itself settle measurable ergodicity.
 
 The [independent review](../FURTHER_problems/_tracking/B062-Revuz-Yor-thirteen-new-native-scientific-C-20261027/ROOT-LEVY-EXACT-MODEL-CURRENT-AND-SEMANTIC-DUPLICATE-GATES-PASS.json) records current and announced-resolution searches and all-status AIM/OpenAI/FURTHER comparisons. It also links an earlier unadmitted occurrence of the same question. The existing two-sided positive-drift Brownian queue problem concerns a different map. No matching resolution or canonical duplicate was located in these bounded AI checks; they are not human peer review or a certificate of openness.
 
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The continuous Brownian half-line Lévy transformation is the target. Density/topological recurrence and sufficient conditions for exactness do not prove its ergodicity; no newer complete announcement found.
 

@@ -2,9 +2,9 @@
 
 **Area:** Plasma physics; coupled dispersive equations
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -33,6 +33,14 @@ This coupled wave–Schrödinger model describes concentration of Langmuir waves
 3. V. Masselin, [*A Result on the Blow-up Rate for the Zakharov System in Dimension 3*](https://doi.org/10.1137/S0036141099363687), SIAM Journal on Mathematical Analysis 33 (2001), 440–447, blowup-rate criterion conditional on a finite blowup time.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The theorem claims smooth radial initial data whose three-dimensional Zakharov evolution has finite-time blow-up in the energy norms.
+
+[Claimed proof](https://arxiv.org/abs/2611.12052v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/356-review.md)
+
+### Earlier status review (2026-09-22)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

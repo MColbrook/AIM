@@ -1,8 +1,8 @@
 # 668. Harmonic-prior predictive dominance with unknown variance
 
 **Area:** Bayesian statistical prediction and uncertainty quantification
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -61,8 +61,15 @@ A full predictive distribution describes uncertainty in future measurements. Thi
 
 ## Status review
 
+### Reviewed result (2026-12-24)
 
-### Online recheck, 2026-10-30
+At $`k=m=3`$, with two replicated identity designs and Hellinger loss, harmonic-prior prediction has strictly greater risk at some parameters.
+
+[Resolution](https://doi.org/10.5281/zenodo.24585439) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/668-review.md)
+
+### Earlier status review (2026-10-30)
+
+#### Online recheck, 2026-10-30
 
 The fixed harmonic prior and replicated unknown-variance experiment are essential. Known-covariance harmonic prediction and ordinary-KL unknown-variance results have different hypotheses or endpoint loss. Fresh searches including indexed proof venues found no full interior-alpha unknown-variance dominance theorem or counterexample.
 

@@ -1,8 +1,8 @@
 # 602. BFGS convergence for a quadratic plus an absolute value
 
 **Area:** Continuous optimization
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -46,6 +46,14 @@ BFGS is frequently used on nonsmooth objectives despite having been designed for
 
 ## Status review
 
+### Reviewed result (2026-12-24)
+
+Every admissible infinite BFGS run on $`F(u,v)=u^2+|v|`$ converges to $`(0,0)`$ for arbitrary positive-definite initial inverse Hessian and fixed Armijo and weak Wolfe parameters.
+
+[Resolution](https://arxiv.org/abs/2611.39599v1) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/602-review.md)
+
+### Earlier status review (2026-10-30)
+
 The 2026 results inspected for smooth convex BFGS require a globally Lipschitz gradient, which this objective does not have. The September 2026 announcement [arXiv:2609.09872v1](https://arxiv.org/abs/2609.09872v1) concerns initialization dependence of trial-normalized rates for a one-dimensional tilted absolute value. Its two constructed executions converge, and its rate counterexample does not disprove this two-dimensional convergence conjecture. Limited-memory, smoothed-objective and modified-update methods also differ from the full BFGS iteration above.
 
 The eligible 2017 preprint and the revised 2018 author manuscript were read in full. The publisher's final PDF has not been compared with the revised author manuscript. Current searches have not located a complete proof or counterexample for the stated target; the independent selected-primary audit and catalogue comparison have been completed at the recorded extents.
@@ -55,7 +63,7 @@ The all-status AIM/OpenAI and FURTHER comparisons located no equivalent target. 
 [Primary and current-status packet](../FURTHER_problems/_tracking/parallel/complex-bayesian/bfgs-quadratic-absolute-review.json), [independent audit](../FURTHER_problems/_tracking/parallel/continuum/cross-bfgs-quadratic-absolute-review.json), [catalogue comparison](../FURTHER_problems/_tracking/parallel/complex-bayesian/bfgs-prove2-0117-comparison.json) and [coordinator review](../FURTHER_problems/_tracking/bfgs-coordinator-review-2026-10-17.json) retain precise source versions, hypotheses and bounded search limits.
 
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The 2026 nonsmooth quasi-Newton paper retains assumptions on matrix eigenvalues that are not established for all executions. Smooth-convex, isolated-nonsmooth-minimum, one-dimensional rate and modified/L-BFGS results do not prove the u^2+|v| all-Armijo–Wolfe-sequence conjecture.
 

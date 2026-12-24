@@ -2,9 +2,9 @@
 
 **Area:** Matrix analysis and quantum information
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -34,6 +34,14 @@ Immanants describe interference associated with particle exchange symmetries. Co
 3. K. Rodtes, [Some remarks on permanental dominance conjecture](https://doi.org/10.1016/j.aam.2024.102758), Advances in Applied Mathematics 160 (2024), 102758. Partial results.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.1 claims that every degree-normalized ordinary immanant of a Hermitian positive semidefinite matrix is bounded above by its permanent.
+
+[Claimed proof](https://arxiv.org/abs/2612.21528v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/024-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located
 

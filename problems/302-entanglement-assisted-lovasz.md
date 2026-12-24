@@ -2,9 +2,9 @@
 
 **Area:** Quantum information and zero-error communication
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-17
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -47,6 +47,14 @@ The graph records which input symbols a noisy classical channel can confuse. The
 5. Archishna Bhattacharyya, Arthur Mehta and Yuming Zhao, *On the undecidability of quantum channel capacities*, [preprint v3](https://arxiv.org/html/2601.22471v3), March 30, 2026, Definition 2.3 and Corollary 4.2.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The preprint claims a graph whose entanglement-assisted zero-error Shannon capacity is strictly smaller than the Lovász theta bound.
+
+[Claimed proof](https://arxiv.org/abs/2612.15316v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/302-review.md)
+
+### Earlier status review (2026-09-17)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

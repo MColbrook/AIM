@@ -1,8 +1,8 @@
 # 852. Can three positive minimal graphs have disjoint planar supports?
 
 **Area:** Geometry and topology
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -31,12 +31,19 @@ The minimal-surface equation describes equilibria of isotropic surface-area ener
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.1 claims that at most two disjoint planar domains can support positive minimal graphs with zero boundary values.
+
+[Claimed proof](https://arxiv.org/abs/2612.11276v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/852-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The two October 2026 papers remain partial: one treats growth properties for simply connected supports, the other specified slope regimes. These conditions do not exhaust arbitrary hypothetical triples. Vanishing-curvature-at-infinity results impose another omitted hypothesis.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The two October 2026 papers remain partial: one treats growth properties for simply connected supports, the other specified slope regimes. These conditions do not exhaust arbitrary hypothetical triples. Vanishing-curvature-at-infinity results impose another omitted hypothesis.
 

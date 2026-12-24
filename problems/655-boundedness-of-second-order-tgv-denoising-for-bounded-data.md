@@ -1,8 +1,8 @@
 # 655. Boundedness of second-order TGV denoising for bounded data
 
 **Area:** Inverse problems and imaging
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -36,6 +36,14 @@ TGV denoising is used to retain image edges while reducing the staircasing assoc
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims essential boundedness of the scalar minimizer for planar second-order TGV with quadratic fidelity and all positive weights.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/655-review.md)
+
+### Earlier status review (2026-10-30)
+
 Checked 2026-10-30. The 2018 source explicitly asks the bounded-data question. The 2023 positive planar result concerns ICTV, whose auxiliary field is a scalar potential's gradient. Its nonoptimal-field examples do not refute the TGV assertion. The 2026 review still assumes bounded solutions in its higher-dimensional jump results.
 
 Bounded current searches found no matching complete resolution or announcement. AIM 437 concerns higher regularity of a different, first-order ROF minimizer. No equivalent target was located among nearby full statements in AIM, this collection or the current OpenAI announcement index.
@@ -43,7 +51,7 @@ Bounded current searches found no matching complete resolution or announcement. 
 Review evidence: [owner](../FURTHER_problems/_tracking/focused-TGV-L2-bounded-data-bounded-minimizer-C347-A-20261030/OWNER-EXACT-PLANAR-UNSMOOTHED-TGV2-L2-BOUNDED-DATA-BOUNDEDNESS-PRIMARY-CURRENT-AND-SEMANTIC-PROPOSAL.json), [independent model check](../FURTHER_problems/_tracking/focused-TGV-L2-bounded-data-bounded-minimizer-C347-A-20261030/B-INDEPENDENT-TGV2-BD-FREEBOUNDARY-BOUNDEDNESS-ICTV-AND-NONOPTIMAL-EXAMPLES-MODEL-PEER.json), [coordinating review](../FURTHER_problems/_tracking/ROOT-FINAL-planar-TGV2-bounded-data-minimizer-admission-20261030.json).
 
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 ICTV boundedness controls a more restricted auxiliary field, and first-order TV clipping arguments do not apply to unsmoothed second-order TGV. The 2026 spatial-parameter work still assumes bounded solutions where required; no theorem for every bounded datum and a,b>0 located.
 

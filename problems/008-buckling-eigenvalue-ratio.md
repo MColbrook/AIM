@@ -2,9 +2,9 @@
 
 **Area:** Elastic stability and eigenvalue inequalities
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -32,6 +32,14 @@ A sharp ratio controls how far apart the first two instability loads can be when
 2. A. Chakib, I. Khalil and A. Sadik, [On numerical resolution of shape optimization bi-Laplacian eigenvalue problems](https://doi.org/10.1016/j.matcom.2024.11.007), Mathematics and Computers in Simulation 230 (2025), 149–164.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims smooth connected domains with a second-to-first buckling ratio exceeding the ball's benchmark in every dimension $`d\ge2`$.
+
+[Claimed proof](https://arxiv.org/abs/2611.13018v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/008-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

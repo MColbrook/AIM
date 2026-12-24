@@ -1,8 +1,8 @@
 # 778. The double-bubble conjecture in hyperbolic three-space
 
 **Area:** Geometric analysis and interfacial energy
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -33,12 +33,19 @@ This is a basic test of how negative curvature changes the least interfacial ene
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.3 claims optimality and uniqueness of the standard hyperbolic double bubble for every positive pair of volumes.
+
+[Claimed proof](https://arxiv.org/abs/2611.00252v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/778-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The 2026 ICM primary survey retains the hyperbolic all-volume double-bubble question. Euclidean and spherical double-bubble classifications and the hyperbolic comparable-volume theorem do not cover every positive volume ratio.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The 2026 ICM primary survey retains the hyperbolic all-volume double-bubble question. Euclidean and spherical double-bubble classifications and the hyperbolic comparable-volume theorem do not cover every positive volume ratio.
 

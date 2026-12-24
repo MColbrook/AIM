@@ -1,8 +1,8 @@
 # 849. Must every Reeb flow on a closed non-lens-space 3-manifold have infinitely many simple periodic orbits?
 
 **Area:** Contact dynamics and low-dimensional topology
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -24,12 +24,19 @@ This would rule out a Reeb flow with a finite number greater than two of simple 
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+Corollary 1.2 claims infinitely many geometrically distinct simple Reeb orbits for every smooth contact form on a closed non-lens-space three-manifold.
+
+[Claimed proof](https://arxiv.org/abs/2612.27808v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/849-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Exactly-two-orbit classification does not rule out finite counts larger than two. The available two-or-infinity theorems require torsion first Chern class or a nondegeneracy hypothesis; the August 2026 result still has strong nondegeneracy. The problem removes both restrictions simultaneously.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Exactly-two-orbit classification does not rule out finite counts larger than two. The available two-or-infinity theorems require torsion first Chern class or a nondegeneracy hypothesis; the August 2026 result still has strong nondegeneracy. The problem removes both restrictions simultaneously.
 

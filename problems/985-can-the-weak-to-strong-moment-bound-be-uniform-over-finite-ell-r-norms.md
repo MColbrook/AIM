@@ -1,8 +1,8 @@
 # 985. Can the weak-to-strong moment bound be uniform over finite $`\ell_r`$ norms?
 
 **Area:** Probability, asymptotic convex geometry and log-concave measures
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -42,12 +42,19 @@ Hmadi and Liakopoulos [3, pp. 3–4] still describe the all-norm comparison as o
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.1 claims an absolute-coefficient weak-to-strong moment inequality for every finite-dimensional seminorm and log-concave law.
+
+[Claimed proof](https://arxiv.org/abs/2611.18867v2) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/985-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The constant must be independent of r as well as dimension and moment. The August 2026 bounds and established r-dependent theorem do not give the requested absolute constant.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The constant must be independent of r as well as dimension and moment. The August 2026 bounds and established r-dependent theorem do not give the requested absolute constant.
 

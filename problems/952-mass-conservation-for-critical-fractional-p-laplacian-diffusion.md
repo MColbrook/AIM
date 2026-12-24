@@ -1,8 +1,8 @@
 # 952. Mass conservation for critical fractional p-Laplacian diffusion
 
 **Area:** Nonlinear nonlocal diffusion
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -62,12 +62,19 @@ Results for the local $`p`$-Laplacian, spectral fractional porous-medium equatio
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims mass conservation for the critical exponent of the fractional p-Laplacian Cauchy semigroup.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/952-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The remaining critical regime has sp>=1. The October 2026 survey still identifies the critical gap; supercritical mass conservation and the critical sp<1 theorem are outside this residual.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The remaining critical regime has sp>=1. The October 2026 survey still identifies the critical gap; supercritical mass conservation and the critical sp<1 theorem are outside this residual.
 

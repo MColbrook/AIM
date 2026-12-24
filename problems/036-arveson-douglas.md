@@ -2,9 +2,9 @@
 
 **Area:** Multivariable operator theory
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -29,6 +29,14 @@ Compressed coordinate multipliers model constrained multivariable systems. Quant
 3. S. Raum, [Around the Arveson–Douglas conjecture](https://www.raum-brothers.eu/sven/AD-2026-07.html), University of Potsdam workshop, 15–17 July 2026. Recent research context.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims the Schatten-class commutator estimate for homogeneous Drury–Arveson quotient modules at every exponent above the variety dimension.
+
+[Claimed proof](https://arxiv.org/abs/2611.37464v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/036-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located
 

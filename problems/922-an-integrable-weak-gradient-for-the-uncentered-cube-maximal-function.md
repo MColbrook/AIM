@@ -1,8 +1,8 @@
 # 922. An integrable weak gradient for the uncentered cube maximal function
 
 **Area:** Harmonic analysis and endpoint Sobolev regularity
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -47,12 +47,19 @@ The one-dimensional case is established. The 2025 Lahti–Weigt conditional regu
 
 ## Status review
 
+### Reviewed result (2026-12-24)
+
+The uncentered cube maximal operator has an $`L^1`$ distributional gradient with the required dimensional bound on $`W^{1,1}`$ inputs.
+
+[Resolution](https://doi.org/10.5281/zenodo.24585439) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/922-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The cube, uncentered, endpoint W1,1 assertion requires absolute continuity of the BV derivative. The centered planar-disk announcement, fractional maximal estimates and existing BV bound do not settle it.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The cube, uncentered, endpoint W1,1 assertion requires absolute continuity of the BV derivative. The centered planar-disk announcement, fractional maximal estimates and existing BV bound do not settle it.
 

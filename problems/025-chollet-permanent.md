@@ -2,9 +2,9 @@
 
 **Area:** Matrix analysis and bosonic computation
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -27,6 +27,14 @@ Permanents of Gram matrices occur in bosonic interference. A universal product b
 3. S. Sa-nguansin and K. Rodtes, [Permanents of correlation matrices and the Chollet permanental conjecture](https://doi.org/10.1080/03081087.2025.2588584), Linear and Multilinear Algebra (2025). Correlation-matrix partial results.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims Chollet's inequality for all orders and all complex Hermitian positive semidefinite pairs.
+
+[Claimed proof](https://arxiv.org/abs/2612.07595v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/025-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located
 

@@ -1,8 +1,8 @@
 # 644. Does every closed topological four-manifold have a CW structure?
 
 **Area:** Geometry and topology
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -21,10 +21,18 @@ A CW structure would let cellular methods work directly on every closed topologi
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims that Freedman's closed simply connected topological $`E_8`$ manifold admits no CW structure.
+
+[Claimed proof](https://hexagonmath.org/2612.05264v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/644-review.md)
+
+### Earlier status review (2026-10-30)
+
 The 2025 monograph separates an actual CW structure from the known finite CW homotopy type and explicitly repeats the question. Bounded later-result and announcement searches through 22 October 2026 found no complete resolution for closed topological four-manifolds. Local AIM and FURTHER problem searches found no admitted duplicate; a second book's problem list had already raised the same target and was reused as a source cue. The [audit](../FURTHER_problems/_tracking/b107-closed-four-manifold-cw-status-2026-10-22.json) records the source and search limits.
 
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 An actual CW structure on the given closed four-manifold is stronger than finite-CW homotopy type. The 2025 monograph and later topology discussion retain the distinction; Borel-rigidity counterexamples do not answer it.
 

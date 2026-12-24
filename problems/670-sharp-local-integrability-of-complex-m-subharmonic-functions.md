@@ -1,8 +1,8 @@
 # 670. Sharp local integrability of complex m-subharmonic functions
 
 **Area:** Complex analysis and potential theory
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -30,12 +30,19 @@ The conjecture asks for the optimal universal control of singularities in comple
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The theorem claims the conjectured sharp open range of local integrability for complex $`m$`-subharmonic functions.
+
+[Claimed proof](https://arxiv.org/abs/2612.11316v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/670-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Lin v2 retains the sharp strict exponent as a conjecture and supplies capacity or finite-energy conditions, not every local m-subharmonic function. Quaternionic, compact-Hermitian weaker-exponent and false-endpoint statements are distinct. No matching complete result or announcement found. Clarify the standard exclusion of the identically minus-infinite function when preparing the canonical page.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Lin v2 retains the sharp strict exponent as a conjecture and supplies capacity or finite-energy conditions, not every local m-subharmonic function. Quaternionic, compact-Hermitian weaker-exponent and false-endpoint statements are distinct. No matching complete result or announcement found. Clarify the standard exclusion of the identically minus-infinite function when preparing the canonical page.
 

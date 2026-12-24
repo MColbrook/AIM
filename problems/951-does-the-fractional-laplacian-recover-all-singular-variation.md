@@ -1,8 +1,8 @@
 # 951. Does the fractional Laplacian recover all singular variation?
 
 **Area:** Nonlocal analysis and functions of bounded variation
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -53,12 +53,19 @@ The identity would separate singular variation from ordinary gradients through a
 
 ## Status review
 
+### Reviewed result (2026-12-24)
+
+A continuous compactly supported $`BV`$ function on the line has singular derivative of mass one and zero normalized fractional-Laplacian limit.
+
+[Resolution](https://doi.org/10.5281/zenodo.24585439) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/951-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The scalar fractional-Laplacian norm has cancellation inside the integral and the Cantor part is essential. SBV formulae, fractional-gradient variation and absolute Taylor-remainder results do not establish this all-BV identity.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The scalar fractional-Laplacian norm has cancellation inside the integral and the Cantor part is essential. SBV formulae, fractional-gradient variation and absolute Taylor-remainder results do not establish this all-BV identity.
 

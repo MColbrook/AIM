@@ -2,9 +2,9 @@
 
 **Area:** Membrane bending and geometric evolution
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -29,6 +29,14 @@ Willmore energy models bending of thin membranes. A finite-time singularity woul
 - Pak Tung Ho and Juncheol Pyo, [*Solitons to the Willmore flow*](https://doi.org/10.1515/ans-2023-0150) (2024 online), introduction: later discussion of the finite-time question and special solutions.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims finite-time singularity formation for an explicit class of symmetric figure-eight tori under unconstrained Willmore flow.
+
+[Claimed proof](https://arxiv.org/abs/2611.21887v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/224-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

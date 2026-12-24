@@ -32,6 +32,10 @@ Four disjoint compact convex bodies in $`\mathbb R^3`$ can have infinitely many 
 
 [Counterexample proof](../research/solution_reviews/2026-12-24-open-issues/228-review.md) · [Issue #228](https://github.com/MColbrook/AIM/issues/228)
 
+### Additional counterexample (2026-12-24)
+
+An independent construction has a four-nearest-point stratum homeomorphic to the Cantor set. [Deng’s construction](https://doi.org/10.5281/zenodo.24585439) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/816-review.md)
+
 ### Earlier status review
 
 **Known cases:** The source proves finiteness for X1 and connectedness of X1 union X2, not finiteness of every exact multiplicity stratum. Semialgebraic-site finiteness and non-Euclidean bisector examples impose or change hypotheses. Author/title and current-resolution searches found no matching unrestricted Euclidean theorem or counterexample.

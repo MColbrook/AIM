@@ -1,8 +1,8 @@
 # 729. Uniqueness of free-time controlled transport in Eulerian form
 
 **Area:** Optimal control and continuous optimal transport
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -37,12 +37,19 @@ This asks whether endpoint optimality determines the entire mass flow, controls 
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The theorem claims uniqueness of the whole minimizing Eulerian pair of occupation and stopping measures.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/729-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The deterministic Eulerian occupation-and-stopping pair includes controls. Uniqueness of the endpoint plan, stochastic diffusion results and smoother dual-potential cases do not alone establish uniqueness among all admissible Eulerian pairs.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The deterministic Eulerian occupation-and-stopping pair includes controls. Uniqueness of the endpoint plan, stochastic diffusion results and smoother dual-potential cases do not alone establish uniqueness among all admissible Eulerian pairs.
 

@@ -2,7 +2,7 @@
 
 **Area:** Quantum equations of state
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
 **Last checked:** 2026-12-24
 
@@ -31,13 +31,21 @@ The coefficient is a universal next correction to the dilute-gas equation of sta
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The manuscript claims the specified logarithmic coefficient with an $`O(\rho a^3)`$ remainder in the normalized energy bracket.
+
+[Claimed proof](https://github.com/HandsomeSteven666/wu-logarithmic-correction-dilute-bose-gas/tree/2b5b371724243685e4c294833dc921b2535ff727) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/197-review.md)
+
+### Established upper bound (2026-12-24)
+
 **Known cases:** Brooks, Oldenburg, Saint Aubin and Schlein prove the matching thermodynamic upper bound, including the Wu coefficient, with an $`O(\rho a^3)`$ error in the normalized energy.
 
 **Remaining target:** Prove the matching lower bound for fixed potentials with the thermodynamic limit taken before dilution. Xiuzhi Yang's manuscript proposes this estimate. The analytic lower-bound proof still needs a complete independent audit.
 
 [Published upper bound](https://pmc.ncbi.nlm.nih.gov/articles/PMC13714126/) · [Review](../research/solution_reviews/2026-12-24-open-issues/266-review.md) · [Issue #266](https://github.com/MColbrook/AIM/issues/266)
 
-### Earlier status review
+#### Earlier literature check
 
 **Literature check:** Open in cited literature; no later resolution located.
 

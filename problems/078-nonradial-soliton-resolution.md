@@ -2,9 +2,9 @@
 
 **Area:** Nonlinear waves
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -37,6 +37,14 @@ This would justify describing long-time nonlinear wave evolution by finitely man
 - [Jacek Jendrej and Andrew Lawrie, *Soliton resolution for the energy-critical nonlinear wave equation in the radial case* (Annals of PDE, 2023)](https://doi.org/10.1007/s40818-023-00159-4).
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The authors claim a bounded global energy solution whose varying stationary core prevents decomposition using a fixed list of profiles along all times.
+
+[Claimed proof](https://arxiv.org/abs/2611.17291v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/078-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

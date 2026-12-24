@@ -1,8 +1,8 @@
 # 667. Does Cameron–Martin coercivity ensure a strong posterior mode?
 
 **Area:** Bayesian inverse problems and infinite-dimensional probability
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -51,10 +51,17 @@ Function-valued Bayesian inverse problems often estimate an unknown by minimizin
 
 ## Status review
 
+### Reviewed result (2026-12-24)
+
+A posterior on $`c_0`$ with a continuous potential and a unique coercive Onsager–Machlup minimizer has no strong mode.
+
+[Resolution](https://doi.org/10.5281/zenodo.24585439) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/667-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The uniform positive Cameron-Martin quadratic margin is retained. The current v4 small-ball classification has the previously checked counterexamples, whose Onsager-Machlup functions fail this coercivity. Weak modes and strong modes under the stronger ambient lower bound do not settle the proposed general strong-mode conclusion. Fresh author, primary-record and indexed announcement searches found no matching complete result.
 

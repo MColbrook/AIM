@@ -2,9 +2,9 @@
 
 **Area:** Coding theory and finite geometry
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-24
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -34,6 +34,14 @@ Point configurations over finite fields encode linear codes through generator ma
 2. G. Kiss, Á. Markó, Z. L. Nagy, and G. Somlai, [Cylinder type and p-divisible sets in finite affine three-space](https://arxiv.org/html/2601.09910v1), arXiv:2601.09910 (2026), Definition 1.5, Conjecture 1.6, and Theorem 1.12.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The theorem claims that a set of $`p^2`$ points meeting each affine plane in a multiple of $`p`$ is a union of $`p`$ parallel lines.
+
+[Claimed proof](https://arxiv.org/abs/2611.12153v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/604-review.md)
+
+### Earlier status review (2026-09-24)
 
 **Known cases:** The conjecture holds for primes $`p\leq7`$. A qualifying set containing a complete affine line is also known to be a cylinder. Reference [2] proves that every qualifying set's characteristic function is an integer linear combination of characteristic functions of cylinders.
 

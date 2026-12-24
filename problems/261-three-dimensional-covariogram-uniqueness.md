@@ -2,9 +2,9 @@
 
 **Area:** Geometric tomography / phase retrieval
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -26,6 +26,14 @@ The covariogram is the autocorrelation of a shape indicator. Its Fourier transfo
 2. G. Bianchi, *The covariogram determines three-dimensional convex polytopes* (2009), [Advances in Mathematics 220, 1771–1808](https://doi.org/10.1016/j.aim.2008.11.011), Theorem 1.1; [manuscript](https://arxiv.org/abs/0805.1605). Establishes polytope uniqueness.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.1 claims that equal covariograms of arbitrary three-dimensional convex bodies imply equality up to a translation or point reflection.
+
+[Claimed proof](https://arxiv.org/abs/2612.06120v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/261-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Known cases:** Covariogram uniqueness is established for three-dimensional convex polytopes, and for pairs of sufficiently smooth positively curved bodies under the cited $`C^9`$ hypotheses.
 

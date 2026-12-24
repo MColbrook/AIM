@@ -2,9 +2,9 @@
 
 **Area:** Competing infections and stochastic growth
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -26,6 +26,14 @@ This gives a precise version of competitive exclusion when two irreversible infe
 - [Daniel Ahlberg, Maria Deijfen and Christopher Hoffman, *The two-type Richardson model in the half-plane* (2020)](https://arxiv.org/abs/1808.10796), a restricted-domain resolution.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The preprint claims that unequal infection rates prevent coexistence in the planar two-type Richardson model.
+
+[Claimed proof](https://arxiv.org/abs/2611.30382v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/172-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Known cases:** The classical full-plane argument excludes coexistence outside a possible countable exceptional set of rate ratios.
 

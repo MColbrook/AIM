@@ -2,9 +2,9 @@
 
 **Area:** Vibration interfaces and geometry
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -26,6 +26,14 @@ The second acoustic or membrane mode separates two vibrating regions. The conjec
 2. L. Damascelli, [On the nodal set of the second eigenfunction of the Laplacian in symmetric domains in $`\mathbb R^N`$](https://www.bdim.eu/item?fmt=pdf&id=RLIN_2000_9_11_3_175_0), Rendiconti Lincei, Matematica e Applicazioni 11 (2000), main theorem: reflection-symmetric, directionally convex cases.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.1 claims that the closure of the interior zero set of every second Dirichlet eigenfunction in a bounded convex domain meets the boundary.
+
+[Claimed proof](https://arxiv.org/abs/2611.19340v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/117-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

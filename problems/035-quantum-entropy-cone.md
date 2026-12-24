@@ -2,9 +2,9 @@
 
 **Area:** Quantum information and convex optimization
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -33,6 +33,14 @@ Entropy inequalities bound communication rates, entanglement conversion and dist
 2. N. Pippenger, [The inequalities of quantum information theory](https://doi.org/10.1109/TIT.2003.809569), IEEE Transactions on Information Theory 49 (2003), 773–789. Basic quantum entropy cone framework.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims a homogeneous linear quantum entropy inequality separating the five-party quantum cone from the cone of standard inequalities.
+
+[Claimed proof](https://hexagonmath.org/2612.02554v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/035-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located
 

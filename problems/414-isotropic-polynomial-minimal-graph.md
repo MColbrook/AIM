@@ -2,9 +2,9 @@
 
 **Area:** Quasilinear elliptic PDEs / minimal interfaces
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -27,6 +27,14 @@ The minimal-surface equation governs isotropic interface equilibrium. An exact n
 3. L. Simon, *The minimal surface equation*, in *Geometry V*, Encyclopaedia of Mathematical Sciences 90 (1997), 239–266, discussion of entire graphs and polynomial solutions. [Chapter DOI](https://doi.org/10.1007/978-3-662-03484-2_5).
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The theorem claims that every entire scalar polynomial minimal graph is affine, in every dimension.
+
+[Claimed proof](https://arxiv.org/abs/2612.27914v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/414-review.md)
+
+### Earlier status review (2026-09-22)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

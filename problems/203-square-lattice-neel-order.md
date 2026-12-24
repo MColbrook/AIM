@@ -2,9 +2,9 @@
 
 **Area:** Quantum magnetism
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -37,6 +37,14 @@ The predicted magnetic order underlies descriptions of insulating copper-oxide l
 3. Ute Löw, [Néel order in the two-dimensional S=1/2 Heisenberg Model](https://arxiv.org/abs/0704.0713), *Phys. Rev. B* 76 (2007), 220409. The abstract explicitly identifies the use of Monte Carlo data together with rigorous inequalities.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims a positive thermodynamic lower bound for staggered spin correlations in the square-lattice spin-one-half Heisenberg antiferromagnet.
+
+[Claimed proof](https://arxiv.org/abs/2611.03241v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/203-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

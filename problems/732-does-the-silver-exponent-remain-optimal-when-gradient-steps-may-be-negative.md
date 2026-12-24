@@ -1,8 +1,8 @@
 # 732. Does the silver exponent remain optimal when gradient steps may be negative?
 
 **Area:** Continuous optimization; complexity of first-order methods
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -41,12 +41,19 @@ The question asks whether occasional steps against the gradient can improve the 
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims that the silver exponent remains optimal for arbitrary prescribed real steps, including negative steps.
+
+[Claimed proof](https://arxiv.org/abs/2611.30100v2) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/732-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The fresh silver-rate theorem covers predetermined nonnegative schedules only. Signed lower bounds with a larger exponent, fixed finite horizons and one-dimensional equality do not give the silver exponent for arbitrary signed schedules in every dimension.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The fresh silver-rate theorem covers predetermined nonnegative schedules only. Signed lower bounds with a larger exponent, fixed finite horizons and one-dimensional equality do not give the silver exponent for arbitrary signed schedules in every dimension.
 

@@ -1,8 +1,8 @@
 # 919. Can the double-logarithmic loss be removed from the bilinear Hilbert transform's edge estimate?
 
 **Area:** Harmonic analysis and multilinear singular integrals
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -41,12 +41,19 @@ A positive answer would identify the sharp restricted weak-type boundary behavio
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims the endpoint generalized restricted weak-type estimate on the open short sides of the bilinear Hilbert transform exponent hexagon.
+
+[Claimed proof](https://arxiv.org/abs/2611.02768v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/919-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The continuous-transform source still distinguishes the log-corrected endpoint theorem from its log-free conjecture. Walsh/quartile endpoint bounds and continuous uniform estimates with output exponent strictly above two-thirds do not remove the boundary double-log factor.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The continuous-transform source still distinguishes the log-corrected endpoint theorem from its log-free conjecture. Walsh/quartile endpoint bounds and continuous uniform estimates with output exponent strictly above two-thirds do not remove the boundary double-log factor.
 

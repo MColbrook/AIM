@@ -2,9 +2,9 @@
 
 **Area:** Convex geometry and linear optimization
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-17
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -39,6 +39,14 @@ A bounded feasible region in linear programming is a polytope, and nondegenerate
 7. Alexander E. Black, *Monotone Diameters of Lattice Polytopes*, [arXiv:2609.08647v1](https://arxiv.org/html/2609.08647v1), September 8, 2026, §1, Theorems 1.1–1.2. Distinguishes monotone bounded examples from unbounded graph-diameter examples.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims bounded simple rational polytopes of superpolynomial edge diameter in the facet count, even with subpolynomial dimension.
+
+[Claimed proof](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/build/main.tex) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/311-review.md)
+
+### Earlier status review (2026-09-17)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

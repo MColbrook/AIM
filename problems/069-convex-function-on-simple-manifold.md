@@ -2,9 +2,9 @@
 
 **Area:** Geometric tomography
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -27,6 +27,14 @@ Strictly convex level sets allow recovery of an unknown medium successively from
 2. Plamen Stefanov, Gunther Uhlmann and András Vasy, *Local and Global Boundary Rigidity and the Geodesic X-Ray Transform in the Normal Gauge*, Annals of Mathematics **194** (2021), 1–95. [DOI](https://doi.org/10.4007/annals.2021.194.1.1).
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims a smooth simple metric on a five-ball with a closed minimal surface in its interior, which would rule out any function with uniformly positive Hessian.
+
+[Claimed proof](https://arxiv.org/abs/2611.39358v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/069-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located
 

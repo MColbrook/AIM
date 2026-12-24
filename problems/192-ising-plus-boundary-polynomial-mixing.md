@@ -2,9 +2,9 @@
 
 **Area:** Statistical mechanics and stochastic relaxation
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -29,6 +29,14 @@ This asks whether relaxation to a boundary-selected equilibrium phase is efficie
 - [Reza Gheissari and Allan Sly, *Rapid phase ordering of Ising dynamics on Z2* (May 2026 preprint)](https://arxiv.org/abs/2605.08052), later progress for specified initial laws.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims a polynomial worst-start mixing bound for the two-dimensional Ising Glauber dynamics with plus boundary at each temperature below critical.
+
+[Claimed proof](https://arxiv.org/abs/2611.31180v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/192-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

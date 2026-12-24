@@ -2,9 +2,9 @@
 
 **Area:** Nonholonomic optimal control / regularity
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -25,6 +25,14 @@ For a robot or mechanical system with nonholonomic constraints, this asks whethe
 3. R. Montgomery, *A Tour of Subriemannian Geometries, Their Geodesics and Applications* (AMS, 2002), [Mathematical Surveys and Monographs 91](https://www.ams.org/books/surv/091/), §10.1. Book treatment of the minimizer-regularity problem.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The authors claim a unit-speed length minimizer with discontinuous velocity at an interior point in a smooth bracket-generating structure.
+
+[Claimed proof](https://hexagonmath.org/2611.00907v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/124-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

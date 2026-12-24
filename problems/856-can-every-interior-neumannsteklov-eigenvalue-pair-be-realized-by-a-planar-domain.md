@@ -1,8 +1,8 @@
 # 856. Can every interior Neumann–Steklov eigenvalue pair be realized by a planar domain?
 
 **Area:** Spectral geometry and shape optimization
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -62,12 +62,19 @@ The more recent results of Acampora, Amato and Cristoforoni [3, Theorems 1.3–1
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims exact realization of each requested interior pair of normalized first Neumann and Steklov eigenvalues by a planar domain.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/856-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The known closure of the joint attainable diagram does not imply every interior point is attained exactly. Collapsing convex-domain ratio estimates and one-dimensional profile bounds have different hypotheses and conclusions.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The known closure of the joint attainable diagram does not imply every interior point is attained exactly. Collapsing convex-domain ratio estimates and one-dimensional profile bounds have different hypotheses and conclusions.
 

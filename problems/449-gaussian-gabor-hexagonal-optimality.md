@@ -2,9 +2,9 @@
 
 **Area:** Applied harmonic analysis and communication channels
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-12-23
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -34,13 +34,21 @@ The ratio measures how unevenly Gaussian time-frequency measurements respond to 
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims hexagonal optimality of the Gaussian Gabor frame condition number for every real density greater than one, covering the remaining intermediate densities.
+
+[Claimed proof](https://arxiv.org/abs/2612.20081v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/449-review.md)
+
+### Earlier status review (2026-12-23)
+
 **Known cases:** The audit verifies hexagonal optimality for every shape on $`1<\delta\le201/200`$ and $`\delta\ge29\sqrt3/(8\pi)`$. The earlier results also cover even integer densities.
 
 **Remaining target:** Verify the intermediate range $`201/200<\delta<29\sqrt3/(8\pi)`$ outside the known cases.
 
 [Manuscript by Kaiwen Jin](../research/solutions/449-gaussian-gabor-hexagonal-optimality/paper/main.pdf) · [Independent AI proof audit](../research/solution_reviews/2026-12-23-active-prs/214-review.md) · [Pull request #214](https://github.com/MColbrook/AIM/pull/214)
 
-### Earlier literature check
+#### Earlier literature check
 
 **Literature check:** Open in cited literature; no later resolution located.
 

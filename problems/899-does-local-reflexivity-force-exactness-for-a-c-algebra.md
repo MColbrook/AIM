@@ -1,8 +1,8 @@
 # 899. Does local reflexivity force exactness for a C*-algebra?
 
 **Area:** Operator algebras and functional analysis
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -25,12 +25,19 @@ Exactness governs whether tensoring by $`A`$ preserves quotient structure. An af
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims a reduced group C*-algebra which is ordinarily locally reflexive and nonexact.
+
+[Claimed proof](https://arxiv.org/abs/2612.04945v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/899-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The new 26 October 2026 Dong-Dong preprint proves the implication for reduced C-star-algebras of specified wreath products and explicitly calls this partial. It provides non-locally-reflexive nonexact examples, not locally reflexive nonexact counterexamples or a theorem for every C-star-algebra.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The new 26 October 2026 Dong-Dong preprint proves the implication for reduced C-star-algebras of specified wreath products and explicitly calls this partial. It provides non-locally-reflexive nonexact examples, not locally reflexive nonexact counterexamples or a theorem for every C-star-algebra.
 
@@ -39,7 +46,6 @@ Additional comparison sources: [comparison source 1](https://arxiv.org/abs/2610.
 Pisier's Remark 18.20 poses this implication for $`C^*`$-algebras, while noting that it fails for arbitrary operator spaces. Peterson's May 2026 list still asks exactly the $`C^*`$-algebra question. Searches through 23 October 2026 found no later matching proof, counterexample or announcement. The restricted property-A results and the specialized mapping-system counterexample do not supply one. No equivalent AIM or admitted FURTHER page was found. The [audit](../FURTHER_problems/_tracking/local-reflexivity-exactness-coordinator-audit-2026-10-23.json) records the exact source passage, later scope comparisons and search limits.
 
 The 26 October 2026 preprint of P. Dong and Z. Dong establishes local reflexivity/exactness equivalence for the stated reduced wreath-product algebras. Its abstract explicitly describes this as a partial affirmative answer; it leaves arbitrary C*-algebras outside that class.
-
 
 ## Collection provenance
 

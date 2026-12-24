@@ -2,9 +2,9 @@
 
 **Area:** Boolean Fourier analysis and quantum query complexity
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-18
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -47,6 +47,14 @@ The acceptance probability of a quantum algorithm making $`T`$ queries to a bina
 6. Nathan Keller and Ohad Klein, *Quantum speedups need structure*, [arXiv:1911.03748](https://arxiv.org/abs/1911.03748). The November 2019 proof claim was withdrawn in version 2 on December 2, 2019; see the authors' correction notice.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.1 claims a polynomial lower bound on the largest influence of a bounded Boolean-cube polynomial.
+
+[Claimed proof](https://arxiv.org/abs/2611.09773v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/327-review.md)
+
+### Earlier status review (2026-09-18)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

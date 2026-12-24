@@ -1,8 +1,8 @@
 # 958. Can ACF blow-up slopes vary while the interface normal stays fixed?
 
 **Area:** Two-phase free boundaries and blow-up limits
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -29,12 +29,19 @@ Blow-ups describe the local geometry and growth of a two-phase interface. The qu
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims a pair with positive limiting ACF product and different subsequential amplitude pairs at a common normal.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/958-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Almost-everywhere blowup uniqueness leaves exceptional points. A rotating normal with fixed slopes does not answer the requested fixed-normal, varying-slope construction.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Almost-everywhere blowup uniqueness leaves exceptional points. A rotating normal with fixed slopes does not answer the requested fixed-normal, varying-slope construction.
 

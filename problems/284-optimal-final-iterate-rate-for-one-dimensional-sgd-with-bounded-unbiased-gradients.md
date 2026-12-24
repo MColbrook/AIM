@@ -1,8 +1,8 @@
 # 284. Optimal final-iterate rate for one-dimensional SGD with bounded unbiased gradients
 
 **Area:** Continuous optimization and stochastic approximation
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -42,6 +42,13 @@ SGD often returns its final parameter value in learning and stochastic optimizat
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The theorem claims the requested final-iterate error of order $`T^{-1/2}`$ in dimension one with bounded conditional noise.
+
+[Claimed proof](https://arxiv.org/abs/2611.27922v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/284-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The latest 2026 one-dimensional SGD paper explicitly says its logarithmic counterexamples use gradients of size sqrt(T) and do not settle uniformly almost-surely bounded gradients. Its iid additive-noise positive theorem, deterministic results, smooth interpolation and different schedules do not cover arbitrary adapted bounded oracles with the specified constant step.
 
@@ -58,7 +65,7 @@ A generic $`O(\log T/\sqrt T)`$ upper bound leaves the proposed gap. Taking $`F_
 No matching complete resolution was located in the recorded bounded searches. The [source/model review](../FURTHER_problems/_tracking/parallel/complex-bayesian/bounded-gradient-1d-last-sgd-review.json), [independent selected audit](../FURTHER_problems/_tracking/parallel/rough-filtering/cross-bounded-gradient-1d-sgd-review.json), [semantic comparison](../FURTHER_problems/_tracking/sgd-bounded-oracle-duplicates-review-2026-10-19.json), [catalogue comparison](../FURTHER_problems/_tracking/sgd-bounded-oracle-catalogue-review-2026-10-19.json) and [coordinator review](../FURTHER_problems/_tracking/sgd-bounded-oracle-coordinator-review-2026-10-19.json) record their extent and limitations. These are AI checks, not human peer review.
 
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The latest 2026 one-dimensional SGD paper explicitly says its logarithmic counterexamples use gradients of size sqrt(T) and do not settle uniformly almost-surely bounded gradients. Its iid additive-noise positive theorem, deterministic results, smooth interpolation and different schedules do not cover arbitrary adapted bounded oracles with the specified constant step.
 

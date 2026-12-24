@@ -1,8 +1,8 @@
 # 698. Brown–Shields cyclicity in the classical Dirichlet space
 
 **Area:** Complex analysis, potential theory and operator theory
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -47,10 +47,17 @@ The question seeks a boundary criterion for approximation by polynomial multiple
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The preprint claims an outer classical Dirichlet-space function with a capacity-zero boundary zero set that is not cyclic.
+
+[Claimed proof](https://arxiv.org/abs/2611.16997v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/698-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The current weighted Dirichlet-space papers have additional space, measure or zero-set hypotheses. They do not settle Brown-Shields cyclicity for arbitrary outer functions in the classical Dirichlet space with radial zero set of logarithmic capacity zero.
 

@@ -2,9 +2,9 @@
 
 **Area:** Relativistic quantum matter; self-gravitating waves
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-11-03
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -34,6 +34,14 @@ The model balances relativistic kinetic energy and Newtonian attraction. Uniquen
 2. Pan Chen and Xiaoyu Zeng, [A new proof of uniqueness of ground state for pseudo-relativistic Hartree equation](https://arxiv.org/abs/2608.08493), preprint, 9 August 2026. Section 1, equations (1.1)–(1.3) and the paragraph before (1.4), explicitly retain the full conjecture; Theorem 1.1 concerns the nonrelativistic regime.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims uniqueness, modulo the model symmetries, of the fixed-mass pseudo-relativistic Hartree ground state at every mass below the critical stellar mass.
+
+[Claimed proof](https://arxiv.org/abs/2611.22155v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/201-review.md)
+
+### Earlier status review (2026-11-03)
 
 **Known cases:** Uniqueness modulo translation and phase is established for sufficiently small positive mass. The September 2026 preprint cited below also announces uniqueness sufficiently close to the critical mass from below.
 

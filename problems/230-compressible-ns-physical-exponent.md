@@ -2,9 +2,9 @@
 
 **Area:** Viscous compressible gas dynamics
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -46,6 +46,14 @@ The pressure exponent $`7/5`$ is the classical diatomic-gas value. General finit
 - Mária Lukáčová-Medvid’ová and Andreas Schömer, [*Existence of dissipative solutions to the compressible Navier–Stokes system with potential temperature transport*](https://doi.org/10.1007/s00021-022-00713-3) (2022), §1, paragraph beginning with the simpler barotropic model: explicit unresolved range $`\gamma\leq3/2`$ for standard weak solutions.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims global finite-energy renormalized weak solutions on the three-torus at all adiabatic exponents greater than $`4/3`$.
+
+[Claimed proof](https://arxiv.org/abs/2611.25843v2) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/230-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

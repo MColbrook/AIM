@@ -1,8 +1,8 @@
 # 1029. An asymptotic Courant bound for boundary nodal domains
 
 **Area:** Spectral geometry and elliptic boundary problems
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -54,12 +54,19 @@ Steklov modes describe stationary fields whose normal flux is proportional to th
 
 ## Status review
 
+### Reviewed result (2026-12-24)
+
+On the Euclidean annulus with inner radius $`1/2`$ and outer radius 1, every real Steklov eigenbasis has boundary nodal count-to-index limit superior $`4/3`$.
+
+[Resolution](https://doi.org/10.5281/zenodo.24585439) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/1029-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The geometry and potential remain fixed and the target is an asymptotic boundary nodal count. Finite-index examples over varying geometries and interior Courant bounds do not settle this boundary limsup.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The geometry and potential remain fixed and the target is an asymptotic boundary nodal count. Finite-index examples over varying geometries and interior Courant bounds do not settle this boundary limsup.
 

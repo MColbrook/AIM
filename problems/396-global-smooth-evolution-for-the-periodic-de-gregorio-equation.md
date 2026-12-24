@@ -1,8 +1,8 @@
 # 396. Global smooth evolution for the periodic De Gregorio equation
 
 **Area:** Nonlocal transport and mathematical fluid dynamics
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -39,6 +39,13 @@ The model isolates the competition between transport and vortex stretching. Unde
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.1 claims a unique global smooth solution for every smooth real periodic datum.
+
+[Claimed proof](https://hexagonmath.org/2612.05437v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/396-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The current periodic smooth-data De Gregorio problem is broader than symmetry/sign classes. Instability of excited states, lower-regularity periodic blowup and real-line self-similar profiles do not resolve arbitrary smooth data on the circle.
 
@@ -55,7 +62,7 @@ Independent review and all-status AIM/FURTHER comparisons found no equivalent en
 [Coordinator review](../FURTHER_problems/_tracking/de-gregorio-circle-coordinator-review-2026-10-23.json) · [Duplicate review](../FURTHER_problems/_tracking/de-gregorio-circle-duplicate-review-2026-10-23.json) · [Independent review](../FURTHER_problems/_tracking/arxiv2703-De-Gregorio-independent-peer-audit-2026-10-23.json).
 
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The current periodic smooth-data De Gregorio problem is broader than symmetry/sign classes. Instability of excited states, lower-regularity periodic blowup and real-line self-similar profiles do not resolve arbitrary smooth data on the circle.
 

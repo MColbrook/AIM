@@ -2,9 +2,9 @@
 
 **Area:** Statistical estimation and information theory
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-24
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -38,6 +38,14 @@ The curve records the optimal denoising error at every signal-to-noise ratio. Id
 2. M. Ledoux, [Differentials of entropy and Fisher information along heat flow: A brief review of some conjectures](https://perso.math.univ-toulouse.fr/ledoux/files/2019/10/IEEE.pdf), *IEEE Transactions on Information Theory* **62**(6) (2016), 3353–3361. Section VI, Corollary 8.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims two centered laws of variance one with identical MMSE curves at all positive signal-to-noise ratios and distinct laws even after reflection.
+
+[Claimed proof](https://arxiv.org/abs/2612.27963v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/563-review.md)
+
+### Earlier status review (2026-09-24)
 
 **Known cases:** Cumulant methods prove identification under additional restrictions. In [1, Theorem 2.15], a symmetric moment-determinate $`X`$ with strictly positive even cumulants is identified among centered competitors with moments of every order. Theorem 2.17 covers alternating even-cumulant signs when the competitor has matching fourth-cumulant sign. These include the uniform and Rademacher examples under the stated competitor restriction.
 

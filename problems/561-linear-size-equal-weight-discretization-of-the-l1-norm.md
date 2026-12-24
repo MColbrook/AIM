@@ -1,8 +1,8 @@
 # 561. Linear-size equal-weight discretization of the L1 norm
 
 **Area:** Approximation theory and numerical analysis
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -35,12 +35,20 @@ Equal-weight evaluations provide a simple quadrature rule for estimating integra
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The theorem claims a linear-size equal-weight sample for $`L^1`$ discretization under the stated Nikolskii bound.
+
+[Claimed proof](https://arxiv.org/abs/2612.13781v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/561-review.md)
+
+### Earlier status review (2026-10-30)
+
 Reviewed 18 October 2026. This is the L1, equal-weight, Nikol’skii-controlled instance of the older survey’s discretization programme, with the linear dependence on $`KN`$ asked explicitly in the current survey. The cited 2023 result retains a logarithmic factor. Current Orlicz-norm results inspected here retain logarithmic overhead or give one-sided inequalities; neither establishes this two-sided L1 assertion. Arbitrary-weight rules, arbitrary linear embeddings and the L2 theorem do not meet its requirements.
 
 The older survey’s unrestricted supremum over all measures and spaces has a rare-atom obstruction. That construction has an unbounded concentration constant and does not settle the displayed question with its stated dependence on $`K`$. The final 2026 survey’s problem statement was checked on 27 October 2026; this is a reference update, without a full comparison of its 42 pages. The final 2022 and 2023 journal editions have not been fully compared with the selected preprints. The [independent selected-primary audit](../FURTHER_problems/_tracking/parallel/continuum/cross-nikolskii-l1-linear-discretization-review.json), [catalogue comparison](../FURTHER_problems/_tracking/parallel/complex-bayesian/nikolskii-l1-prove2-0174-review.json) and [coordinator review](../FURTHER_problems/_tracking/nikolskii-l1-coordinator-review-2026-10-18.json) passed at their recorded extents. The checks preserve the stated model and version limits; they do not certify every referenced proof.
 
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The October 2026 survey retains removal of the logarithmic overhead for p<2. Uniform-norm hyperbolic-cross discretization, weighted rules and L2 sparsification are not the two-sided equal-weight L1 statement under the stated Nikolskii bound.
 

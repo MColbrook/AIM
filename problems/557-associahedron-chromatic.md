@@ -2,9 +2,9 @@
 
 **Area:** Discrete and computational geometry
 
-**Status:** 🔵 OPEN
+**Status:** ✅ SOLVED
 
-**Last checked:** 2026-09-24
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -28,6 +28,14 @@ The graph describes local moves between triangulations and rotations of binary s
 2. D. R. Wood, [Chromatic number of associahedron](https://www.openproblemgarden.org/op/chromatic_number_of_associahedron), author-posted conjecture, 2015, updated 2019.
 
 ## Status review
+
+### Reviewed result (2026-12-24)
+
+Every associahedron in the problem has a proper colouring with at most 12 colours.
+
+[Resolution](https://arxiv.org/abs/2611.05323v1) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/557-review.md)
+
+### Earlier status review (2026-09-24)
 
 The logarithmic upper bound $`\chi(A_n)=O(\log n)`$ is proved in [1]. Its introduction states that no lower bound growing with $`n`$ is known and records $`\chi(A_{10})\ge4`$. The solved logarithmic upper-bound conjecture is distinct from the unboundedness question in [2]. Facet colorings of generalized associahedra concern another graph.
 

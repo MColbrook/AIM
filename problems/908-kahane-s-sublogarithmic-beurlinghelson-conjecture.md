@@ -1,8 +1,8 @@
 # 908. Kahane's sublogarithmic Beurling–Helson conjecture
 
 **Area:** Harmonic analysis and Wiener-algebra composition operators
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -35,12 +35,19 @@ The question asks how slowly the Fourier-series norm of powers of a circle map m
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The theorem claims that a continuous unimodular circle function whose powers have sublogarithmic Wiener norm is a single character times a constant.
+
+[Claimed proof](https://arxiv.org/abs/2610.14981v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/908-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The primary current Sanders theorem still assumes O(log-to-the-one-eighth-minus-epsilon) Fourier norm growth, which is stronger than little-o of log. The full sharp sublogarithmic threshold has not been matched by a complete proof or counterexample.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The primary current Sanders theorem still assumes O(log-to-the-one-eighth-minus-epsilon) Fourier norm growth, which is stronger than little-o of log. The full sharp sublogarithmic threshold has not been matched by a complete proof or counterexample.
 

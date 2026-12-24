@@ -2,9 +2,9 @@
 
 **Area:** Mathematical biology / chemotaxis and cross-diffusion
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-18
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -49,6 +49,14 @@ The variables represent a bacterial or cell density and the concentration of a n
 6. Michael Winkler, [*A dimension-independent critical exponent in a nutrient taxis system*](https://arxiv.org/html/2601.05338v1), January 2026 preprint. §1 retains the fully parabolic higher-dimensional gap; Theorem 1.1 instead treats the radial parabolic-elliptic problem (1.7) with Dirichlet signal data.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.1 claims global classical continuation for the signal-consumption model in every dimension.
+
+[Claimed proof](https://arxiv.org/abs/2612.03707v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/324-review.md)
+
+### Earlier status review (2026-09-18)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

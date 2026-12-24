@@ -1,8 +1,8 @@
 # 680. Maximal arclength of polynomial lemniscates in every degree
 
 **Area:** Complex analysis and potential theory
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -35,12 +35,19 @@ This asks for the sharp geometric bound on the boundary length of polynomial sub
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The preprint claims that the lemniscate of $`z^n-1`$ has maximal arclength among all degree-$`n`$ monic complex polynomials.
+
+[Claimed proof](https://arxiv.org/abs/2611.12830v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/680-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Tao proves the maximizer only in sufficiently high degree. The author blog, current problem discussion and computational repository still leave degrees outside the established cases; an initial small-degree certification claim does not cover every remaining degree. Minimal area and shortest-path lemniscate papers answer different questions. No complete all-degree announcement located.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Tao proves the maximizer only in sufficiently high degree. The author blog, current problem discussion and computational repository still leave degrees outside the established cases; an initial small-degree certification claim does not cover every remaining degree. Minimal area and shortest-path lemniscate papers answer different questions. No complete all-degree announcement located.
 

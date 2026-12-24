@@ -1,8 +1,8 @@
 # 975. Sharp disagreement probabilities for coherent forecasts with a fixed prior
 
 **Area:** Probability inequalities and information aggregation
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -36,12 +36,19 @@ The quantity bounds how often two forecasts, formed from different information a
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims an exact formula for the maximum disagreement probability at every fixed prior and threshold, with coherent finite optimizers.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/975-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The complete two-parameter fixed-prior function for arbitrary coherent pairs is needed. Independent-pair results and covariance/power-moment optimization change the feasible class or objective.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The complete two-parameter fixed-prior function for arbitrary coherent pairs is needed. Independent-pair results and covariance/power-moment optimization change the feasible class or objective.
 

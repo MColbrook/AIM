@@ -1,8 +1,8 @@
 # 886. Uniform finite-ensemble accuracy under detectability
 
 **Area:** Nonlinear filtering and data assimilation
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -64,12 +64,19 @@ An ensemble filter weights noisy observations using a sample covariance. A unifo
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims a uniform mean-square error of order $`1/N`$ for the square-root ensemble Kalman–Bucy filter with positive process noise under detectability.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/886-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The 2026 detectable mean-field theorem has no finite ensemble sampling error. Discrete-generation or localized-filter theorems change the dynamics or time horizon. Existing mean-error estimates need stronger stability/full-observation restrictions than detectability of the original continuous square-root particle model.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The 2026 detectable mean-field theorem has no finite ensemble sampling error. Discrete-generation or localized-filter theorems change the dynamics or time horizon. Existing mean-error estimates need stronger stability/full-observation restrictions than detectability of the original continuous square-root particle model.
 

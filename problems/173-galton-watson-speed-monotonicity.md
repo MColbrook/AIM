@@ -2,9 +2,9 @@
 
 **Area:** Transport on random branching networks
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -26,6 +26,14 @@ The question tests whether a stronger bias against outward motion necessarily re
 - [He Song, Longmin Wang and Kainan Xiang, *The speed of a biased walk on a Galton–Watson tree without leaves is monotonic for low values of bias* (2025)](https://www.cambridge.org/core/product/identifier/S002190022400113X/type/journal_article), restricted-bias progress.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The manuscript claims strict decrease of the speed with parent bias throughout the transient range for every leafless offspring law with finite mean greater than one.
+
+[Claimed proof](https://hexagonmath.org/2611.00820v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/173-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Known cases:** The cited 2025 theorem proves speed monotonicity on a restricted interval of low bias values.
 

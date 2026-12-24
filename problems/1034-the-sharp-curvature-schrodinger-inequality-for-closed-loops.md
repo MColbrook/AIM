@@ -1,8 +1,8 @@
 # 1034. The sharp curvature Schrödinger inequality for closed loops
 
 **Area:** Spectral geometry and elastic loops
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-11-03
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -35,13 +35,21 @@ This operator arises when determining the tension in a dynamical elastic loop. T
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The theorem claims the sharp first eigenvalue of the curvature Schrödinger operator on a closed curve and the oval equality family.
+
+[Claimed proof](https://arxiv.org/abs/2611.31665v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/1034-review.md)
+
+### Earlier status review (2026-11-03)
+
 **Known cases:** The circle and the known oval family attain one. The new universal bound is $`\lambda_1(H_\gamma)\ge C_0>0.96221`$ for the full smooth closed spatial-curve class, with a reproducible outward-rounded certificate. Thus $`C_0\le\inf_\gamma\lambda_1(H_\gamma)\le1`$.
 
 **Remaining target:** Raise the universal lower bound to one for every smooth closed spatial curve of length $`2\pi`$, or construct a counterexample. No optimality claim is made for the new bound.
 
 **Reviewed result, 2026-11-03:** A certified universal lower bound greater than 0.96221 holds for the curvature operator on the full smooth closed-curve class. The [manuscript](../research/solutions/1034-ovals-certified-lower-bound/aim1034.pdf) and [individual audit](../research/solution_reviews/2026-11-03-spectral-batch/1034-review.md) record the proof, checked references and exact target comparison. Review was performed by Codex (AI).
 
-### Earlier status check, 2026-10-30
+#### Earlier status check, 2026-10-30
 
 The earlier review concerned the conjectured constant one for all smooth closed spatial curves, with no convexity restriction. The September 2026 near-sharp estimate remains below one; planar convex verification notebooks and one-dimensional Lieb-Thirring constants do not prove this full geometric assertion.
 

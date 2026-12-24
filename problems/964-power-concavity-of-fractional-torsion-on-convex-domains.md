@@ -1,8 +1,8 @@
 # 964. Power concavity of fractional torsion on convex domains
 
 **Area:** PDEs, fluids and materials
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -48,12 +48,19 @@ The function $`u_D(x)`$ is the expected exit time from $`D`$ for an isotropic sy
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.1 claims concavity of the $`1/\alpha`$ power of the restricted fractional torsion function for every order $`0<\alpha<2`$.
+
+[Claimed proof](https://arxiv.org/abs/2612.16891v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/964-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The half-Laplacian announcement covers alpha=1, explicitly excluded here. The eigenfunction equation and local p-Laplace concavity results are different; the two non-half fractional torsion regimes remain unaddressed in the matching results.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The half-Laplacian announcement covers alpha=1, explicitly excluded here. The eigenfunction equation and local p-Laplace concavity results are different; the two non-half fractional torsion regimes remain unaddressed in the matching results.
 

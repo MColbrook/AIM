@@ -2,9 +2,9 @@
 
 **Area:** Convex geometry / geometric design
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -26,6 +26,14 @@ Constant-width bodies can rotate between parallel supports at a fixed separation
 2. R. Hynd, *The density of Meissner polyhedra* (2024), [Geometriae Dedicata](https://doi.org/10.1007/s10711-024-00933-z), main approximation theorem. Gives Hausdorff approximation within the class of constant-width bodies.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims that the unit-width Meissner tetrahedra give the minimum volume and exhaust the minimizers up to congruence.
+
+[Claimed proof](https://hexagonmath.org/2612.01390v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/242-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

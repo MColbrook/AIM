@@ -2,9 +2,9 @@
 
 **Area:** Differential geometry / shell kinematics
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -26,6 +26,14 @@ This is an idealized question about whether a smooth closed shell can change sha
 2. R. Connelly, *Rigidity* (1993), in *Handbook of Convex Geometry*, pp. 223–271, [chapter](https://doi.org/10.1016/B978-0-444-89596-7.50012-2). Background on rigidity, flexible polyhedra, and the smooth problem.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims a smooth family of isometric embeddings of a closed sphere into three-space with noncongruent images.
+
+[Claimed proof](https://hexagonmath.org/2611.00534v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/249-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

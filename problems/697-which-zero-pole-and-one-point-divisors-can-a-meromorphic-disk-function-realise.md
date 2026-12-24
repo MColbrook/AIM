@@ -1,8 +1,8 @@
 # 697. Which zero, pole and one-point divisors can a meromorphic disk function realise?
 
 **Area:** Complex analysis and potential theory
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -22,12 +22,19 @@ The paper links this interpolation question to avoiding graphs of rational funct
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The manuscript claims a necessary and sufficient polynomial feasibility criterion for every finite triple of prescribed zero, pole and one-point divisors in the disk.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/697-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The original Bergweiler-Eremenko interpolation problem asks for a criterion for every finite triple of zero, pole and one-point divisors. Special two-point configurations, Goldberg constant estimates and radial-value problems do not give such a characterization.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The original Bergweiler-Eremenko interpolation problem asks for a criterion for every finite triple of zero, pole and one-point divisors. Special two-point configurations, Goldberg constant estimates and radial-value problems do not give such a characterization.
 

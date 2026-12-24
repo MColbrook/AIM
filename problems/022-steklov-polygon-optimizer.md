@@ -2,9 +2,9 @@
 
 **Area:** Boundary spectral optimization
 
-**Status:** 🟡 PARTIAL
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-11-03
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -28,6 +28,14 @@ Steklov modes describe a membrane with mass concentrated on its boundary and the
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims that the regular polygon uniquely maximizes the perimeter-normalized first positive Steklov eigenvalue among simple polygons with at most the prescribed number of sides.
+
+[Claimed proof](https://arxiv.org/abs/2611.32028v2) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/022-review.md)
+
+### Earlier status review (2026-11-03)
+
 **Known cases:** The existing triangle theorem remains recorded in the [triangle solution package](../research/solutions/022-steklov-triangle/PROOF.md). In addition, the square uniquely maximizes the first positive Steklov eigenvalue among all nondegenerate parallelograms of a fixed perimeter.
 
 **Remaining target:** The regular-polygon comparison and its equality characterization remain open for arbitrary convex polygons with at most $`n`$ sides when $`n\ge4`$, including non-parallelogram quadrilaterals.
@@ -36,7 +44,7 @@ Steklov modes describe a membrane with mass concentrated on its boundary and the
 
 **Review (2026-10-02):** [Independent Codex AI audit](../research/solution_reviews/2026-10-02-active-prs/022-triangles-review.md) of [PR #20](https://github.com/MColbrook/AIM/pull/20), including fresh certificate reproduction and additional checks. This is not human peer review or proof-assistant verification. The audit records a minor arithmetic-precision documentation correction.
 
-### Previous status review
+#### Previous status review
 
 **Literature check:** Open in cited literature; no later resolution located.
 

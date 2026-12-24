@@ -1,8 +1,8 @@
 # 1066. Can a smooth boundary wavemaker extinguish every compactly supported KdV wave on the half-line?
 
 **Area:** Nonlinear waves, fluids and kinetic equations
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -32,12 +32,19 @@ The boundary value represents a wavemaker at one end of a long canal. An affirma
 
 ## Status review
 
+### Reviewed result (2026-12-24)
+
+For any nonzero nonnegative smooth compactly supported initial wave on the right half-line, exact extinction by a smooth compactly supported Dirichlet control is impossible at every finite time.
+
+[Resolution](https://doi.org/10.5281/zenodo.24585439) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/1066-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** All compactly supported smooth data must be extinguished with compactly supported smooth control. The May 2026 right-half-line result assumes small data and weaker Sobolev boundary controls; finite-interval and linear results do not cover it.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 All compactly supported smooth data must be extinguished with compactly supported smooth control. The May 2026 right-half-line result assumes small data and weaker Sobolev boundary controls; finite-interval and linear results do not cover it.
 

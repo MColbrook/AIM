@@ -1,8 +1,8 @@
 # 712. Characterize the Bloch-norm closure of bounded analytic functions
 
 **Area:** Complex analysis and potential theory
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -34,12 +34,19 @@ The answer would identify exactly which Bloch functions can be approximated by b
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims a necessary and sufficient membership criterion for the Bloch-norm closure of bounded analytic functions.
+
+[Claimed proof](https://arxiv.org/abs/2612.09239v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/712-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Finite Hardy-exponent and BMO closure characterizations do not cover H-infinity. The Limani-Nicolau weight counterexample refutes a proposed characterization rather than supplying the missing general one.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Finite Hardy-exponent and BMO closure characterizations do not cover H-infinity. The Limani-Nicolau weight counterexample refutes a proposed characterization rather than supplying the missing general one.
 

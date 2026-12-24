@@ -2,9 +2,9 @@
 
 **Area:** Discrete dynamics and formal verification
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-17
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -40,6 +40,14 @@ Exact reachability is a basic verification task for systems updated at discrete 
 7. Ruiwen Dong and Doron Shafrir, *Skolem-Mahler-Lech in rings of positive characteristic: a shorter proof and a multi-dimensional generalization*, [arXiv:2609.03127](https://arxiv.org/abs/2609.03127), preprint, v1 (September 2, 2026). §1.3 and Theorems 1.5–1.6. Further status corroboration and a higher-dimensional result that retains a positive-characteristic hypothesis.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The paper claims a terminating algorithm that computes every zero index of an arbitrary integer linear recurrence as a finite set and finitely many progressions.
+
+[Claimed proof](https://arxiv.org/abs/2612.20482v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/316-review.md)
+
+### Earlier status review (2026-09-17)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

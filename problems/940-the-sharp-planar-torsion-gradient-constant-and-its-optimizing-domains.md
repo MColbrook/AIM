@@ -1,8 +1,8 @@
 # 940. The sharp planar torsion-gradient constant and its optimizing domains
 
 **Area:** Elliptic PDE and convex shape optimization
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -40,12 +40,19 @@ In Saint-Venant torsion, this gradient measures shear stress in a beam cross sec
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims the sharp planar torsion gradient coefficient and a unique extremizing shape up to similarity.
+
+[Claimed proof](https://arxiv.org/abs/2612.19668v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/940-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The exact area-normalized constant and all optimizers are still required. October 2026 existence and symmetry results, perimeter-normalized statements and optimality among ellipses do not determine this.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The exact area-normalized constant and all optimizers are still required. October 2026 existence and symmetry results, perimeter-normalized statements and optimality among ellipses do not determine this.
 

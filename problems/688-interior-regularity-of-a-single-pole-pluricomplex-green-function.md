@@ -1,8 +1,8 @@
 # 688. Interior regularity of a single-pole pluricomplex Green function
 
 **Area:** Complex analysis and potential theory
-**Status:** 🔵 OPEN
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -25,8 +25,15 @@ The Green function is a fundamental singular potential for the complex Monge–A
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
 
-### Online recheck, 2026-10-30
+The paper claims smooth strictly pseudoconvex domains in which the single-pole Green function fails to be twice continuously differentiable at an interior point away from its pole.
+
+[Claimed proof](https://hexagonmath.org/2612.00645v2) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/688-review.md)
+
+### Earlier status review (2026-10-30)
+
+#### Online recheck, 2026-10-30
 
 The target requires an interior failure of C2 regularity away from a single pole on a smooth strictly pseudoconvex domain. Two-pole bidisc examples, failures at the boundary and examples requiring only C2 rather than smooth boundary do not match. The indexed Pome page could not be fetched; its description alone is not treated as a counterexample.
 

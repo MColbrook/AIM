@@ -2,9 +2,9 @@
 
 **Area:** Stochastic chemical kinetics
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -20,6 +20,14 @@ This would guarantee equilibrium distributions for broad chemical and biochemica
 - [Chuang Xu, *Exponential ergodicity of first order endotactic stochastic reaction systems* (2026)](https://arxiv.org/abs/2601.00176), introductory conjectures and Theorem C.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+Two preprints claim nonexplosion and positive recurrence for every finite weakly reversible mass-action network and every positive choice of rate constants.
+
+[Claimed proof](https://arxiv.org/abs/2611.32819) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/272-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

@@ -2,9 +2,9 @@
 
 **Area:** Soap films and interfacial energy
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -28,6 +28,14 @@ This is the minimum amount of soap film needed to separate four trapped gas volu
 - Emanuel Milman and Joe Neeman, [*The Structure of Isoperimetric Bubbles on $`\mathbb R^n`$ and $`\mathbb S^n`$*](https://arxiv.org/abs/2205.09102) (2022 preprint; 2025 publication), main theorem and the standard-partition definition: proofs for a range that includes three bubbles in $`\mathbb R^3`$ and four in $`\mathbb R^4`$.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.2 claims standard-cluster perimeter minimization and its equality case for four prescribed chambers in Euclidean three-space.
+
+[Claimed proof](https://arxiv.org/abs/2612.13811v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/236-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

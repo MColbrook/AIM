@@ -1,8 +1,8 @@
 # 769. A planar compact set with full projections and a nowhere dense triple sum
 
 **Area:** Geometry and topology
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -34,12 +34,19 @@ The question tests how much additive thickness is forced by complete information
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims a compact set in the unit square that meets every affine line crossing the square and has a nowhere-dense threefold sum.
+
+[Claimed proof](https://doi.org/10.5281/zenodo.24585439) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/769-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The original compact full-projection construction gives a nowhere-dense double sum. The fixed planar triple sum and exact full-square projections are stronger; higher-dimensional lifts and merely nonempty-interior projections do not settle it.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The original compact full-projection construction gives a nowhere-dense double sum. The fixed planar triple sum and exact full-square projections are stronger; higher-dimensional lifts and merely nonempty-interior projections do not settle it.
 

@@ -1,8 +1,8 @@
 # 828. Can bounded complementary components of balls be controlled uniformly under nonnegative Ricci curvature?
 
 **Area:** Geometric analysis and Riemannian geometry
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** ✅ SOLVED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -25,12 +25,19 @@ The authors cite a sufficient condition of Minerbe: together with nonnegative Ri
 
 ## Status review
 
+### Reviewed result (2026-12-24)
+
+There is no radius factor depending only on dimension, even for complete three-manifolds with positive sectional curvature and positive asymptotic volume ratio.
+
+[Resolution](https://doi.org/10.5281/zenodo.24585439) · [Independent AI audit](../research/solution_reviews/2026-12-24-literature-sweep/828-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Minerbe requires reverse volume growth with an exponent greater than one and obtains a constant depending on that data. One-endedness alone does not control depths of bounded complementary components by a dimension-only factor. No matching unrestricted result was located.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Minerbe requires reverse volume growth with an exponent greater than one and obtains a constant depending on that data. One-endedness alone does not control depths of bounded complementary components by a dimension-only factor. No matching unrestricted result was located.
 

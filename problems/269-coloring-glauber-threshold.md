@@ -2,9 +2,9 @@
 
 **Area:** Antiferromagnetic spin systems and constrained sampling
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -20,6 +20,14 @@ Proper colorings are zero-temperature antiferromagnetic Potts states and models 
 - [Xiaoyu Chen and Kuikui Liu, *A Spectral Local-to-Global Principle for Spin Systems on Graphs with Girth At Least Five* (26 August 2026)](https://arxiv.org/abs/2608.25491), Introduction and Theorem 1.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+Theorem 1 claims a uniform polynomial spectral gap and worst-start mixing bound for proper-colouring heat-bath dynamics with at least two spare colours.
+
+[Claimed proof](https://hexagonmath.org/2612.00325v2) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/269-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

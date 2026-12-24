@@ -1,8 +1,8 @@
 # 890. Local reflexivity of the maximal operator space on bounded operators
 
 **Area:** Operator spaces and functional analysis
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -40,12 +40,19 @@ Banach-space local reflexivity approximates finite-dimensional pieces of a bidua
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims that the maximal operator-space structure on $`B(\ell_2)`$ fails local reflexivity for every finite bound.
+
+[Claimed proof](https://arxiv.org/abs/2612.04769v2) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/890-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Pisier-Roydor v2 introduces maximally bounded maps and maximal tensor norms. Its maximal local-reflexivity statements do not prove completely bounded approximations for MAX(B(H)) with a uniform finite constant. Ordinary operator-space local reflexivity and this new mb notion remain distinct.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Pisier-Roydor v2 introduces maximally bounded maps and maximal tensor norms. Its maximal local-reflexivity statements do not prove completely bounded approximations for MAX(B(H)) with a uniform finite constant. Ordinary operator-space local reflexivity and this new mb notion remain distinct.
 

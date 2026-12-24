@@ -1,8 +1,8 @@
 # 925. Does the infinite-variable Hardy space have a Schauder basis?
 
 **Area:** Function spaces, harmonic analysis and Dirichlet series
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -35,12 +35,19 @@ The question asks whether all analytic functions in this infinite-variable space
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+Theorem 1.2 claims a Schauder basis in the Hardy space $`\mathcal H^1`$ of Dirichlet series.
+
+[Claimed proof](https://arxiv.org/abs/2611.20559v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/925-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** Any Schauder basis in infinite-variable H1 is requested. Finite-variable, p>1, Markushevich and Frechet-space basis results have different conclusions. No matching general endpoint announcement found.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 Any Schauder basis in infinite-variable H1 is requested. Finite-variable, p>1, Markushevich and Frechet-space basis results have different conclusions. No matching general endpoint announcement found.
 

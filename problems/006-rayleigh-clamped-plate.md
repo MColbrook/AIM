@@ -2,9 +2,9 @@
 
 **Area:** Elasticity and fourth-order spectra
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-08
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -27,6 +27,14 @@ The biharmonic eigenvalue models the fundamental clamped-plate vibration. The hi
 3. A. Kristály, [Principal frequency of clamped plates on RCD(0,N) spaces: Sharpness, rigidity, and stability](https://doi.org/10.1112/plms.70079), Proceedings of the London Mathematical Society (2025), introduction.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The cited papers claim that the ball minimizes the first clamped-plate eigenvalue in every dimension $`d\ge4`$.
+
+[Claimed proof](https://arxiv.org/abs/2612.19965v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/006-review.md)
+
+### Earlier status review (2026-09-08)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

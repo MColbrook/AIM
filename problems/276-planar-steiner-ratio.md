@@ -2,9 +2,9 @@
 
 **Area:** Geometric network design
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-13
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -20,6 +20,14 @@ The ratio measures how much cable, pipe, or interconnection length can be saved 
 - [Yisi Ke et al., *Towards Solving the Gilbert–Pollak Conjecture via Large Language Models* (2026), revision of 2 September](https://arxiv.org/abs/2601.22365v3), Introduction and lower-bound result.
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+The manuscript proposes a proof of the ratio $`\sqrt3/2`$ for every planar terminal set.
+
+[Claimed proof](https://hexagonmath.org/2612.01790v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/276-review.md)
+
+### Earlier status review (2026-09-13)
 
 **Literature check:** Open in cited literature; no later resolution located.
 

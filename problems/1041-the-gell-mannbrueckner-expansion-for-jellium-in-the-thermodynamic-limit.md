@@ -1,8 +1,8 @@
 # 1041. The Gell-Mann–Brueckner expansion for jellium in the thermodynamic limit
 
 **Area:** Many-body physics, quantum information and wave analysis
-**Status:** 🟡 PARTIAL
-**Last checked:** 2026-10-30
+**Status:** 🟠 SOLUTION CLAIMED
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -28,12 +28,19 @@ The correction quantifies many-body electron correlation beyond the leading kine
 
 ## Status review
 
+### Matching resolution claim (2026-12-24)
+
+The paper claims the high-density expansion through order density, after the thermodynamic limit in spinless jellium.
+
+[Claimed proof](https://hexagonmath.org/2612.03995v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/1041-review.md)
+
+### Earlier status review (2026-10-30)
 
 **Known cases:** The physical fixed Coulomb interaction is considered after the thermodynamic limit. The May 2026 mean-field theorem and author research account explicitly retain the distinction; neither proves these correlation terms in that order of limits.
 
 **Remaining target:** Resolve the full Problem statement with its stated quantifiers and hypotheses; the restricted advances discussed here do not settle that target.
 
-### Online recheck, 2026-10-30
+#### Online recheck, 2026-10-30
 
 The physical fixed Coulomb interaction is considered after the thermodynamic limit. The May 2026 mean-field theorem and author research account explicitly retain the distinction; neither proves these correlation terms in that order of limits.
 

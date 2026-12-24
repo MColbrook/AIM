@@ -2,9 +2,9 @@
 
 **Area:** Nonlinear elliptic PDEs and nonlinear diffusion
 
-**Status:** 🔵 OPEN
+**Status:** 🟠 SOLUTION CLAIMED
 
-**Last checked:** 2026-09-22
+**Last checked:** 2026-12-24
 ## Problem statement
 
 For every integer $`d\ge3`$ and every $`p>2`$, does there exist $`C=C(d,p)`$ such that each weak solution $`u\in W^{1,p}(B_1)`$ of
@@ -31,6 +31,14 @@ The p-Poisson equation models stationary nonlinear conduction and power-law diff
 2. D. J. Araújo, E. V. Teixeira and J. M. Urbano, [A proof of the C-p-prime-regularity conjecture in the plane](https://doi.org/10.1016/j.aim.2017.06.027), *Advances in Mathematics* **316** (2017), 541–553, main theorem; [preprint](https://arxiv.org/abs/1901.03827).
 
 ## Status review
+
+### Matching resolution claim (2026-12-24)
+
+Theorem 1 claims the endpoint gradient Hölder exponent $`1/(p-1)`$ for the $`p$`-Poisson equation in all dimensions.
+
+[Claimed proof](https://hexagonmath.org/2612.01798v1) · [AI scope review](../research/solution_reviews/2026-12-24-literature-sweep/420-review.md)
+
+### Earlier status review (2026-09-22)
 
 **Literature check:** Open in cited literature; no later resolution located.
 
