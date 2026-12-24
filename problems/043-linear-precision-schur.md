@@ -2,9 +2,9 @@
 
 **Area:** Stable algorithms for general eigenproblems
 
-**Status:** ✅ SOLVED
+**Status:** 🏆 LEAN VERIFIED
 
-**Last checked:** 2026-12-23
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -28,13 +28,19 @@ An end-to-end error guarantee at modest precision would make fast Schur computat
 
 ## Status review
 
+### Lean verification (2026-12-24)
+
+Palomar checked the floating-point Schur theorem, including input rounding, joint error probability, and worst-case work and precision bounds. [Pinned Lean proof](https://github.com/MColbrook/logarithmic-precision-schur/blob/6035fb72968d7a5d4cf8e86c92aa3c49d330f9a7/Solution.lean) · [Verification record](../research/solution_reviews/2026-12-24-colbrook-lean/043-review.md)
+
+### Earlier proof and literature reviews
+
 **Publication update (2026-12-23)** — Matthew J. Colbrook's [November 2026 preprint](https://arxiv.org/abs/2611.29923v1), Theorem 1.1, gives the required finite-precision Schur factorization with an explicit quadratic logarithmic factor in the work bound. See the [publication comparison](../research/solution_reviews/2026-12-23-active-prs/043-publication-review.md).
 
 **Resolution (2026-10-02):** Solved in [NLA IE-08](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/e375a6fc0a12df52c4f5a38b53df78b837e1c390/eigenvalues-and-inverse-problems/IE-08/README.md#resolution--2026-09-11). [Complete proof](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/e375a6fc0a12df52c4f5a38b53df78b837e1c390/eigenvalues-and-inverse-problems/IE-08/solution.md) · [Independent review](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/e375a6fc0a12df52c4f5a38b53df78b837e1c390/references/colbrook-additional-2026-09-11/verification/reviews/IE-08-review.md).
 
 Theorem 1 supplies the stated work, precision, probability and residual guarantees, including input rounding and without spectral-gap assumptions. Smaller tolerances cover this entry's full tolerance range. The NLA repository records an independent AI audit; this is not Lean verification.
 
-### Previous status review
+#### Previous status review
 
 **Literature check:** Open in cited literature; no later resolution located
 

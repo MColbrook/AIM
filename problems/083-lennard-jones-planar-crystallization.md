@@ -2,9 +2,9 @@
 
 **Area:** Atomistic materials
 
-**Status:** ✅ SOLVED
+**Status:** 🏆 LEAN VERIFIED
 
-**Last checked:** 2026-11-03
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -38,11 +38,17 @@ The equality would derive the energetic preference for a triangular crystal dire
 
 ## Status review
 
+### Lean verification (2026-12-24)
+
+The pinned proof-project run checked the unrestricted configuration bound, the thermodynamic limit, and equality with the optimal triangular-lattice energy. [Pinned Lean proof](https://github.com/MColbrook/planar-lennard-jones-lean/blob/e42c1d737e9e3074784570fc4bcca81b04350da5/Solution.lean#L32) · [Verification record](../research/solution_reviews/2026-12-24-colbrook-lean/083-review.md)
+
+### Earlier proof and literature reviews
+
 **Resolution update (3 November 2026):** Affirmative proof. Colbrook’s Theorem 1.1 states the lower bound for every unrestricted finite configuration for the same planar 12–6 potential, and proves that finite triangular patches attain the matching bulk limit. This is the energy equality asked here; it does not assert geometric convergence of every minimizing configuration.
 
 [Proof](https://zenodo.org/api/records/23835694/files/lennard_jones.pdf/content) · [Dated statement comparison](../research/solution-status-audit-2026-11-03/lane-a/083.json). The manuscript checksum and theorem scope were checked.
 
-### Earlier status record
+#### Earlier status record
 
 
 **Literature check:** Open in cited literature; no later resolution located.

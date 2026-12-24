@@ -2,9 +2,9 @@
 
 **Area:** Nonlinear inverse problems / electrical materials
 
-**Status:** ✅ SOLVED
+**Status:** 🏆 LEAN VERIFIED
 
-**Last checked:** 2026-11-06
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -31,6 +31,12 @@ The power-law constitutive relation models nonlinear conducting media. The quest
 4. M. J. Colbrook, *Global uniqueness for the weighted p-Calderón problem*, preprint (6 November 2026), Theorem 1.1, p. 2. [Zenodo record](https://zenodo.org/records/24017133), DOI [10.5281/zenodo.24017133](https://doi.org/10.5281/zenodo.24017133). [PDF](https://zenodo.org/api/records/24017133/files/weighted_p_calderon.pdf/content).
 
 ## Status review
+
+### Lean verification (2026-12-24)
+
+Palomar checked uniqueness of arbitrary smooth positive weights from the full weak Dirichlet-to-Neumann map. [Pinned Lean proof](https://github.com/MColbrook/weighted-p-calderon-lean/blob/78d7625e395485f83f9c39059b342c560f76a0f4/PalomarWeightedCalderon/Solution.lean#L35) · [Verification record](../research/solution_reviews/2026-12-24-colbrook-lean/049-review.md)
+
+### Earlier proof and literature reviews
 
 **Resolution:** Colbrook's Theorem 1.1 in reference 4 states a complete affirmative resolution of the original target.
 

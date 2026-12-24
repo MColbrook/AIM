@@ -2,9 +2,9 @@
 
 **Area:** Eigenvalue computation and nonnormal operators
 
-**Status:** ✅ SOLVED
+**Status:** 🏆 LEAN VERIFIED
 
-**Last checked:** 2026-12-23
+**Last checked:** 2026-12-24
 
 ## Problem statement
 
@@ -27,9 +27,15 @@ Controlled eigenvector conditioning and eigenvalue separation enable reliable fa
 
 ## Status review
 
+### Lean verification (2026-12-24)
+
+Palomar checked the deterministic regularisation theorem in the arithmetic-operation model. A reduced tolerance gives the full AIM range. [Pinned Lean proof](https://github.com/MColbrook/lean-spectral-regularisation/blob/104ca447c6b2025c7b3fdd752b3f703b8b76dc88/Solution.lean) · [Verification record](../research/solution_reviews/2026-12-24-colbrook-lean/041-review.md)
+
+### Earlier proof and literature reviews
+
 **Resolution (2026-12-23)** — Matthew J. Colbrook's [*Deterministic regularisation of the nonsymmetric eigenproblem*](https://arxiv.org/abs/2611.28614v2), Theorem 1.1, proves the full arithmetic-operation target. The cost counts unit-cost real field operations and comparisons. [Scope review](../research/solution_reviews/2026-12-23-active-prs/041-publication-review.md).
 
-### Earlier status review
+#### Earlier status review
 
 **Literature check:** Open in cited literature; no later resolution located
 
