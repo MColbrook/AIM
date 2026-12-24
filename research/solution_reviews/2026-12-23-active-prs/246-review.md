@@ -1,0 +1,11 @@
+# AIM 104 and pull request 246
+
+Reviewed 2026-12-23 by OpenAI Codex (AI) at [submitted revision](https://github.com/MColbrook/AIM/pull/246/commits/7cf4293882d50b100b7db91f5983b1eb0f323de2) against the [frozen target](https://github.com/MColbrook/AIM/blob/b2ec0fac559f532fc0ed04fce81deea0ce07c68b/problems/104-does-an-indicator-gabor-basis-force-tiling-and-spectrality.md). See the [submitted proof](../../solutions/104-indicator-gabor/main.pdf).
+
+**Decision** — Solved. A bounded spectral indicator window has a Gabor orthonormal basis and fails the required translation tiling. Since the AIM question asks if both properties must hold, failure of tiling resolves the stated implication. The separate spectrality-only question stays open.
+
+The product argument identifies every point in the first factor with exactly one basis of the overlap multiplicity space. The Fourier matrix supplies its rows, up to conjugation and one common diagonal phase, and its columns supply the spectrum on the first set. The modulation from the second factor recovers the appropriate row phase on each cell. The resulting direct sum map is unitary, so the construction checks completeness as well as orthogonality.
+
+The finite pair uses Zhang's three-layer ingredients. The common spectrum follows by checking the three indicated projections, including cancellation between frequencies differing in the binary index. The common complement fails since the four residue counts would be equal and sum to six. The layer differences force any complement into one layer. The two Chinese remainder maps preserve the pairing, and the second set has exactly the residues needed for the product tile. In the lift to the integer rectangle, either a block sees an exact finite-group tiling or at least one tile crosses its boundary. Double counting such crossings gives the contradiction for the chosen finite copy count. Fubini and a common sampling phase reduce a measurable translation tiling to the impossible discrete tiling. The extra cube factors preserve the counterexample by slicing.
+
+The mathematical audit was performed by AI without human peer review or local Lean verification. The manuscript PDF and LaTeX source are preserved. [Original Gabor question](https://arxiv.org/abs/1711.10560v2) · [Finite spectral-set construction](https://arxiv.org/abs/2607.15632v1).
