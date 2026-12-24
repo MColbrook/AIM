@@ -1,0 +1,22 @@
+{
+  "problem": "AIM 265",
+  "source_revision": "b2ec0fac559f532fc0ed04fce81deea0ce07c68b",
+  "build": "latexmk -pdf -interaction=nonstopmode -halt-on-error manuscript.tex",
+  "files": [
+    {
+      "path": "manuscript.pdf",
+      "purpose": "Complete manuscript",
+      "sha256": "895b8d420e0eb123ee01e698a8a518fc23626d0b419115b5cc7ee0f39adb7ad2"
+    },
+    {
+      "path": "manuscript.tex",
+      "purpose": "Standalone editable LaTeX source",
+      "sha256": "625f884304fa7af720d007c2f6e5fe35ade549c6b074a92ed22e356e1982613c"
+    },
+    {
+      "path": "TARGET_COMPARISON.md",
+      "purpose": "Comparison with the original AIM statement",
+      "sha256": "05c4defcd7f63cdcea92caedf071699e2e7b20930bf7271eb1d254466c8e3639"
+    }
+  ]
+}
