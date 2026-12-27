@@ -4,7 +4,7 @@
 
 **Status:** 🔵 OPEN
 
-**Last checked:** 2026-09-19
+**Last checked:** 2026-12-27
 
 ## Problem statement
 
@@ -44,14 +44,34 @@ The conjecture asks for the sharp worst-case number of slots as a function of th
 5. Eoin Davey, Eoin Hurley, Rémi de Joannis de Verclos, Ross J. Kang and Jan Volec, *Strong edge-colouring via local flag algebras*, [arXiv:2607.17421v1](https://arxiv.org/html/2607.17421v1), submitted July 19, 2026, preprint. §1, Theorems 1.1–1.4 and the note on formal verification; §3, reductions. The displayed HTML typesetting date is August 24; the arXiv submission history supplies the version date.
 6. Ilkyoo Choi, Jaehoon Kim, Alexandr V. Kostochka and André Raspaud, *Strong edge-colorings of sparse graphs with large maximum degree*, European Journal of Combinatorics 67 (2018), 21–39. [Full paper](https://kostochk.web.illinois.edu/docs/submit/ejc18ckr.pdf), §1, definition, conjecture and radio-network application, pp. 21–22.
 7. Daniel W. Cranston, *Strong Edge-Coloring of Cubic Bipartite Graphs: A Counterexample*, [arXiv:2112.01443v1](https://arxiv.org/pdf/2112.01443v1), December 2, 2021. §1, six-part conjecture; §2, Main Theorem and Lemmas 1–2. Published subsequently in Discrete Applied Mathematics 321 (2022), 258–260; locators here refer to the three-page arXiv manuscript.
+8. Qiankun Liu, Shaohui Wang and Zehui Shao, *The Erdős–Nešetřil conjecture for graphs of maximum degree four*, [arXiv:2612.33441v1](https://arxiv.org/pdf/2612.33441v1#page=2), December 20, 2026, preprint. Theorem 3.
+9. Jiawei Cheng and Runze Wang, *The Erdős–Nešetřil conjecture for graphs of large maximum degree*, [arXiv:2612.29989v1](https://arxiv.org/pdf/2612.29989v1#page=1), December 18, 2026, preprint. §1, graph conventions and Theorem 1.2.
 
 ## Status review
 
-**Literature check:** Open in cited literature; no later resolution located.
+**Literature check (2026-12-27).** Two December preprints report the conjectured bounds for simple graphs in separate degree ranges. Liu, Wang and Shao [8, Theorem 3] give 20 colours for maximum degree at most four. Cheng and Wang [9, Theorem 1.2] give the stated even and odd bounds for $`\Delta\ge1275`$. Both results are for simple graphs. The following reduction explains what they give for the multigraph formulation here.
 
-Open in cited literature; no later resolution located as of 2026-09-19. Sources [1–3] explicitly pose the parity-sensitive bound. The review checked current and unrestricted searches for proofs, counterexamples, corrected versions and related formulations.
+**Restoring parallel edges.** Write $`F(\Delta)`$ for the proposed palette size. Keep one edge from each parallel class and strongly colour the resulting simple graph with $`F(\Delta)`$ colours. In the large-degree case the maximum degree may have dropped below the threshold in [9]. Adjoin a disjoint star of degree $`\Delta`$ before applying that theorem and then discard the star.
 
-For the simple-graph case, the published general bound in [4, Theorem 1.6] is $`1.772\Delta^2`$ for sufficiently large $`\Delta`$. The July 2026 preprint [5, Theorem 1.1] reports an improvement to $`1.73\Delta^2`$, again at sufficiently large degree. Both constants exceed $`5/4`$. These simple-graph comparisons do not assert an unverified extension of the newer proofs to multigraphs. At degree four, [2, Theorem 2] gives $`21`$ colours, including for multigraphs; the target is $`20`$.
+Consider a class of $`m\ge2`$ edges joining $`u`$ and $`v`$ in the original graph. Put $`S=(N(u)\cup N(v))\setminus\{u,v\}`$. A restored edge conflicts with its $`m-1`$ parallel copies and otherwise only with edges incident to $`S`$. Thus the total number of its conflicts, including edges yet to be restored, is at most
+
+```math
+m-1+\sum_{w\in S}d(w)\le m-1+2(\Delta-m)\Delta .
+```
+
+No pair of previously coloured edges becomes conflicting, since the retained copy already witnesses any conflict created by the restored edge. Hence we may restore the copies greedily whenever $`m+\sum_{w\in S}d(w)\le F(\Delta)`$ for each repeated pair. Compare the parallel-edge reduction in [2, Lemma 14].
+
+For $`\Delta=4`$ the displayed upper bound is $`31-7m\le17`$. Thus [8] implies the 20-colour bound for **all loopless multigraphs of maximum degree four**. For $`\Delta\ge1275`$, [9] gives the conjectured bound, for example, if every repeated pair has multiplicity at least
+
+```math
+\left\lceil\frac{2\Delta^2-F(\Delta)}{2\Delta-1}\right\rceil .
+```
+
+This sufficient condition imposes no restriction on edges of multiplicity one. The local degree condition can also handle some smaller multiplicities, but it does not cover them all. Neither paper settles the intervening degrees in general.
+
+**Review scope.** This update checks the statements of the two preprints and the reduction above. The proofs of the cited preprints have not been independently verified here. The full problem remains open in the sources checked.
+
+**Earlier evidence (2026-09-19).** Sources [1–3] explicitly pose the parity-sensitive bound. For simple graphs, [4, Theorem 1.6] gives $`1.772\Delta^2`$ at sufficiently large degree, and the July 2026 preprint [5, Theorem 1.1] reports $`1.73\Delta^2`$. At degree four, [2, Theorem 2] gives 21 colours for multigraphs.
 
 The bipartite and random-bipartite theorems in [5] impose additional hypotheses. Its random result holds with probability tending to one for fixed edge density and bounded part-size ratio; that does not cover every finite input. The accompanying [formalization record](https://github.com/rossjkang/localflagalgebras/blob/main/RESULTS.md), §§1 and 4, lists certificate calculations and an external colouring theorem among its remaining assumptions. The code and certificates were not rerun in this review.
 
@@ -59,4 +79,4 @@ The counterexample in [7] refutes a different proposed bound of five colours for
 
 The [evidence record](../research/expansion-2026-09/candidates/strong-edge-colouring.json) records the full scope comparisons, source access limits and finite-order computational claims. This differs from [entry 334](333-list-edge-colouring.md), which uses edge-specific colour lists and only shared-endpoint conflicts, and [entry 338](337-reed-colouring.md), whose bound depends on the degree and clique number of the graph being vertex-coloured. Parity, fixed-degree cases and the equivalent line-graph formulation are one problem family.
 
-A separated adversarial self-pass checked the statement, recent theorem scopes, duplicates and applied interpretation on September 19, 2026. No independent agent or human review is claimed.
+A separated adversarial self-pass checked the statement, recent theorem scopes, duplicates and applied interpretation on September 19, 2026. That check did not include an independent agent or human review.

@@ -1642,7 +1642,7 @@ Adding a batch does not revalidate earlier entries. Counts below include only cu
 | September 2026 expansion — batch 3 | 7 | 2026-09-17 |
 | September 2026 expansion — batch 4 | 4 | 2026-09-18–2026-10-30 |
 | September 2026 expansion — batch 5 | 8 | 2026-09-18–2026-10-13 |
-| September 2026 expansion — batch 6 | 5 | 2026-09-19 |
+| September 2026 expansion — batch 6 | 5 | 2026-09-19–2026-12-27 |
 | September 22 expansion — PDE emphasis | 70 | 2026-09-22–2026-12-24 |
 | September 2026 expansion — remaining accepted drafts | 6 | 2026-09-23–2026-10-13 |
 | Systematic expansion across numerical PDEs, statistics, uncertainty and topology | 88 | 2026-09-23–2026-11-04 |
