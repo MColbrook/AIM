@@ -1,0 +1,230 @@
+$ systemd-run -p MemoryMax=10G -p MemorySwapMax=0 -p Nice=15 --user --quiet --wait --pipe --collect -p 'RestrictAddressFamilies=~AF_UNIX' --working-directory $HOME/.cache/aim397-comparator/tools/.verification-tmp/nla-fresh-proof-m51bej0l/project /usr/bin/env -i PATH=$HOME/.elan/toolchains/leanprover--lean4---v4.33.1/bin:$HOME/.cache/aim397-comparator/shim:$HOME/.cache/aim397-comparator/go/bin:$HOME/.elan/bin:/usr/bin:/bin HOME=$HOME LANG=en_GB.UTF-8 XDG_RUNTIME_DIR=/run/user/1000 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus GIT_TERMINAL_PROMPT=0 GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null LEAN_NUM_THREADS=1 COMPARATOR_BIN=$HOME/.cache/aim397-comparator/tools/.tools/comparator/.lake/build/bin/comparator COMPARATOR_LEAN4EXPORT=$HOME/.cache/aim397-comparator/tools/.tools/lean4export/.lake/build/bin/lean4export COMPARATOR_LANDRUN=$HOME/.cache/aim397-comparator/serial_landrun.py XDG_CACHE_HOME=$HOME/.cache/aim397-comparator/tools/.tools/cache TMPDIR=$HOME/.cache/aim397-comparator/tools/.verification-tmp lake env $HOME/.cache/aim397-comparator/tools/.tools/comparator/.lake/build/bin/comparator comparator.json
+Building Challenge
+✔ [8706/8708] Built AIM397.Definitions (27s)
+⚠ [8707/8708] Built Challenge (5.1s)
+warning: Challenge.lean:19:8: declaration uses `sorry`
+warning: Challenge.lean:24:8: declaration uses `sorry`
+warning: Challenge.lean:33:8: declaration uses `sorry`
+warning: Challenge.lean:41:8: declaration uses `sorry`
+warning: Challenge.lean:47:8: declaration uses `sorry`
+warning: Challenge.lean:54:8: declaration uses `sorry`
+warning: Challenge.lean:59:8: declaration uses `sorry`
+warning: Challenge.lean:67:8: declaration uses `sorry`
+warning: Challenge.lean:74:8: declaration uses `sorry`
+warning: Challenge.lean:83:8: declaration uses `sorry`
+warning: Challenge.lean:90:8: declaration uses `sorry`
+warning: Challenge.lean:96:8: declaration uses `sorry`
+warning: Challenge.lean:100:8: declaration uses `sorry`
+warning: Challenge.lean:106:8: declaration uses `sorry`
+warning: Challenge.lean:116:8: declaration uses `sorry`
+warning: Challenge.lean:128:8: declaration uses `sorry`
+warning: Challenge.lean:137:8: declaration uses `sorry`
+warning: Challenge.lean:143:8: declaration uses `sorry`
+warning: Challenge.lean:150:8: declaration uses `sorry`
+Build completed successfully (8708 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, AIM397.gamma_pos, AIM397.integrand_integrable, AIM397.theorem_A, AIM397.theorem_A', AIM397.theorem_Q, AIM397.theorem_B, AIM397.theorem_C, AIM397.theorem_C_orders, AIM397.theorem_D, AIM397.theorem_M, AIM397.theorem_M', AIM397.theorem_N, AIM397.theorem_N_not_target, AIM397.target_iff_strict, AIM397.target_iff_Linfty, AIM397.sanity_series, AIM397.sanity_shift, AIM397.sanity_strictMono, AIM397.sanity_constants, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+⚠ [8706/8711] Built AIM397.Foundations (9.1s)
+warning: AIM397/Foundations.lean:65:52: Variable name `hα₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hα₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AIM397/Foundations.lean:287:41: Variable name `hα₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hα₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AIM397/Foundations.lean:309:27: Variable name `hα₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hα₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AIM397/Foundations.lean:309:41: Variable name `hα₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hα₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AIM397/Foundations.lean:309:70: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AIM397/Foundations.lean:310:5: Variable name `hq'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8707/8711] Built NonrealZero.Defs (2.8s)
+⚠ [8708/8711] Built AIM397.Isospectral (11s)
+warning: AIM397/Isospectral.lean:222:48: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8709/8711] Built AIM397.Interface (6.9s)
+⚠ [8710/8713] Built AIM397.Assembly (6.9s)
+warning: AIM397/Assembly.lean:183:58: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AIM397/Assembly.lean:198:59: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8711/8713] Built NonrealZero.GammaLaplace (4.2s)
+✔ [8712/8723] Built NonrealZero.Rect (5.1s)
+✔ [8713/8723] Built NonrealZero.Kernel (4.7s)
+✔ [8714/8723] Built NonrealZero.Numerics (9.1s)
+✔ [8715/8726] Built NonrealZero.Phi (13s)
+✔ [8716/8726] Built NonrealZero.Strip (7.3s)
+✔ [8717/8726] Built NonrealZero.Contour (9.7s)
+✔ [8718/8731] Built NonrealZero.Main (8.2s)
+✔ [8719/8731] Built Kernels.Defs (8.6s)
+✔ [8720/8731] Built Kernels.Mittag (6.5s)
+✔ [8721/8731] Built Kernels.Symbols (8.7s)
+✔ [8722/8732] Built Kernels.Conv (14s)
+✔ [8723/8734] Built Kernels.Stieltjes (11s)
+✔ [8724/8734] Built Kernels.Simplex (8.6s)
+✔ [8725/8734] Built BridgeS4.Basics (7.6s)
+✔ [8726/8734] Built Kernels.NegAxis (8.4s)
+✔ [8727/8735] Built Kernels.Asymptotic (22s)
+✔ [8728/8735] Built Kernels.Series (8.2s)
+✔ [8729/8738] Built BridgeS4.TBounded (8.4s)
+⚠ [8730/8738] Built Kernels.Line (8.8s)
+warning: Kernels/Line.lean:66:72: `Set.Infinite.diff` has been deprecated: Use `Set.Infinite.sdiff` instead
+✔ [8731/8738] Built BridgeS4.Fourier (10s)
+✔ [8732/8738] Built BridgeS4.Ell (13s)
+✔ [8733/8738] Built BridgeS4.Powers (6.5s)
+✔ [8734/8738] Built Kernels.Main (4.7s)
+✔ [8735/8738] Built BridgeS4.Finite (6.0s)
+✔ [8736/8738] Built BridgeS4.Bridge (5.4s)
+✔ [8737/8738] Built BridgeS4.Main (4.3s)
+✔ [8738/8747] Built AIM397.Sanity (5.1s)
+✔ [8739/8747] Built S56.Simplex (6.3s)
+✔ [8740/8747] Built S56.Polar (8.9s)
+⚠ [8741/8747] Built S56.Split (8.4s)
+warning: S56/Split.lean:247:32: This simp argument is unused:
+  Nat.add_sub_cancel
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.comp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8742/8748] Built S56.Cut (5.3s)
+✔ [8743/8750] Built S56.Joint (6.1s)
+⚠ [8744/8750] Built S56.Fourier (11s)
+warning: S56/Fourier.lean:133:0: automatically included section variable(s) unused in theorem `AIM397.S56.norm_sym_le`:
+  [IsFiniteMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsFiniteMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8745/8752] Built S56.Density (6.2s)
+✔ [8746/8752] Built S56.XSpace (9.6s)
+✔ [8747/8752] Built S56.Laplace (6.2s)
+✔ [8748/8752] Built S56.HalfPeriod (4.5s)
+⚠ [8749/8752] Built S56.Solve (8.4s)
+warning: S56/Solve.lean:214:13: This simp argument is unused:
+  RCLike.ofReal_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [RCLike.re_to_complex, Complex.ofReal_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8750/8754] Built S56.Sec5 (8.6s)
+✔ [8751/8759] Built S56.Oper (7.8s)
+✔ [8752/8759] Built S56.Omega (12s)
+✔ [8753/8759] Built S56.Semigroup (6.4s)
+✔ [8754/8759] Built S56.EMulti (7.0s)
+⚠ [8755/8759] Built S56.Series (17s)
+warning: S56/Series.lean:95:12: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ℹ [8756/8759] Built S56.Lemma62 (7.4s)
+info: S56/Lemma62.lean:241:13: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [8757/8761] Built S56.Lemma61 (9.9s)
+warning: S56/Lemma61.lean:106:0: automatically included section variable(s) unused in theorem `AIM397.S56.cv_Iio`:
+  [IsFiniteMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsFiniteMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8758/8763] Built S56.Sec6 (6.0s)
+✔ [8759/8766] Built S78.Eval (7.0s)
+⚠ [8760/8766] Built S78.Dense (9.7s)
+warning: S78/Dense.lean:34:2: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: S78/Dense.lean:44:2: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: S78/Dense.lean:53:2: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: S78/Dense.lean:63:2: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8761/8766] Built S78.Trans (7.2s)
+warning: S78/Trans.lean:130:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [8762/8766] Built S78.Fred (8.5s)
+warning: S78/Fred.lean:93:15: `ContinuousLinearMap.add_apply` has been deprecated: Use `_root_.add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `_root_.add_apply x`).
+✔ [8763/8766] Built S78.Ell (7.5s)
+⚠ [8764/8766] Built S78.Compact (21s)
+warning: S78/Compact.lean:90:15: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: S78/Compact.lean:91:6: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+warning: S78/Compact.lean:122:19: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+warning: S78/Compact.lean:123:52: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+warning: S78/Compact.lean:100:6: Unused tactic linter: `beta_reduce` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [8765/8770] Built S78.Main (7.9s)
+✔ [8767/8776] Built S9.Decay (13s)
+✔ [8768/8776] Built S9.Limits (8.0s)
+✔ [8769/8776] Built S9.RLaplace (7.0s)
+✔ [8770/8776] Built S9.Growth (6.7s)
+✔ [8771/8776] Built S9.NegAxis (6.5s)
+✔ [8772/8776] Built S9.Compare (7.4s)
+✔ [8773/8776] Built S9.Main (5.2s)
+✔ [8774/8776] Built AIM397.Final (4.9s)
+✔ [8775/8776] Built Solution (5.5s)
+Build completed successfully (8776 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, AIM397.gamma_pos, AIM397.integrand_integrable, AIM397.theorem_A, AIM397.theorem_A', AIM397.theorem_Q, AIM397.theorem_B, AIM397.theorem_C, AIM397.theorem_C_orders, AIM397.theorem_D, AIM397.theorem_M, AIM397.theorem_M', AIM397.theorem_N, AIM397.theorem_N_not_target, AIM397.target_iff_strict, AIM397.target_iff_Linfty, AIM397.sanity_series, AIM397.sanity_shift, AIM397.sanity_strictMono, AIM397.sanity_constants, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+
+EXIT_STATUS=0

@@ -1,0 +1,14 @@
+$ systemd-run -p MemoryMax=10G -p MemorySwapMax=0 -p Nice=15 --user --quiet --wait --pipe --collect -p 'RestrictAddressFamilies=~AF_UNIX' --working-directory $HOME/.cache/aim397-comparator/tools/.verification-tmp/nla-axiom-n98zcoh_ /usr/bin/env -i PATH=$HOME/.elan/toolchains/leanprover--lean4---v4.33.1/bin:$HOME/.cache/aim397-comparator/shim:$HOME/.cache/aim397-comparator/go/bin:$HOME/.elan/bin:/usr/bin:/bin HOME=$HOME LANG=en_GB.UTF-8 XDG_RUNTIME_DIR=/run/user/1000 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus GIT_TERMINAL_PROMPT=0 GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null LEAN_NUM_THREADS=1 COMPARATOR_BIN=$HOME/.cache/aim397-comparator/tools/.tools/comparator/.lake/build/bin/comparator COMPARATOR_LEAN4EXPORT=$HOME/.cache/aim397-comparator/tools/.tools/lean4export/.lake/build/bin/lean4export COMPARATOR_LANDRUN=$HOME/.cache/aim397-comparator/serial_landrun.py XDG_CACHE_HOME=$HOME/.cache/aim397-comparator/tools/.tools/cache TMPDIR=$HOME/.cache/aim397-comparator/tools/.verification-tmp lake env $HOME/.cache/aim397-comparator/tools/.tools/comparator/.lake/build/bin/comparator comparator.json
+info: NlaAxiomFixture: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+✔ [2/3] Built Challenge (878ms)
+Build completed successfully (3 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, checked, Classical.choice, Quot.sound, propext, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+✔ [2/3] Built Solution (843ms)
+Build completed successfully (3 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, checked, Classical.choice, Quot.sound, propext, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+uncaught exception: Illegal axiom detected: 'checked._native.native_decide.ax_1_1'
+
+EXIT_STATUS=1

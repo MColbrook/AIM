@@ -1,0 +1,53 @@
+#!/bin/sh
+# Joint build of all AIM397 section modules from an empty folder, then the final theorems.
+# Each compile takes /tmp/om-lean.lock itself: do NOT wrap this script in flock.
+# Uses an already built Mathlib, read-only.  usage: OUT=/empty/folder sh check.sh
+set -eu
+cd "$(dirname "$0")"
+H=$PWD
+W=$(cd ../.. && pwd)
+P="$W/aim397-proofs"
+PK=${PK:-$HOME/projects/mathlib-aim-4.33.1/pk}
+LEAN=${LEAN:-$HOME/.elan/toolchains/leanprover--lean4---v4.33.1/bin/lean}
+OUT=${OUT:?set OUT to an empty folder}
+[ -z "$(ls -A "$OUT" 2>/dev/null)" ] || { echo "OUT is not empty"; exit 2; }
+LP="$OUT"; for d in "$PK"/*/.lake/build/lib/lean; do LP="$LP:$d"; done
+mkdir -p "$OUT"/AIM397 "$OUT"/NonrealZero "$OUT"/Kernels "$OUT"/BridgeS4 "$OUT"/S56 "$OUT"/S78 "$OUT"/S9
+(cd "$W/aim397-boundary" && sha256sum --quiet -c FREEZE.sha256) || exit 1
+echo "frozen files unchanged"
+"$LEAN" --version
+echo "Mathlib $(git -C "$PK/mathlib" rev-parse HEAD)"
+run() {
+  flock /tmp/om-lean.lock systemd-run --user --scope -q -p MemoryMax=9G \
+    nice -n 15 env LEAN_PATH="$LP" "$LEAN" "$@"
+}
+# mods <source root> <package> <module>...
+mods() {
+  root=$1; pkg=$2; shift 2
+  for m in "$@"; do
+    echo "== $pkg/$m"
+    (cd "$root" && run -o "$OUT/$pkg/$m.olean" "$pkg/$m.lean") > "$OUT/log" 2>&1 || { cat "$OUT/log"; exit 1; }
+  done
+}
+mods "$W/aim397-boundary" AIM397 Definitions
+mods "$P/foundations" AIM397 Foundations
+mods "$P/isospectral" AIM397 Isospectral
+mods "$P/nonreal-zero" NonrealZero Defs GammaLaplace Kernel Rect Phi Strip Contour Numerics Main
+mods "$P/kernels" Kernels Defs Symbols Stieltjes Mittag NegAxis Asymptotic Line Conv Simplex Series Main
+mods "$P/assembly" AIM397 Interface Assembly Sanity
+mods "$P/bridge-s4" BridgeS4 Bridge Basics TBounded Powers Fourier Ell Finite Main
+mods "$P/s5-s6" S56 Simplex Polar Split Cut Joint Density Laplace Sec5 XSpace Omega EMulti Semigroup Series Fourier Solve HalfPeriod Oper Lemma62 Lemma61 Sec6
+mods "$P/s7-s8" S78 Eval Fred Dense Trans Ell Compact Main
+mods "$P/s9" S9 Decay Limits Growth RLaplace NegAxis Compare Main
+echo "== forbidden words (information only; Match.lean enforces the axiom list)"
+if grep -rnwE 'sorry|admit|axiom|native_decide|unsafe|implemented_by' \
+  "$P"/foundations/AIM397 "$P"/nonreal-zero/NonrealZero "$P"/kernels/Kernels "$P"/assembly/AIM397/Interface.lean \
+  "$P"/assembly/AIM397/Assembly.lean "$P"/bridge-s4/BridgeS4 "$P"/s5-s6/S56 "$P"/s7-s8/S78 "$P"/s9/S9 "$H"/Final.lean
+then echo "FOUND (check whether only comments)"; fi
+echo "== Final"
+run -o "$OUT/Final.olean" Final.lean
+echo "== Challenge (statements only, never imported by Final)"
+mods "$W/aim397-boundary" AIM397 Challenge
+echo "== Match"
+run Match.lean
+echo "== done"
