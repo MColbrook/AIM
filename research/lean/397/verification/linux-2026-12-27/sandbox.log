@@ -1,0 +1,105 @@
+$ python3 $HOME/.cache/aim397-comparator/tools/reproduction/checks/sandbox_probe_ci.py
+START sandbox mode: build
+START sandbox mode: export
+START sandbox negative case: unknown option
+START sandbox negative case: unexpected --rw
+START sandbox negative case: unexpected --rwx
+START sandbox negative case: relative --rwx
+MODE build: exit=0
+Running as unit: run-p2280118-i6477040.service; invocation ID: bcc2c0fcc0b7479fa0e3e83b4e312f5a
+PASS outside .lake write-open: denied errno=30
+PASS outside .lake truncate: denied errno=30
+PASS outside .lake read-only truncate-open: denied errno=30
+PASS symlink from .lake to outside write: denied errno=30
+PASS outside .lake creation: denied errno=30
+PASS build .lake write: allowed
+PASS user namespace: private
+PASS pid namespace: private
+PASS mnt namespace: private
+PASS net namespace: private
+PASS ipc namespace: private
+PASS uts namespace: private
+PASS host parent: absent from private /proc
+PASS host parent signal lookup: denied errno=3
+PASS host loopback listener: unreachable errno=13
+PASS AF_UNIX socket creation: denied errno=97
+PASS effective capabilities: none
+PASS no_new_privs: set
+Sandbox UID: 1000
+PASS nested namespace write attempt: rejected exit=1
+bwrap: No permissions to create a new namespace, likely because the kernel does not allow non-privileged user namespaces. See <https://deb.li/bubblewrap> or <file:///usr/share/doc/bubblewrap/README.Debian.gz>.
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 78ms
+             CPU time consumed: 74ms
+                   Memory peak: 9.1M (swap: 0B)
+
+MODE export: exit=0
+Running as unit: run-p2280149-i6477048.service; invocation ID: 6bf20d03ec4d46f18904b3286508ad58
+PASS outside .lake write-open: denied errno=30
+PASS outside .lake truncate: denied errno=30
+PASS outside .lake read-only truncate-open: denied errno=30
+PASS symlink from .lake to outside write: denied errno=30
+PASS outside .lake creation: denied errno=30
+PASS export .lake write-open: denied errno=30
+PASS export .lake truncate: denied errno=30
+PASS user namespace: private
+PASS pid namespace: private
+PASS mnt namespace: private
+PASS net namespace: private
+PASS ipc namespace: private
+PASS uts namespace: private
+PASS host parent: absent from private /proc
+PASS host parent signal lookup: denied errno=3
+PASS host loopback listener: unreachable errno=13
+PASS AF_UNIX socket creation: denied errno=97
+PASS effective capabilities: none
+PASS no_new_privs: set
+Sandbox UID: 1000
+PASS nested namespace write attempt: rejected exit=1
+bwrap: No permissions to create a new namespace, likely because the kernel does not allow non-privileged user namespaces. See <https://deb.li/bubblewrap> or <file:///usr/share/doc/bubblewrap/README.Debian.gz>.
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 77ms
+             CPU time consumed: 72ms
+                   Memory peak: 8.9M (swap: 0B)
+
+NEGATIVE unknown option: exit=2
+Running as unit: run-p2280162-i6477050.service; invocation ID: ee07f9ced6714212a33845c1ec895d94
+strict Comparator sandbox: unsupported Comparator Landrun option: --unrestricted-filesystem
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=2/INVALIDARGUMENT
+               Service runtime: 30ms
+             CPU time consumed: 25ms
+                   Memory peak: 5M (swap: 0B)
+
+NEGATIVE unexpected --rw: exit=2
+Running as unit: run-p2280167-i6473646.service; invocation ID: 19f5ecdb8b3c4e468698e595f5ac0cae
+strict Comparator sandbox: only private /dev may be passed with --rw
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=2/INVALIDARGUMENT
+               Service runtime: 30ms
+             CPU time consumed: 25ms
+                   Memory peak: 5.2M (swap: 0B)
+
+NEGATIVE unexpected --rwx: exit=2
+Running as unit: run-p2280172-i6473647.service; invocation ID: 80c8e18c6aac45b095c2363c3675e307
+strict Comparator sandbox: only this project's existing .lake may be writable
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=2/INVALIDARGUMENT
+               Service runtime: 32ms
+             CPU time consumed: 25ms
+                   Memory peak: 5.2M (swap: 0B)
+
+NEGATIVE relative --rwx: exit=2
+Running as unit: run-p2280177-i6473648.service; invocation ID: d7e1d78c3ddc4af480bd31aa47444b19
+strict Comparator sandbox: only this project's existing .lake may be writable
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=2/INVALIDARGUMENT
+               Service runtime: 36ms
+             CPU time consumed: 25ms
+                   Memory peak: 5.2M (swap: 0B)
+
+Outer and export fixture contents unchanged; only designated build fixture written.
+
+EXIT_STATUS=0

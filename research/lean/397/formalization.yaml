@@ -1,0 +1,278 @@
+version: v0.4
+project:
+  name: 'AIM 397: a counterexample at order 9/5'
+  description: Lean proof that at order 9/5 some continuous real potential, not identically zero, has
+    the same Dirichlet characteristic function as the zero potential for the normalised left Caputo problem.
+    This negates the universal statement asked in AIM 397. The counterexample is existential and confined to 9/5. Uniqueness at other orders remains open in this work.
+  authors:
+  - Anthropic Claude Opus 5.6 and Claude Sonnet 5.6 (AI-generated), coordinated by Theo7c
+  license: Apache-2.0
+repository:
+  role: substantive-development
+sources:
+- title: 'AIM 397: Can one Dirichlet spectrum determine a Caputo potential?'
+  id: https://github.com/MColbrook/AIM/blob/29860350ae22fb3bd104cc0ba0c1051a9219b537/problems/397-can-one-dirichlet-spectrum-determine-a-caputo-potential.md
+  type: web-post
+  location: Problem statement
+  relationship: formalizes
+  author_endorsement: not-contacted
+  note: The formal target is this question; the result proved is its negation.
+- title: A proof of existence of a counterexample at order 9/5
+  authors:
+  - Anthropic Claude Opus 5.6 (AI-generated)
+  id: docs/PROOF.md
+  type: original-proof
+  relationship: formalizes
+  author_endorsement: n/a
+  note: Unpublished AI-written argument, aligned with the Lean proof on 27 December 2026. Two final AI
+    reviews covered it; their corrections were made and have not been rechecked. No human review.
+- title: An inverse Sturm-Liouville problem with a fractional derivative
+  authors:
+  - Bangti Jin
+  - William Rundell
+  id: https://doi.org/10.1016/j.jcp.2012.04.005
+  type: article
+  location: Section 4(c) and Appendix A, as cited by the AIM page
+  relationship: background
+  author_endorsement: not-contacted
+  note: Origin of the uniqueness conjecture.
+automation:
+  methods:
+  - method: agent
+    models:
+    - Claude Opus 5.6
+    - Claude Sonnet 5.6
+    framework: Claude Code
+    tool_setup: AI agents wrote the specification, hand proof and Lean code. Agents from other model families
+      reviewed them from source.
+  notes: No human wrote or checked the mathematics. Time and cost were not measured. NUMERICAL_TARGETS.md
+    was written after the proofs.
+status:
+  scope: NOT CERTIFIED. Solution claimed. All 19 frozen statements are proved in Lean; the counterexample
+    is at order 9/5 only. The reviews are source-only AI reviews. The pinned Comparator accepted
+    commit 740da58 in a local Linux run on 27 December 2026 (verification/linux-2026-12-27/).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: AIM397.gamma_pos
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.integrand_integrable
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_A
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_A'
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_Q
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_B
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_C
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_C_orders
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_D
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_M
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_M'
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_N
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.theorem_N_not_target
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.target_iff_strict
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.target_iff_Linfty
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.sanity_series
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.sanity_shift
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.sanity_strictMono
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AIM397.sanity_constants
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+fidelity:
+  divergences: The characteristic function is a relation, proved to have exactly one solution. The zero
+    multiset is encoded as the order of vanishing at every complex point. Potentials are functions compared
+    a.e.; the L-infinity form is proved equivalent. The theorem gives equal characteristic functions,
+    which is stronger than equal zero multisets.
+review:
+  status: Two independent final AI reviews of the package; no human review; later text corrections not rechecked
+  reviewers:
+  - OpenAI GPT (AI agent)
+  - Google Gemini (AI agent)
+  - Anthropic Claude Opus 5.6 (AI agent; same model family as the author, not independent)
+  notes: Source-only reviews; the reviewers did not compile the Lean code. Later GPT reviews covered the candidate
+    sources and the package. Two final reviews (19, 20) covered fidelity, proof, reuse and attribution; they
+    sampled some files, and the text corrections made afterwards have not been rechecked. See reviews/README.md.
+alignment:
+- source: AIM 397 question
+  declarations:
+  - AIM397.theorem_N
+  - AIM397.theorem_N_not_target
+  - AIM397.target_iff_strict
+  - AIM397.target_iff_Linfty
+- source: docs/PROOF.md, main theorem and consequence
+  declarations:
+  - AIM397.theorem_M
+  - AIM397.theorem_M'
+- source: AIM 397 definitions of the solution, characteristic function and zero multiset
+  declarations:
+  - AIM397.gamma_pos
+  - AIM397.integrand_integrable
+  - AIM397.theorem_A
+  - AIM397.theorem_A'
+  - AIM397.theorem_Q
+  - AIM397.theorem_B
+  - AIM397.theorem_C
+  - AIM397.theorem_C_orders
+  - AIM397.theorem_D
+- source: docs/SPEC.md section 5, sanity checks
+  declarations:
+  - AIM397.sanity_series
+  - AIM397.sanity_shift
+  - AIM397.sanity_strictMono
+  - AIM397.sanity_constants
+acknowledgements: Lean 4, Mathlib, Lean Comparator and the AIM verification tools.
+toolchain:
+  lean: leanprover/lean4:v4.33.1
+  mathlib: 0df444a360eaa60ab8c11dca51a86af692955474
+  dependency_manifest: lake-manifest.json

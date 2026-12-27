@@ -1,0 +1,9 @@
+#!/usr/bin/python3 -I
+"""Local resource limit, not part of upstream: ask Lake and Lean for one worker thread, so that
+Lean files are compiled one at a time.  Everything else is passed unchanged to the pinned
+strict_landrun.py, whose sandbox is not altered."""
+import os
+import sys
+
+strict = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools/scripts/strict_landrun.py")
+os.execv(strict, [strict, "--env", "LEAN_NUM_THREADS=1", *sys.argv[1:]])

@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""Local driver, not part of upstream.  Runs the unmodified pinned AIM harness with two resource
+limits for a small shared machine: one Lean worker thread, and a memory cap on the services.
+Usage: run_serial.py HARNESS_DIR bootstrap|selftest|verify [harness arguments]"""
+import os
+import sys
+from pathlib import Path
+
+here = Path(__file__).resolve().parent
+sys.path.insert(0, sys.argv.pop(1))
+import harness
+
+clean, tools, service = harness.clean_environment, harness.tool_environment, harness.systemd
+harness.clean_environment = lambda: {**clean(), "LEAN_NUM_THREADS": "1"}
+harness.tool_environment = lambda *a: {**tools(*a), "COMPARATOR_LANDRUN": str(here / "serial_landrun.py")}
+
+
+def limited(*a):
+    cmd = service(*a)
+    cap = os.environ.get("AIM_MEMORY_MAX", "10G")
+    return [cmd[0], "-p", f"MemoryMax={cap}", "-p", "MemorySwapMax=0", "-p", "Nice=15", *cmd[1:]]
+
+
+harness.systemd = limited
+raise SystemExit(harness.main())

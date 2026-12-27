@@ -1,0 +1,4 @@
+#!/bin/bash
+export PATH=$HOME/.cache/aim397-comparator/shim:$HOME/.cache/aim397-comparator/go/bin:$HOME/.elan/bin:/usr/bin:/bin
+ulimit -n 65536 || true
+exec flock /tmp/om-lean.lock nice -n 15 python3 $HOME/.cache/aim397-comparator/run_serial.py $HOME/.cache/aim397-comparator/harness "$@"
