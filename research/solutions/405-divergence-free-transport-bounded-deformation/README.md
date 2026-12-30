@@ -1,17 +1,19 @@
-# AIM 405 — Uniqueness for transport by divergence-free vector fields of bounded deformation
+# AIM 405 — The continuity equation for vector fields of bounded deformation
 
 **Solution claimed**, pending independent verification.
 
 [Problem 405 at the stated revision](https://github.com/MColbrook/AIM/blob/b2ec0fac559f532fc0ed04fce81deea0ce07c68b/problems/405-uniqueness-of-divergence-free-transport-with-bounded-deformation-velocity.md) · [Paper](https://yuiyuiui.github.io/AI4MResearch/papers/divergence-free-transport-bounded-deformation/)
 
-The paper gives an affirmative answer to the full question in every dimension $d\ge 2$. For any bounded Borel divergence-free velocity whose symmetric spatial gradient has time-integrable total variation on every ball, two real distributional solutions in $L^\infty_t(L^1_x\cap L^\infty_x)$ with the same weak initial datum coincide almost everywhere. The strain may have a Cantor part. No time derivative of the velocity, renormalization assumption or flow representation is required.
+This revision extends the divergence-free result to compressible velocities. It addresses Ambrosio's bounded-deformation question in the setting of Section 2 of his survey. For bounded Borel velocities with time-integrable variation of the symmetric spatial gradient on every ball, absolute continuity of the spatial divergence suffices for renormalization and uniqueness of bounded signed solutions of the continuity equation. With a lower bound $D(t,x)\ge-\xi(t)$ on the divergence density, where $0\le\xi\in L^1(0,T)$, the paper also gives forward well-posedness for bounded integrable data and existence, uniqueness and stability of the regular Lagrangian flow. The stability assertion assumes local $L^1$ convergence of the velocities and common speed and compression bounds for the flows.
 
-This answers the divergence-free uniqueness case of Ambrosio's question on extending transport theory to vector fields of bounded deformation. The case of nonzero divergence is left open here.
+Corollary 3 covers all of AIM 405 by taking zero divergence and zero source. For every $d\ge2$, $0<T<\infty$ and real $u_0\in L^1\cap L^\infty$, two real distributional solutions in $L^\infty((0,T);L^1\cap L^\infty)$ with the prescribed weak initial datum agree almost everywhere in space-time. The Cantor part of the strain is unrestricted. No time derivative of the velocity, sign condition, renormalization hypothesis or flow representation is required.
+
+The extension does not cover singular divergence or the separate question of nearly incompressible fields with a reference density.
 
 OpenAI Codex developed the mathematical argument, drafted the manuscript and checked the proofs.
 
 **Keywords**
 
-Linear transport, continuity equation, bounded deformation, divergence-free velocity, symmetric gradient, Cantor part, uniqueness.
+Continuity equation, linear transport, bounded deformation, symmetric gradient, divergence-free velocity, Cantor part, renormalization, regular Lagrangian flow.
 
-The AI4MResearch release is at commit `aec2d0f67e04b187bbba45920614a9eab9b8b6a0`.
+The AI4MResearch release is at commit `5e4ad7f9a0e6f045fd20d15b27602365aa7ce6ef`.
