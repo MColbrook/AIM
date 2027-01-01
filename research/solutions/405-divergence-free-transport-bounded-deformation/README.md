@@ -10,10 +10,12 @@ Corollary 3 covers all of AIM 405 by taking zero divergence and zero source. For
 
 The extension does not cover singular divergence or the separate question of nearly incompressible fields with a reference density.
 
+**Independent work.** After posting this work, I learned from Jingpeng Wu that he had independently obtained a renormalization theorem for BD vector fields with locally integrable divergence in early December 2026. One proof in his December manuscript also uses the overlap of two densities. Wu subsequently extended the result to vector fields of bounded complex-elliptic variation (Hexagon 2701.00348v1, Theorem 1.3).
+
 OpenAI Codex developed the mathematical argument, drafted the manuscript and checked the proofs.
 
 **Keywords**
 
 Continuity equation, linear transport, bounded deformation, symmetric gradient, divergence-free velocity, Cantor part, renormalization, regular Lagrangian flow.
 
-The AI4MResearch release is at commit `5e4ad7f9a0e6f045fd20d15b27602365aa7ce6ef`.
+The AI4MResearch release is at commit `7fcf213e2770ddb47d78fa5815351feb370e0242`.
